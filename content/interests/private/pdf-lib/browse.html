@@ -11,7 +11,7 @@ label{display:flex;flex-direction:column;font-size:12px;gap:2px}
 input,select,textarea{font:inherit;font-size:14px;padding:5px 6px;border:1px solid #bbb;border-radius:4px}
 input[type=text]{width:220px}
 #q{width:340px}
-#appUrl{width:360px}
+#tsvUrl{width:320px}
 table{border-collapse:collapse;font-size:13px;width:100%}
 th,td{border:1px solid #ddd;padding:4px 6px;vertical-align:top;word-break:break-all;white-space:pre-wrap}
 th{background:#f2f2f2;text-align:left;position:sticky;top:0}
@@ -34,14 +34,14 @@ dialog textarea{width:100%;min-height:44px}
 <body>
 <header>
   <label>filter (regex, any field)
-    <input id="q" type="text" placeholder="e.g. bellamkoNDa|kANe.*\\.pdf|archive.*details" oninput="applyFilter()">
+    <input id="q" type="text" placeholder="e.g. vRndAvan|bellamkoNDa|kANe.*\\.pdf|indike:" oninput="applyFilter()">
   </label>
   <label>your id (map_source)
     <input id="uidsel" list="uidlist" type="text" placeholder="e.g. vvasuki">
     <datalist id="uidlist"></datalist>
   </label>
-  <label>Apps Script URL
-    <input id="appUrl" type="text" value="https://script.google.com/macros/s/AKfycbxN0DMuFrQRspr1fLMkAiN9-dgllGUQBRaRIaWvAgJcBb6iEVJQt1kRvOo10OBAbWdK/exec">
+  <label>TSV URL
+    <input id="tsvUrl" type="text" value="/interests/private/pdf-lib/map.tsv">
   </label>
   <button id="loadBtn" onclick="load()">Reload</button>
   <span id="count"></span>
@@ -55,7 +55,7 @@ dialog textarea{width:100%;min-height:44px}
   <button onclick="page(1)">Next</button>
   <label style="flex-direction:row"> per page
     <select id="perPage" onchange="render()">
-      <option>50</option><option>200</option><option>500</option><option>1000</option><option>5000</option><option selected>10000</option>
+      <option>50</option><option selected>200</option><option>500</option><option>1000</option><option>5000</option><option>10000</option>
     </select>
   </label>
 </div>
@@ -68,23 +68,22 @@ dialog textarea{width:100%;min-height:44px}
 </table>
 
 <dialog id="editDlg">
-  <h3 style="margin:0 0 8px">Suggest replacement</h3>
+  <h3 style="margin:0 0 8px">Edit / Copy TSV row</h3>
   <div style="font-size:13px;color:#555;margin-bottom:6px">
-    A new row will be inserted <em>immediately below</em> the original in the sheet,
-    with <code>Pending=replace</code> (or <code>add</code> if you rename to a brand-new
-    <code>source_path</code>) and <code>map_source</code> set to your id.
-    The original row is kept.
+    The catalog is backed by <code>map.tsv</code> in Git. Edit the fields below to copy a
+    tab-separated line for <code>map.tsv</code> (or open it on GitHub).
   </div>
-  <label>source_path (anchor, usually unchanged)<input id="f_path" class="mono" type="text"></label>
-  <label>archive_urls (newline-separated)<textarea id="f_arch"></textarea></label>
-  <label>site_path (newline-separated)<textarea id="f_site"></textarea></label>
-  <div style="display:flex;gap:8px;margin-top:10px">
-    <button onclick="submitEdit()">Submit</button>
-    <button type="button" onclick="closeDlg()">Cancel</button>
+  <label>source_path<input id="f_path" class="mono" type="text"></label>
+  <label>archive_urls (space- or newline-separated)<textarea id="f_arch"></textarea></label>
+  <label>site_path (space- or newline-separated)<textarea id="f_site"></textarea></label>
+  <label>TSV line preview<textarea id="f_preview" class="mono" readonly></textarea></label>
+  <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+    <button onclick="copyTsvRow()">Copy TSV line</button>
+    <a href="https://github.com/vishvAsa/vishvAsa.github.io/blob/master/interests/private/pdf-lib/map.tsv" target="_blank" rel="noopener noreferrer" style="padding:5px 8px">Open map.tsv on GitHub</a>
+    <button type="button" onclick="closeDlg()">Close</button>
   </div>
 </dialog>
 
-<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 <script src="browse.js" onerror="var s=document.createElement('script');s.src='/interests/private/pdf-lib/browse.js';document.body.appendChild(s)"></script>
 </body>
 </html>

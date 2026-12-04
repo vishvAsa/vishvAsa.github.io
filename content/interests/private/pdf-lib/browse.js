@@ -1,9 +1,14 @@
 const COLS = ['source_path','archive_urls','site_path','map_source','Pending'];
+const DEFAULT_TSV_CANDIDATES = [
+  '/interests/private/pdf-lib/map.tsv',
+  '../map.tsv',
+  'map.tsv',
+];
 let rows = [], filtered = [], pageNum = 0, currentEditIdx = null;
 const $ = id => document.getElementById(id);
 
 // --- user id (dropdown with locally remembered default) ---
-const LS_UID = 'pdfLibUserId', LS_UIDS = 'pdfLibUserIds', LS_URL = 'pdfLibScriptUrl';
+const LS_UID = 'pdfLibUserId', LS_UIDS = 'pdfLibUserIds', LS_TSV = 'pdfLibTsvUrl';
 function rememberUid(uid){
   if(!uid) return;
   localStorage.setItem(LS_UID, uid);
@@ -19,7 +24,10 @@ function refreshUidList(){
 function restoreSettings(){
   refreshUidList();
   const u = localStorage.getItem(LS_UID); if(u) $('uidsel').value = u;
-  const a = localStorage.getItem(LS_URL); if(a) $('appUrl').value = a;
+  const tParam = new URLSearchParams(location.search).get('tsv');
+  const savedTsv = localStorage.getItem(LS_TSV);
+  if(tParam) $('tsvUrl').value = tParam;
+  else if(savedTsv) $('tsvUrl').value = savedTsv;
   const q = getQFromUrl(); if(q) $('q').value = q;
 }
 
@@ -47,92 +55,74 @@ function setQInUrl(val){
   }catch(e){}
 }
 $('uidsel').addEventListener('change', e=>rememberUid(e.target.value.trim()));
-$('appUrl').addEventListener('change', e=>localStorage.setItem(LS_URL, e.target.value.trim()));
+$('tsvUrl').addEventListener('change', e=>localStorage.setItem(LS_TSV, e.target.value.trim()));
 
-async function load(){
-  const scriptUrl = $('appUrl').value.trim();
-  if(!scriptUrl){
-    setStatus('No Apps Script URL configured.');
-    return;
-  }
-  try{
-    setStatus('loading from Apps Script sheet …');
-    const loaded = await loadRowsFromAppsScript(scriptUrl);
-    if(loaded){
-      applyFilter();
-      setStatus(`loaded ${rows.length} rows from Apps Script sheet`);
-    }
-  }catch(e){
-    setStatus('Apps Script load failed: '+e.message);
-  }
-}
-
-function parseAppsScriptText(txt){
-  // Strip possible XSSI guard prefix Apps Script sometimes adds
-  txt = txt.replace(/^\/\*O_o\*\/\n?/,'').trim();
-  // JSONP wrapper, if server was hit with ?callback=
-  const m = txt.match(/^[a-zA-Z_$][\w$]*\s*\(([\s\S]*)\)\s*;?$/);
-  if(m) txt = m[1];
-  return JSON.parse(txt);
-}
-
-function rowsFromAppsScriptPayload(payload){
-  if(!payload || !Array.isArray(payload.rows)) throw new Error('malformed Apps Script response (no rows array)');
-  if(payload.ok === false) throw new Error(payload.error || 'Apps Script error');
-  const hdr = payload.header || [];
+function parseTsv(txt){
+  const lines = txt.split(/\r?\n/);
+  if(!lines.length) throw new Error('empty TSV');
+  const hdr = lines[0].split('\t').map(s=>s.trim());
   const need = ['source_path','archive_urls','site_path','map_source'];
   const missing = need.filter(c => !hdr.includes(c));
   if(missing.length){
-    throw new Error(
-      `Apps Script sheet has wrong headers: got [${hdr.join(',')}], missing [${missing.join(',')}]. ` +
-      `The deployed script is bound to the wrong spreadsheet/tab — got a sheet with ` +
-      `"${hdr[0]||'?'}" as first column. Bind appScript.gs to the pdf-lab spreadsheet with tab "map" ` +
-      `(header: source_path,archive_urls,site_path,map_source,Pending) and redeploy as a new version.`
-    );
+    throw new Error(`TSV missing required headers [${missing.join(',')}], got [${hdr.join(',')}]`);
   }
-  const mapped = payload.rows.map(r=>({
-    __row: r.__row||0,
-    source_path: r.source_path||'',
-    archive_urls: r.archive_urls||'',
-    site_path: r.site_path||'',
-    map_source: r.map_source||'',
-    Pending: r.Pending||'',
-  })).filter(r => r.source_path.trim() || r.archive_urls.trim() || r.site_path.trim());
-  if(!mapped.length) throw new Error(`0 usable rows from Apps Script (header [${hdr.join(',')}], raw rows ${payload.rows.length}) — check tab "map" data`);
-  rows = mapped;
-  return true;
+  const idx = Object.fromEntries(hdr.map((c,i)=>[c,i]));
+  const out = [];
+  for(let i = 1; i < lines.length; i++){
+    const line = lines[i];
+    if(!line) continue;
+    const cols = line.split('\t');
+    const rec = {
+      __row: i + 1,
+      source_path: cols[idx.source_path] || '',
+      archive_urls: cols[idx.archive_urls] || '',
+      site_path: cols[idx.site_path] || '',
+      map_source: cols[idx.map_source] || '',
+      Pending: idx.Pending !== undefined ? (cols[idx.Pending] || '') : '',
+    };
+    if(rec.source_path.trim() || rec.archive_urls.trim() || rec.site_path.trim()){
+      out.push(rec);
+    }
+  }
+  if(!out.length) throw new Error('0 usable rows in map.tsv');
+  return out;
 }
 
-async function loadRowsFromAppsScript(url){
-  // Try plain fetch (JSON). Works when Web App is deployed as "Anyone"
-  // (Execute as: Me, Who has access: Anyone). If it fails (CORS / permission),
-  // fall through to JSONP via <script> tag (cross-origin safe fallback).
-  let fetchErr = null;
-  try{
-    const r = await fetch(url, {cache:'no-store'});
-    if(!r.ok) throw new Error('HTTP '+r.status);
-    const txt = await r.text();
-    const payload = parseAppsScriptText(txt);
-    return rowsFromAppsScriptPayload(payload);
-  }catch(e){
-    // If fetch got a structured error (e.g. header mismatch), don't mask it with JSONP — surface it.
-    if(e && /wrong headers|Header mismatch|0 usable rows|Apps Script error|malformed/.test(e.message)) throw e;
-    fetchErr = e;
+async function fetchFirstWorkingTsv(preferredUrl){
+  const candidates = [];
+  if(preferredUrl) candidates.push(preferredUrl);
+  for(const u of DEFAULT_TSV_CANDIDATES){
+    if(!candidates.includes(u)) candidates.push(u);
   }
-  // JSONP fallback
-  const cbName = '__pdfLibCb'+Math.random().toString(36).slice(2);
-  const sep = url.includes('?') ? '&' : '?';
-  const jsonpUrl = url + sep + 'callback=' + cbName;
-  const payload = await new Promise((resolve,reject)=>{
-    const s = document.createElement('script');
-    const timer = setTimeout(()=>{ cleanup(); reject(new Error('JSONP timeout (fetch error was: '+(fetchErr?fetchErr.message:'')+')')); }, 20000);
-    window[cbName] = (data)=>{ cleanup(); resolve(data); };
-    function cleanup(){ clearTimeout(timer); s.remove(); delete window[cbName]; }
-    s.onerror = ()=>{ cleanup(); reject(new Error('JSONP script load failed (fetch error was: '+(fetchErr?fetchErr.message:'')+')')); };
-    s.src = jsonpUrl;
-    document.head.appendChild(s);
-  });
-  return rowsFromAppsScriptPayload(payload);
+  let lastErr = null;
+  for(const url of candidates){
+    try{
+      const r = await fetch(url, {cache:'no-cache'});
+      if(!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
+      const txt = await r.text();
+      const parsed = parseTsv(txt);
+      return {url, rows: parsed};
+    }catch(e){
+      lastErr = e;
+    }
+  }
+  throw lastErr || new Error('could not load map.tsv');
+}
+
+async function load(){
+  const tsvUrl = $('tsvUrl').value.trim();
+  const t0 = performance.now();
+  try{
+    setStatus('loading map.tsv …');
+    const res = await fetchFirstWorkingTsv(tsvUrl);
+    rows = res.rows;
+    if($('tsvUrl').value.trim() !== res.url) $('tsvUrl').value = res.url;
+    applyFilter();
+    const ms = Math.round(performance.now() - t0);
+    setStatus(`loaded ${rows.length} rows from ${res.url} (${ms} ms)`);
+  }catch(e){
+    setStatus('map.tsv load failed: '+e.message);
+  }
 }
 
 function applyFilter(){
@@ -156,25 +146,22 @@ function isSafeUrl(u){ return /^https?:\/\/[^\/\s"'<>]+/i.test(String(u||'').tri
 
 function shortenArchiveUrl(u){
   const s = String(u||'').trim();
-  // https://archive.org/details/<id> → <id> (per request)
   let m = s.match(/^https?:\/\/(?:www\.)?archive\.org\/details\/(.*)$/i);
   if(m) return m[1];
-  // Wayback: https://web.archive.org/web/<ts>/<orig> → <orig>
   m = s.match(/^https?:\/\/web\.archive\.org\/web\/\d+(?:im_)?\/(.*)$/i);
   if(m) return m[1];
-  // Direct item file: .../items/<id>/<file> → <id>/<file>
   m = s.match(/\/items\/(.*)$/);
   if(m) return m[1];
-  // archive.org download/stream etc: strip host
   if(/^https?:\/\/(?:[^\/]+\.)?archive\.org\//i.test(s)){
     return s.replace(/^https?:\/\/(?:[^\/]+\.)?archive\.org\//i, '');
   }
+  m = s.match(/^https?:\/\/indike\.org\/pramana\/(.*)$/i);
+  if(m) return 'pramana:' + m[1];
   return s.replace(/^https?:\/\//i, '');
 }
 
 function shortenSiteUrl(u){
   const s = String(u||'').trim();
-  // https://vishvasa.github.io/<a>/<b>/<last>/ → <last>
   const t = s.replace(/^https?:\/\/vishvAsa\.github\.io\/?/i, '').replace(/\/+$/,'');
   if(!t) return '/';
   const parts = t.split('/').filter(Boolean);
@@ -182,7 +169,7 @@ function shortenSiteUrl(u){
 }
 
 function linkCell(text, shortener){
-  const lines = String(text||'').split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+  const lines = String(text||'').split(/[\r\n\s]+/).map(s=>s.trim()).filter(Boolean);
   if(!lines.length) return '';
   return lines.map(u=>{
     if(!isSafeUrl(u)) return esc(u);
@@ -195,9 +182,10 @@ function render(){
   const per = +$('perPage').value || 200;
   const maxPage = Math.max(0, Math.floor((filtered.length-1)/per));
   pageNum = Math.min(pageNum, maxPage);
-  const slice = filtered.slice(pageNum*per, (pageNum+1)*per);
+  const start = pageNum * per;
+  const slice = filtered.slice(start, start + per);
   $('tbl').querySelector('tbody').innerHTML = slice.map((r,i)=> {
-    const gi = filtered.indexOf(r);
+    const gi = start + i;
     const pendCls = r.Pending==='add' ? 'pend-add' : r.Pending==='replace' ? 'pend-replace' : '';
     return `<tr class="${pendCls}">
       <td class="path">${esc(r.source_path)}</td>
@@ -205,7 +193,7 @@ function render(){
       <td>${linkCell(r.site_path, shortenSiteUrl)}</td>
       <td>${esc(r.map_source)}</td>
       <td><strong>${esc(r.Pending)}</strong></td>
-      <td><button onclick="openEdit(${gi})">Suggest edit</button></td>
+      <td><button onclick="openEdit(${gi})">Copy TSV</button></td>
     </tr>`;
   }).join('');
   $('pinfo').textContent = filtered.length ? `page ${pageNum+1}/${maxPage+1} · showing ${slice.length} of ${filtered.length} (total ${rows.length})` : 'no matches';
@@ -215,37 +203,50 @@ function page(d){ pageNum += d; render(); }
 
 function setStatus(m){ $('status').textContent = m; }
 
+function formatTsvLine(){
+  const cleanUrlCell = s => String(s||'').split(/[\r\n\s]+/).map(x=>x.trim()).filter(Boolean).join(' ');
+  const uid = $('uidsel').value.trim() || (filtered[currentEditIdx]?.map_source || '');
+  return [
+    $('f_path').value.trim().replace(/\t/g,' '),
+    cleanUrlCell($('f_arch').value),
+    cleanUrlCell($('f_site').value),
+    uid.replace(/\t/g,' '),
+    '',
+  ].join('\t');
+}
+
+function updatePreview(){
+  $('f_preview').value = formatTsvLine();
+}
+
 function openEdit(gi){
   const r = filtered[gi];
   currentEditIdx = gi;
   $('f_path').value = r.source_path;
-  $('f_arch').value = r.archive_urls;
-  $('f_site').value = r.site_path;
+  $('f_arch').value = r.archive_urls.split(/\s+/).filter(Boolean).join('\n');
+  $('f_site').value = r.site_path.split(/\s+/).filter(Boolean).join('\n');
+  updatePreview();
   $('editDlg').showModal();
 }
 function closeDlg(){ $('editDlg').close(); }
 
-async function submitEdit(){
-  const url = $('appUrl').value.trim();
+for(const id of ['f_path','f_arch','f_site']){
+  $(id).addEventListener('input', updatePreview);
+}
+
+async function copyTsvRow(){
   const uid = $('uidsel').value.trim();
-  if(!url){ setStatus('set the Apps Script URL first'); return; }
-  if(!uid){ setStatus('enter your id first (it becomes map_source)'); return; }
-  rememberUid(uid);
-  const r = filtered[currentEditIdx];
-  const payload = JSON.stringify({
-    source_path: $('f_path').value.trim(),
-    archive_urls: $('f_arch').value,
-    site_path: $('f_site').value,
-    userId: uid,
-    originalSourcePath: r.source_path,
-    originalRow: r.__row,
-  });
-  closeDlg();
-  setStatus('posting …');
+  if(uid) rememberUid(uid);
+  const line = formatTsvLine();
   try{
-    await fetch(url, {method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain'}, body: payload});
-    setStatus(`suggestion queued for ${r.source_path} (Pending=add/replace, map_source=${uid}) — reload the sheet to see the new row below the original`);
-  }catch(e){ setStatus('post failed: '+e.message); }
+    await navigator.clipboard.writeText(line);
+    setStatus(`copied TSV line for ${$('f_path').value.trim()} to clipboard`);
+  }catch(e){
+    $('f_preview').select();
+    document.execCommand('copy');
+    setStatus(`copied TSV line for ${$('f_path').value.trim()}`);
+  }
+  closeDlg();
 }
 
 restoreSettings();

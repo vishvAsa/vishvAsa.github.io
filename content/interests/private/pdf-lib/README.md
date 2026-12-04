@@ -3,7 +3,7 @@
 This directory contains conventions and maintenance scripts for
 the PDF library at `/media/vvasuki/vData/text/granthasangrahaH`.
 
-The canonical database is maintained in Google Sheets via the Apps Script Web App.
+The canonical database is maintained in local Git-tracked [`map.tsv`](map.tsv) (replacing the legacy Google Sheet / Apps Script Web App, which timed out past ~13k rows).
 
 ---
 
@@ -11,18 +11,16 @@ The canonical database is maintained in Google Sheets via the Apps Script Web Ap
 
 | File | Purpose |
 |---|---|
+| [`map.tsv`](map.tsv) | Canonical 5-column TSV catalog (`source_path`, `archive_urls`, `site_path`, `map_source`, `Pending`), sorted by `source_path`, strictly 1 physical line per row |
 | [`conventions.md`](conventions.md) | Naming and organisation conventions for the library |
-| [`appScript.gs`](appScript.gs) | Apps Script server code for Google Sheets |
-| [`browse.html`](browse.html) / [`browse.js`](browse.js) | Web browser interface reading/editing the live sheet |
+| [`browse.html`](browse.html) / [`browse.js`](browse.js) | Static web browser interface reading `map.tsv` directly (instant regex filter, `?q=...` URL query, copy-TSV dialog) |
 | [`.archive_cache.json`](.archive_cache.json) | Cached archive.org metadata (auto-generated, do not edit) |
 
 > [!NOTE]
-> `vv_pdf_library.py` and the Apps Script client helpers live in doc_curation:
-> `~/gitland/sanskrit-coders/doc_curation/doc_curation/hugo_site/`:
-> `vv_pdf_library.py`, `appscript_client.py`, `check_sheet.py` (import as
-> `doc_curation.hugo_site`). The Apps Script
-> *server* code (`appScript.gs`) stays here — paste it into Google Apps Script
-> and deploy it as a Web App; the Python in `hugo_site/` calls its `/exec` URL.
+> `tsv_store.py`, `indike_library.py`, `vv_pdf_library.py`, `appscript_client.py` (compatibility shim delegating to `tsv_store`), and `check_sheet.py` live in `doc_curation`:
+> `~/gitland/sanskrit-coders/doc_curation/doc_curation/hugo_site/catalog/`.
+>
+> **Concurrent multi-session safety:** Every mutating helper in `tsv_store.py` acquires an exclusive OS lock (`fcntl.flock(LOCK_EX)`) on `map.tsv.lock`, re-reads the latest `map.tsv`, merges/sorts deterministically by `source_path`, writes to a temp file with `fsync()`, and swaps via atomic `os.replace()`. Multi-URL cells are space-joined so every row is strictly one physical line for clean Git diffs.
 
 ---
 

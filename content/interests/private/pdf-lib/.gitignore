@@ -1,3 +1,5 @@
 *.json
 .archive_cache.json
 map.csv
+map.tsv.lock
+*.tmp
