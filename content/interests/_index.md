@@ -9,6 +9,12 @@ title: +Interests
 ## Texts
 Lots of stuff you see on this subdomain, as mentioned in the main page. Notes regarding notes [here](/notes/artha/skills/learning/notes/).
 
+<details><summary>विस्तारः</summary>
+
+[TW](https://vishvasa.github.io/interests/private/pdf-lib/browse/?q=vRndAvan)
+
+</details>
+
 
 ## Miscellenia:
 
