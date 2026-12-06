@@ -16642,7 +16642,7 @@ vv-pdfs:vedAH/taittirIyam/taittirIya-brAhmaNa-AraNyaka-ekAgnikANDa.pdf	https://a
 vv-pdfs:vedAH/taittirIyam/tribhuvana_AraNyaka-english.pdf		https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/TIkA/sAyaNa-pAThaH/en/tribhuvana/	LLM-crouton	
 vv-pdfs:vedAH/vaikhAnasa/done/vaikhAnasa-mantra-prashna_05-08.pdf		https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/	LLM-gemini-4-neon	
 vv-pdfs:vedAH/vaikhAnasa/venkatesa tapiniyupanishad/venkaTesha-tApinI-upaniShat.pdf	https://archive.org/details/vaikhAnasa-Agama-granthAH		LLM-claude	
-vv-pdfs:vedAH/vaikhAnasa/venkatesa tapiniyupanishad/venkaTesha-tApinI-upaniShat_pUrvA.pdf	https://archive.org/details/vaikhAnasa-Agama-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/upaniShat/venkaTesha-pUrva-tApinI/	LLM-claude	
+vv-pdfs:vedAH/vaikhAnasa/venkatesa tapiniyupanishad/venkaTesha-tApinI-upaniShat_pUrvA.pdf	https://archive.org/details/vaikhAnasa-Agama-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/upaniShat/venkaTesha-tApiny_upaniShat/01_pUrvA/	LLM-claude	
 vv-pdfs:vedAH/varadAchAri-shaThakopaH_aruna-prasnam-v1.pdf	https://archive.org/details/prasiddha-veda-mantra-sangrahaH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/01_aruNa-ketuka-chayanAdi/sadagopan_en/01_vol1/	LLM-gemini-4-neon	add
 vv-pdfs:vedAH/varadAchAri-shaThakopaH_aruna-prasnam-v2.pdf	https://archive.org/details/prasiddha-veda-mantra-sangrahaH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/01_aruNa-ketuka-chayanAdi/sadagopan_en/02_vol2/	LLM-gemini-4-neon	add
 vv-pdfs:vedAH/varadAchAri-shaThakopaH_aruna-prasnam-v3.pdf	https://archive.org/details/prasiddha-veda-mantra-sangrahaH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/01_aruNa-ketuka-chayanAdi/sadagopan_en/03_vol3/	LLM-gemini-4-neon	add
@@ -16696,7 +16696,7 @@ vv-pdfs:vyAkaraNam/brahmadatta-jijJAsuH_aShTAdhyAyI-bhAShya-prathamAvRttiH/7.pdf
 vv-pdfs:vyAkaraNam/brahmadatta-jijJAsuH_aShTAdhyAyI-bhAShya-prathamAvRttiH/8.pdf	https://archive.org/details/Prathamavritti8		LLM-claude	
 vv-pdfs:vyAkaraNam/goldman_Devavanipravesika.pdf	https://archive.org/details/devavanipravesika-an-introduction-to-the-sanskrit-language	https://vishvasa.github.io/sanskrit/vyAkaraNam/goldman/	LLM-crouton	
 vv-pdfs:vyAkaraNam/janArdanaH/iD-vyavasthA-kRtsu.pdf	https://archive.org/details/wg1234		LLM-claude	
-vv-pdfs:vyAkaraNam/kRShNa-tAtAchAryaH_paramukha-chapeTikA_Natva-chandrikA.pdf	https://archive.org/details/kRShNa-tAtAchArya-granthAH	https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/sandhiH/kRShNa-tAtAchAryaH_paramukha-chapeTikA/	LLM-claude	
+vv-pdfs:vyAkaraNam/kRShNa-tAtAchAryaH_paramukha-chapeTikA_Natva-chandrikA.pdf	https://archive.org/details/kRShNa-tAtAchArya-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/kRShNa-tAtadeshikaH/	LLM-claude	
 vv-pdfs:vyAkaraNam/katre_aShTAdhyAyI.pdf	https://archive.org/details/katre-astadhyayi-of-panini_202304 https://archive.org/details/AmukthamalyadaVedhamuVenkatarayaShastri		LLM-claude	
 vv-pdfs:vyAkaraNam/mahAbaleshvaraH/kArakam.pdf		https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/vAkya-staram/kArakam_mahAbaleshvaraH/	LLM-claude	
 vv-pdfs:vyAkaraNam/mahAbaleshvaraH/sandhiH.pdf		https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/sandhiH/mahAbaleshvaraH/	LLM-claude	
