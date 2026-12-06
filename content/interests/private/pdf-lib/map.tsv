@@ -11129,7 +11129,7 @@ vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/vimalaprabhA/3.pdf	https://archive
 vv-pdfs:AgamaH/sk-rAmachandra-rAvaH_Agama-shAstra-and-temple-worship.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/meta/articles/Agamas_temple_kRShNa-rAvaH/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/sms-chAri_indian-philosophical-systems.pdf	https://archive.org/details/in.ernet.dli.2015.92341		LLM-claude	
 vv-pdfs:AgamaH/snuviskis_vaisesika-sources-in-east-asia.pdf	https://archive.org/details/AntiForeignismAndWesternLearningInEarlyModernJapan		LLM-claude	
-vv-pdfs:AgamaH/sthAneshvaraH/shakti.pdf			LLM-claude	
+vv-pdfs:AgamaH/sthAneshvaraH/shakti.pdf		https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/tantrAgamAH/sthAneshvaraH/shakti/	LLM-claude	
 vv-pdfs:AgamaH/sthAneshvaraH/tantric-mantras.pdf		https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/tattvam/mantraH/articles/sthAneshvaraH/sthAneshvara_mantra_intro/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/sthAneshvaraH/visualization-in-hindu-practice.pdf		https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/tantrAgamAH/sthAneshvaraH/visualization-in-hindu-practice/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/vaiShNavaH/gauDIyam/bhaktivinoda-ThAkuraH/navadvIpa-dhAma-mAhAtmyam_1st-eng.pdf	https://archive.org/details/in.ernet.dli.2015.368566	https://vishvasa.github.io/AgamaH_vaiShNavaH/rAgAnuga-bhakti-parAH/kAvyam/bhakti-vinodaH/navadvIpa-dhAma-mAhAtmyam/	LLM-claude	
@@ -11495,7 +11495,7 @@ vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/theses/vedArtha-sangraha.pdf			LLM-clau
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/theses/vidhi-traya-paritrANa.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/theses/vishiShTAdvaita-sammata-pramANa-mImAMsA.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/theses/yAmunAchArya-contribution.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T		LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/IshAvAsyopaniShat.pdf			LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/IshAvAsyopaniShat.pdf		https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/IshAvAsyopaniShat/srinivasacharyalu_en/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/IshAvAsyopaniShat_deshika-bhAShyam_kc-varadAchArI_dt-tAtAchAryaH.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/IshAvAsyopaniShat_sampath-iyengAr_alt_en.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/IshAvAsyopaniShat_sampath-iyengAr_en.pdf			LLM-claude	
@@ -15268,7 +15268,7 @@ vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/ahobila-maThaH_bhUta-shuddhi-kramaH.pdf
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/ahobila-maThaH_shrI-vaiShNava-sadAchAra-nirNayaH.pdf	https://archive.org/details/Vaishvadeva https://archive.org/download/Vaishvadeva/shrI-vaiShNava-sadAchAra-nirNayaH.pdf	https://vishvasa.github.io/rAmAnujIyam/kriyA/venkaTa-nAtha-shAkhA/ahobila-shAkhA/26-ahobila-yatiH_shrI-vaiShNava-sad-AchAra-nirNayaH/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/clooney_nitya-granthaH.pdf		https://vishvasa.github.io/rAmAnujIyam/kriyA/rAmAnujaH/nitya-granthaH/Clooney/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/dakShiNa-kalArya-samayAchAra-patrikA.pdf	https://archive.org/details/Vaishvadeva https://archive.org/details/Vaishvadeva/daxiNakalArya-samayAchara-patrika/	https://vishvasa.github.io/rAmAnujIyam/kriyA/lokAchArya-shAkhA/shAstra-virodha-samayAchara-patrika/	LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/done/hindu-monastic-code.pdf			LLM-claude	
+vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/done/hindu-monastic-code.pdf		https://vishvasa.github.io/kalpAntaram/dharmaH/nibandhaH/en/srirama-achari_hindu-monastic-code/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/done/samAshrayaNa-in-shrivaishnavism.pdf	https://archive.org/details/Vaishvadeva		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/dr-nvs-swamy_apastambha-gruhya-sutras_ta.pdf	https://archive.org/details/prasiddha-veda-mantra-sangrahaH	https://vishvasa.github.io/kalpAntaram/dharmaH/nibandhaH/en/sadagopan_org/sv028_apastambha-gruhya-sutras/	LLM-gemini-4-neon	add
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/dt-tAtAchAryaH_sampradAya-pradIpaH-double.pdf	https://archive.org/details/Vaishvadeva		LLM-claude	
