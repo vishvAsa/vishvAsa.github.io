@@ -10396,7 +10396,7 @@ indike:inp.archaeology.survey.sewell-1882-1	https://indike.org/pramana/inp.archa
 indike:inp.archaeology.survey.sewell-1882-2	https://indike.org/pramana/inp.archaeology.survey.sewell-1882-2	https://vishvasa.github.io/epigraphy_dramiDAdi/archaeology/survey/survey_sewell-1882-2/	LLM-gemini-4-neon	add
 indike:inp.archaeology.survey.stein-1937	https://indike.org/pramana/inp.archaeology.survey.stein-1937	https://vishvasa.github.io/epigraphy_AryAvartAdi/archaeology/survey/survey_stein-1937/	LLM-gemini-4-neon	add
 indike:inp.archaeology.survey.vogel-1911	https://indike.org/pramana/inp.archaeology.survey.vogel-1911	https://vishvasa.github.io/epigraphy_AryAvartAdi/archaeology/survey/survey_vogel-1911/	LLM-gemini-4-neon	add
-indike:inp.coin	https://indike.org/pramana/inp.coin	https://vishvasa.github.io/coins/	LLM-gemini-4-neon	add
+indike:inp.coin	https://indike.org/pramana/inp.coin	https://vishvasa.github.io/epigraphy_AryAvartAdi/coins/	LLM-gemini-4-neon	add
 indike:inp.epigraphy	https://indike.org/pramana/inp.epigraphy	https://vishvasa.github.io/epigraphy/	LLM-gemini-4-neon	add
 indike:inp.epigraphy.corpora.arie.v1915	https://indike.org/pramana/inp.epigraphy.corpora.arie.v1915	https://vishvasa.github.io/epigraphy_AryAvartAdi/corpora/arie/v1915/	LLM-gemini-4-neon	add
 indike:inp.epigraphy.corpora.arie.v1923	https://indike.org/pramana/inp.epigraphy.corpora.arie.v1923	https://vishvasa.github.io/epigraphy_AryAvartAdi/corpora/arie/v1923/	LLM-gemini-4-neon	add
