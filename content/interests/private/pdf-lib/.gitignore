@@ -1,4 +1,5 @@
 *.json
+!telegram_sync_state.json
 .archive_cache.json
 map.csv
 map.tsv.lock

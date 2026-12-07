@@ -1,0 +1,13 @@
+{
+  "chats": {
+    "-1003707039636": {
+      "title": "Granthamala",
+      "last_message_id": 1108,
+      "last_message_date": "2026-12-04T08:40:33+00:00",
+      "backfill_status": "in_progress_up_to_1108",
+      "failed_ids": [500],
+      "updated_at": "2026-12-07T09:40:00+00:00",
+      "notes": "Channel history up to msg 1108 (2026-12-04T08:40:33+00:00) indexed; future runs using `curation_utils.social.telegram download --chat Granthamala --pdfs-only --state-file ...` will only fetch messages with id > 1108."
+    }
+  }
+}

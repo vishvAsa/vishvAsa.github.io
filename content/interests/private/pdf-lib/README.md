@@ -14,6 +14,7 @@ The canonical database is maintained in local Git-tracked [`map.tsv`](map.tsv) (
 | [`map.tsv`](map.tsv) | Canonical 5-column TSV catalog (`source_path`, `archive_urls`, `site_path`, `map_source`, `Pending`), sorted by `source_path`, strictly 1 physical line per row |
 | [`conventions.md`](conventions.md) | Naming and organisation conventions for the library |
 | [`browse.html`](browse.html) / [`browse.js`](browse.js) | Static web browser interface reading `map.tsv` directly (instant regex filter, `?q=...` URL query, copy-TSV dialog) |
+| [`telegram_sync_state.json`](telegram_sync_state.json) | Incremental Telegram channel checkpoint (`last_message_id`, `last_message_date`) for `curation_utils.social.telegram --state-file` so future Granthamala runs fetch only fresh posts |
 | [`.archive_cache.json`](.archive_cache.json) | Cached archive.org metadata (auto-generated, do not edit) |
 
 > [!NOTE]
