@@ -11462,7 +11462,7 @@ vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/ss-sampat-kumAraH_shrI-nAthamuniH-aShTA
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sudarshana-pAnchanadaH_adhikaraNa-mAlA.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sudarshana-pAnchanadaH_adhikaraNa-mAlA_tiny.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sudarshana-sUriH/shruta-pradIpikA.pdf	https://archive.org/details/ShrutaPradipika https://archive.org/details/WUoh_brahmasutra-sri-bhashya-of-shri-bhagavad-ramanujacharya-with-sruta-prakasika-com https://archive.org/details/uiiR_brahmasutra-sri-bhashya-of-shri-bhagavad-ramanujacharya-with-sruta-prakasika-com https://archive.org/details/in.ernet.dli.2015.383338 https://archive.org/details/in.ernet.dli.2015.383364 https://archive.org/details/nYWi_sri-bhashyam-of-ramanujacharya-vedanta-sutra-with-shruta-prakashika-tattva-comme	https://vishvasa.github.io/rAmAnujIyam/tattvam/rAmAnujaH/brahma-sUtrANi/shrI-bhAShyam/sudarshana-sUriH/shruta-pradIpikA/	LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sudarshana-sUriH/shruta-prakAshikA_1.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/rAmAnujaH/brahma-sUtrANi/shrI-bhAShyam/sudarshana-sUriH/shruta-prakAshikA/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sudarshana-sUriH/shruta-prakAshikA_1.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/rAmAnujaH/brahma-sUtrANi/shrI-bhAShyam/sudarshana-sUriH/shruta-prakAshikA/v1/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sudarshana-sUriH/shrutaprakAshikA-avatarikA_en.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/theses/Atmasiddhi-samIxA.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/yAmunaH/siddhi-trayam/Atmasiddhi-samIxA/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/theses/aShTAxarI-thesis.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/misc/aShTAxarI_adhyayanam/	LLM-gemini-4-neon	
@@ -15250,7 +15250,7 @@ vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/ahobila-maThaH_shrI-vaiShNava-sadAchAra
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/clooney_nitya-granthaH.pdf		https://vishvasa.github.io/rAmAnujIyam/kriyA/rAmAnujaH/nitya-granthaH/Clooney/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/dakShiNa-kalArya-samayAchAra-patrikA.pdf	https://archive.org/details/Vaishvadeva https://archive.org/details/Vaishvadeva/daxiNakalArya-samayAchara-patrika/	https://vishvasa.github.io/rAmAnujIyam/kriyA/lokAchArya-shAkhA/shAstra-virodha-samayAchara-patrika/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/done/hindu-monastic-code.pdf		https://vishvasa.github.io/kalpAntaram/dharmaH/nibandhaH/en/srirama-achari_hindu-monastic-code/	LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/done/samAshrayaNa-in-shrivaishnavism.pdf	https://archive.org/details/Vaishvadeva		LLM-claude	
+vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/done/samAshrayaNa-in-shrivaishnavism.pdf	https://archive.org/details/Vaishvadeva	https://vishvasa.github.io/rAmAnujIyam/kriyA/articles/samAshrayaNam_shrIlatA/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/dr-nvs-swamy_apastambha-gruhya-sutras_ta.pdf	https://archive.org/details/prasiddha-veda-mantra-sangrahaH	https://vishvasa.github.io/kalpAntaram/dharmaH/nibandhaH/en/sadagopan_org/sv028_apastambha-gruhya-sutras/	LLM-gemini-4-neon	add
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/dt-tAtAchAryaH_sampradAya-pradIpaH.pdf	https://archive.org/details/Vaishvadeva		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/dt-tAtAchAryaH_sampradAya-pradIpaH_cropped.pdf	https://archive.org/details/Vaishvadeva		LLM-claude	
