@@ -11009,6 +11009,8 @@ vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/vedAnta-outline.pdf	https://web.ar
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/vedAnta-relevance_gangolli.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T		LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/aitareyopaniShat.pdf			LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavad-gItA.pdf			LLM-claude	
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavad-gItA_01-09.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavadgItA_10-18.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/devI-mAhAtmya.pdf			LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/kaThopaniShat.pdf			LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/kenopaniShat.pdf	https://archive.org/details/dli.ministry.26135		LLM-claude	
@@ -11185,6 +11187,8 @@ vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/bhArgava-rAghavIyam.pdf		http
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/bhAvArtha-bodhinI-TIkA.pdf		https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/avadhI/tulasI-dAsaH/rAma-charita-mAnasa/rAmabhadra-TIkA/	LLM-gemini-4-neon	
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/bhAvArtha-bodhinI-errata.pdf		https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/avadhI/tulasI-dAsaH/rAma-charita-mAnasa/rAmabhadra-TIkA/shuddhi-patram/	LLM-gemini-4-neon	
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/brahma-sUtra-bhAShyam.pdf			LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/gItA-bhAShyam/1.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
+vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/gItA-bhAShyam/2.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/gIta-rAmAyaNam.pdf		https://vishvasa.github.io/rAmAyaNam/kAvyam/padyam/rAmabhadrAchAryaH/gIta-rAmAyaNam/	LLM-gemini-4-neon	
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/mAnasa-kathA.pdf		https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/avadhI/tulasI-dAsaH/rAma-charita-mAnasa/rAmabhadra-mAnasa-kathA/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/mahAvIrI_hi_2021.pdf		https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/avadhI/tulasI-dAsaH/rAma-charita-mAnasa/rAmabhadra-TIkA/hanumAn-chAlIsA-mahAvIrI/	LLM-gemini-4-neon	
@@ -11220,7 +11224,7 @@ vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/dt-tAtAchAryaH/mImAMsAbhyudayaH.pdf			L
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/dt-tAtAchAryaH/sharIra-siddhiH.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/dt-tAtAchAryaH/vAvadUka-kautUhalam.pdf	https://archive.org/details/kRShNa-tAtAchArya-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/kRShNa-tAtadeshikaH/vAvadUka-kutUhalam/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/dt-tAtAchAryaH/vishiShTAdvaita-siddhiH.pdf	https://archive.org/details/Visistadvaita.Siddhi	https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/DT-tAtAchAryaH/vishiShTAdvaita-siddhiH/	LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/ennAchchAn-dAsaH_gItAbhAShya-rahasyArtha-sangrahaH.pdf	https://archive.org/details/ŚrīBhashyaOfRamanujaASRVolume4/NityaGranthaAsr		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/ennAchchAn-dAsaH_gItAbhAShya-rahasyArtha-sangrahaH.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/es-varadAchAryaH_tattva-sudhA_1.pdf	https://archive.org/details/shrI-vaiShNava-kAvyAni/		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/gopAla-deshikaH/shrI-tattva-siddhAnjanam.pdf	https://archive.org/details/shrI-vaiShNava-tattva-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/sAxAd-vedAnta-rAmAnujaH/shrI-tattva-siddhAnjanam/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/gopAla-deshikaH/shrI-tattva-siddhAnjanam_alt.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/sAxAd-vedAnta-rAmAnujaH/shrI-tattva-siddhAnjanam/	LLM-claude	
