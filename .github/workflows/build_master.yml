@@ -10,13 +10,20 @@ on:
       logLevel:
         default: 'warning'
 
+# Serialize all runs that push to gh-pages. Concurrent force-pushes race and
+# fail with "cannot lock ref 'refs/heads/gh-pages'". Indexing now runs inline
+# in this job, so this lock is the only gh-pages writer.
+concurrency:
+  group: gh-pages
+  cancel-in-progress: false
+
 jobs:
   transform:
     # Workaround for https://github.com/actions/runner-images/issues/6680
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     permissions:
       contents: write
-      actions: write
     steps:
       - name: Inject slug/short variables
         uses: rlespinasse/github-slug-action@v4.4.1
@@ -63,15 +70,40 @@ jobs:
           publish_dir: ./build_github
           publish_branch: gh-pages
           force_orphan: true # git history growth - even on non-src branches - makes cloning slow.
-      - name: Trigger indexing
-        if: ${{ steps.deploy.conclusion == 'success'}}
-        uses: actions/github-script@v9
+      - name: Set up Node.js
+        id: setup_node
+        if: steps.deploy.conclusion == 'success'
+        uses: actions/setup-node@v7
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          script: |
-            await github.rest.actions.createWorkflowDispatch({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              workflow_id: 'index_pages.yml',
-              ref: 'master',
-            })
+          node-version: '24'
+      - name: Add swap space for pagefind
+        id: add_swap
+        if: steps.deploy.conclusion == 'success'
+        # Measured peak RSS ~17 GB on large corpora (e.g. vedAH_yajuH: 12.5k
+        # pages / ~2.6M words), but runners only have ~15 GB RAM. Without extra
+        # swap the kernel OOM-kills pagefind ("operation was canceled") or the
+        # box thrashes until "runner lost communication".
+        run: |
+          sudo fallocate -l 16G /swapfile-pagefind || sudo dd if=/dev/zero of=/swapfile-pagefind bs=1M count=16384
+          sudo chmod 600 /swapfile-pagefind
+          sudo mkswap /swapfile-pagefind
+          sudo swapon /swapfile-pagefind
+          free -h
+      - name: Build pagefind search index
+        id: build_index
+        if: steps.deploy.conclusion == 'success'
+        # Pinned pagefind; indexes the fresh build output in place (no separate
+        # multi-GB gh-pages checkout like the old index_pages.yml workflow).
+        run: |
+          rm -rf build_github/pagefind
+          npx --yes pagefind@1.6.0 --site build_github --output-path build_github/pagefind
+          du -sh build_github/pagefind
+      - name: Deploy site with index
+        id: deploy_index
+        if: steps.build_index.conclusion == 'success'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./build_github
+          publish_branch: gh-pages
+          force_orphan: true # git history growth - even on non-src branches - makes cloning slow.
