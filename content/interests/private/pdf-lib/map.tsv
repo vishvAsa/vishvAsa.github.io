@@ -10995,7 +10995,7 @@ vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/adhyAtma-yoga.pdf	https://archive.
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/avasthA-traya.pdf	https://archive.org/details/wg121		LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/basic-tenets.pdf	https://web.archive.org/web/20160110052233/http://trentbrown.in.s205663.gridserver.com/buddhism-and-agriculture-the-philosophy-of-masanobu-fukuoka/		LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/bhagavad-gItA-realization.pdf		https://vishvasa.github.io/AgamaH_brAhmaH/shAnkara-darshanam/tattvam/sachchidAnandendraH/en/gItA-sAdhana-sopAna/	LLM-gemini-4-neon	
-vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/bhagavad-gItA-teachings.pdf	https://archive.org/stream/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series/ASS_039_Samskara_Ratnamala_of_Bhatta_Gopinatha_Dikshita_Part_2_-_KS_Agase_1899#page/n35/mode/2up		LLM-claude	
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/bhagavad-gItA-teachings.pdf	https://archive.org/stream/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series/ASS_039_Samskara_Ratnamala_of_Bhatta_Gopinatha_Dikshita_Part_2_-_KS_Agase_1899#page/n35/mode/2up	https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/sachchidAnandendraH/gangolli_principal-teachings_en/	LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/brahmavidyA.pdf			LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/essential_shankara_gangolli.pdf	https://web.archive.org/web/20160110052233/http://trentbrown.in.s205663.gridserver.com/buddhism-and-agriculture-the-philosophy-of-masanobu-fukuoka/		LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/en/gateway-to-the-upanishads.pdf		https://vishvasa.github.io/AgamaH_brAhmaH/shAnkara-darshanam/tattvam/sachchidAnandendraH/en/gateway-to-the-upanishads/	LLM-gemini-4-neon	add
@@ -11012,7 +11012,13 @@ vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/aitareyopaniShat.pdf			LLM-claude
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavad-gItA.pdf			LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavad-gItA_01-09.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavadgItA_10-18.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavadgItArtha-sarvasva.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/sachchidAnandendraH/bhagavadgItArtha-sarvasva_kn/	LLM-gemini-4-neon	add
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavadgIteya_upanyAsagaLu_1.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/sachchidAnandendraH/bhagavadgIteya_upanyAsagaLu/	LLM-gemini-4-neon	add
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavadgIteya_upanyAsagaLu_2.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/sachchidAnandendraH/bhagavadgIteya_upanyAsagaLu/	LLM-gemini-4-neon	add
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavadgitA-sAra-vichAra.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/sachchidAnandendraH/bhagavadgItA-sAra-vichAra_kn/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/devI-mAhAtmya.pdf			LLM-claude	
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/gItA-manana.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/sachchidAnandendraH/gItA-manana_kn/	LLM-gemini-4-neon	add
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/gItA-shAstrArtha-viveka.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/sachchidAnandendraH/gItA-shAstrArtha-viveka_kn/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/gItArtha-chandrike.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/kaThopaniShat.pdf			LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/kenopaniShat.pdf	https://archive.org/details/dli.ministry.26135		LLM-claude	
@@ -11022,6 +11028,7 @@ vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/mukunda-mAlA.pdf			LLM-claude
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/prashnopaniShat.pdf			LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/raghuvaMsha.pdf			LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/saMskRta-prathama-pustakam.pdf			LLM-claude	
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/shrImad-bhagavadgIteya_sAra.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/sachchidAnandendraH/shrImad-bhagavadgIteya_sAra_kn/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/shuddha-shankara-prakriyA-bhAskara.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T		LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/sugamA.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T		LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/taittirIyopaniShat.pdf	https://archive.org/details/178-taittiriyopanisad-with-six-commentaries		LLM-claude	
@@ -15494,6 +15501,7 @@ vv-pdfs:misc-science/paranormal/krohn_eternal-consciousness.pdf		https://vishvas
 vv-pdfs:misc-science/paranormal/stevenson_career.pdf		https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/bases/1_observation/alaukika-kathAH/articles/stevenson_half-a-career-with-the-paranormal/	LLM-gemini-4-neon	add
 vv-pdfs:misc-science/sharmA-sr_indian-astronomical-instruments-catalogue.pdf	https://archive.org/details/shrI-vaiShNava-kAvyAni	https://vishvasa.github.io/jyotiSham/observation/history/hindu/sarma_astronomical-instruments/	LLM-claude	
 vv-pdfs:misc-science/sustainability/murphy_energy-human-ambitions.pdf	https://archive.org/details/in.ernet.dli.2015.368566	https://vishvasa.github.io/notes/power/sustainability/articles/tom_murphy/energy_human-ambitions_finite-planet/	LLM-claude	
+vv-pdfs:mixed/AnandAshramaH/bhagavad-gItA_kAshmIra-pAThaH_sn-tADapatrIkaraH_1939.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:mixed/AnandAshramaH/bhagavad-gItA_paishAcha-bhAShyam_1933.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:mixed/AnandAshramaH/gautamaH/dharma-sUtram_mitAkSharA_1931.pdf	https://sites.utexas.edu/sanskrit/resources/dharmasastra/maskarin-gautamadharmasutra/	https://vishvasa.github.io/vedAH_sAma/sUtram/gautama-dharma-sUtram/sarva-prastutiH/	manual	
 vv-pdfs:mixed/AnandAshramaH/vAsudeva-shAstrI-abhyankaraH/advaitAnkura-vyAkhyA_bhagavad-gItA-01-02_1938.pdf	https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEzNjM4&pageno=MjI0MjQyNjk5NTk=	https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	
