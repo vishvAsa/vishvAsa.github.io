@@ -11013,6 +11013,7 @@ vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavad-gItA.pdf			LLM-claude
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavad-gItA_01-09.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/bhagavadgItA_10-18.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/devI-mAhAtmya.pdf			LLM-claude	
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/gItArtha-chandrike.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/kaThopaniShat.pdf			LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/kenopaniShat.pdf	https://archive.org/details/dli.ministry.26135		LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/mANDUkyopaniShat.pdf			LLM-claude	
@@ -11026,6 +11027,7 @@ vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/sugamA.pdf	https://archive.org/det
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/kn/taittirIyopaniShat.pdf	https://archive.org/details/178-taittiriyopanisad-with-six-commentaries		LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/sa/IshAvAsyopaniShat.pdf			LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/sa/aitareyopaniShat.pdf			LLM-claude	
+vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/sa/gItA-shAstrArtha-vivekaH.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/sachchidAnandendraH_gItA-shAstrArtha-vivekaH/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/sa/gItA-shAstropadesha-sopAna-panktiH.pdf		https://vishvasa.github.io/AgamaH_brAhmaH/shAnkara-darshanam/tattvam/sachchidAnandendraH/gItA-shAstropadesha-sopAna-panktiH/	LLM-gemini	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/sa/kenopaniShat.pdf	https://archive.org/details/dli.ministry.26135		LLM-claude	
 vv-pdfs:AgamaH/brAhmaH/sachchidAnandendraH/sa/taittirIyopaniShat.pdf	https://archive.org/details/178-taittiriyopanisad-with-six-commentaries		LLM-claude	
