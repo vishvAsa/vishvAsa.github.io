@@ -4,10 +4,10 @@
       "title": "Granthamala",
       "last_message_id": 1108,
       "last_message_date": "2026-12-04T08:40:33+00:00",
-      "backfill_status": "in_progress_up_to_1108",
+      "backfill_status": "complete",
       "failed_ids": [500],
-      "updated_at": "2026-12-07T09:40:00+00:00",
-      "notes": "Channel history up to msg 1108 (2026-12-04T08:40:33+00:00) indexed; future runs using `curation_utils.social.telegram download --chat Granthamala --pdfs-only --state-file ...` will only fetch messages with id > 1108."
+      "updated_at": "2026-12-11T07:30:00+00:00",
+      "notes": "Full backfill done 2026-12-11: 447 message ids downloaded, 438 ingested into granthasangrahaH, 9 skipped as duplicates/2-up scans of existing files. [500] Artha Sangraha Hindi is broken upstream (File lives in another DC, repeated GetFileRequest timeouts) and needs an external copy. Message 1016 was already in the library at identical size; 1044 is a lower-resolution scan of the existing bhagavad-dhyAna-sopAnam.pdf and was discarded. Future runs using `curation_utils.social.telegram download --chat Granthamala --pdfs-only --state-file ...` will only fetch messages with id > 1108."
     }
   }
 }
