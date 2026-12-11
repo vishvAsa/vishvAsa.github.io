@@ -1,0 +1,15 @@
+{
+  "chats": {
+    "-1003707039636": {
+      "title": "Granthamala",
+      "last_message_id": 1108,
+      "last_message_date": "2026-12-04T08:40:33+00:00",
+      "backfill_status": "complete",
+      "failed_ids": [
+        500
+      ],
+      "updated_at": "2026-12-11T07:30:00+00:00",
+      "notes": "Full backfill done 2026-12-11: 452 message ids downloaded, 443 ingested into granthasangrahaH, 10 duplicate/2-up uploads of existing files skipped (or discarded), 1 already-broken upstream. [500] Artha Sangraha Hindi is broken on Telegram's side (File lives in another DC, repeated GetFileRequest timeouts) and needs an external copy. [187] Sri Ahobila Matham Acharya Vaibhavam was recovered late and placed at itihAsaH/india/vaiShNava/shrIvaiShNavam/ahobilam/ahobila-matha-AchArya-vaibhavam.pdf. Message 1016 was already in the library at identical size; 1044 is a lower-resolution scan of the existing bhagavad-dhyAna-sopAnam.pdf and was discarded. Verified 2026-12-11 that the channel has no posts after id 1108. Future runs using `curation_utils.social.telegram download --chat Granthamala --pdfs-only --state-file ...` will only fetch messages with id > 1108."
+    }
+  }
+}
