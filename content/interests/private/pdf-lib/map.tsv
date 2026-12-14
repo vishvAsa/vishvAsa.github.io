@@ -11366,6 +11366,7 @@ vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/mumukShu-paDi.pdf		https:/
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/puttUr/panchama-paxa-shata-dUShaNI.pdf	https://archive.org/details/ppsd-pki-ao	https://vishvasa.github.io/rAmAnujIyam/tattvam/lokAchArya-shAkhA/puttUr-kRShNa-svAmI/panchama-paxa-shata-dUShaNI/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/puttUr/shrI-bhAShya-dramiDAgama.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/puttUr/shrI-tattva-sarvasvam.pdf	https://archive.org/details/sts-pki-ao	https://vishvasa.github.io/rAmAnujIyam/tattvam/lokAchArya-shAkhA/puttUr-kRShNa-svAmI/shrI-tattva-sarvasvam/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/shrIvachana-bhUShaNam_alt.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/lokAchArya-shAkhA/lokAchAryaH/shrI-vachana-bhUShaNam/	LLM-gemini-4-hydrogen	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/shrIvachana-bhUShaNam_en.pdf	https://archive.org/details/lokAchAryAdi-tattva-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/lokAchArya-shAkhA/lokAchAryaH/shrI-vachana-bhUShaNam/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/shrIvachana-bhUShaNam_en_au.pdf	https://archive.org/details/lokAchAryAdi-tattva-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/lokAchArya-shAkhA/lokAchAryaH/shrI-vachana-bhUShaNam/en/rAma_au/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/shrIvachana-bhUShaNam_kn.pdf	https://archive.org/details/lokAchAryAdi-tattva-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/lokAchArya-shAkhA/lokAchAryaH/shrI-vachana-bhUShaNam/	LLM-claude	
@@ -11701,6 +11702,7 @@ vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/IshAvAsyopaniShat_deshika-bhA
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/IshAvAsyopaniShat_sampath-iyengAr_alt_en.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/IshAvAsyopaniShat_sampath-iyengAr_en.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/IshAvAsyopaniShat_shaD-vyAkhyA.pdf	https://archive.org/details/ŚrīBhashyaOfRamanujaASRVolume4/NityaGranthaAsr	https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/IshAvAsyopaniShat/shrI-vaiShNavAH/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/kUra-nArAyaNa-muniH_IshAvAsyopaniShat-prakAshikA.pdf		https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/IshAvAsyopaniShat/shrI-vaiShNavAH/sarva-prastutiH/	LLM-gemini-4-hydrogen	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/kaThopaniShat_ranga-rAmAnuja-bhAShyam_kc-varadAchArI_1948.pdf			LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/kaThopaniShat_ranga-rAmAnuja-bhAShyam_kc-varadAchArI_1984.pdf	https://archive.org/details/vaikhAnasa-kalpaH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/muNDaka_bhAShya-chatuShTayam_asr.pdf			LLM-claude	
@@ -15494,6 +15496,7 @@ vv-pdfs:kAvyam/vvs-aiyar_kamba-ramayanam-a-study.pdf		https://vishvasa.github.io
 vv-pdfs:kalpaH/ApastambaH/paribhAShA-sUtrANi.pdf	https://archive.org/details/shrauta-sUtra-sagrahaH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/shrautam/sarva-prastutiH/24_kAmyAH_iShTayaH/01_paribhAShA/TIkA/kapardi-haradattau_24_paribhAShA/	LLM-claude	
 vv-pdfs:kalpaH/ApastambaH/shrInivAsa-deshikaH/apara-prayogaH.pdf	https://archive.org/details/apastambiya-apara-prayogah	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/shrInivAsa-deshikaH/02_apara-prayogaH/	LLM-gemini	
 vv-pdfs:kalpaH/ApastambaH/shrInivAsa-deshikaH/pUrva-prayogaH.pdf	https://archive.org/details/apastambiya-purvaprayoga-ghanapathi-vaduvur-veeravalli-srinivasadesikacharya	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/shrInivAsa-deshikaH/01_pUrva-prayogaH/	LLM-gemini	
+vv-pdfs:kalpaH/ApastambaH/sudarshanAchAryaH_Apastamba-gRhya-sUtra-tAtparya-darshanam.pdf		https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/TIkAH/sudarshana-tAtparyadarshanam/	LLM-gemini-4-hydrogen	add
 vv-pdfs:kalpaH/AshvalAyanaH/gRhya-sUtram_devasvAmI.pdf	https://archive.org/download/ANoteOnEnglishAndModernSanskritHansHenrichHock	https://vishvasa.github.io/vedAH_Rk/shAkalam/sUtram/AshvalAyanaH/gRhyam/TIkAH/devasvAmI-bhAShyam/	LLM-claude	
 vv-pdfs:kalpaH/AshvalAyanaH/shrauta-sUtram_devatrAta/2.pdf	https://archive.org/details/Jyotirmimansa https://archive.org/details/jyotirjyotismimamsaofnilakanthainvestigationsintoastronomicaltheoriessarmak.v.vishveshvaranand_958_P		LLM-claude	
 vv-pdfs:kalpaH/AshvalAyanaH/shrauta-sUtram_siddhAntI_1.pdf	https://archive.org/details/Mansa_Tattva_Viveka_of_Visvanatha_Nyayapanchanana_Jagannatha_Sastri_Hoshing_1927_SBT		LLM-claude	
@@ -15548,6 +15551,7 @@ vv-pdfs:kalpaH/mattUru/agni-chayanam.pdf		https://vishvasa.github.io/vedAH_yajuH
 vv-pdfs:kalpaH/mattUru/agni-chayanam_img.pdf	https://archive.org/details/mattUru-shrauta-prayogaH		LLM-claude	
 vv-pdfs:kalpaH/mattUru/darsha-pUrNamAsAdi.pdf		https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/shrautam/paddhatiH/mattUrutaH/1/prayogaH/	LLM-gemini-4-neon	
 vv-pdfs:kalpaH/nanda-paNDitaH_parAshara-smRti-vidvan-manoharA.pdf	https://archive.org/details/AmukthamalyadaVedhamuVenkatarayaShastri	https://vishvasa.github.io/kalpAntaram/dharmaH/smRtiH/parAsharaH/nanda-paNDitaH/	LLM-claude	
+vv-pdfs:kalpaH/nibandhAntaram/smRti-ratnAkaraH.pdf		https://vishvasa.github.io/kalpAntaram/dharmaH/nibandhaH/smRtiratnAkaraH/	LLM-gemini-4-hydrogen	add
 vv-pdfs:kalpaH/olivelle_dharmasutras.pdf	https://archive.org/stream/paNDit-papers/AklujkarAEarlyHistorySktSuprem#page/n9/mode/2up	https://vishvasa.github.io/kalpAntaram/dharmaH/smRtiH/olivelle_dharmasutras/	LLM-claude	
 vv-pdfs:kalpaH/satya-sharmA_muNDa-panchAyats.pdf		https://vishvasa.github.io/kalpAntaram/dharmaH/nibandhaH/vishvAsaH/meta-dharma/articles/satyan-sharma_munda-parha-panchayats/	LLM-gemini-4-neon	add
 vv-pdfs:kalpaH/sen-bag_shulba-sUtras.pdf	https://archive.org/details/shrauta-sUtra-sagrahaH https://web.archive.org/web/20110525204923/http://www.bbc.co.uk/religion/religions/hinduism/history/history5.shtml	https://vishvasa.github.io/vedAH_yajuH/meta/articles/sen-bAg_on_shulba-sUtras/	LLM-claude	
@@ -15589,6 +15593,7 @@ vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/dt-tAtAchAryaH_sampradAya-pradIpaH.pdf	
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/dt-tAtAchAryaH_sampradAya-pradIpaH_cropped.pdf	https://archive.org/details/Vaishvadeva	https://vishvasa.github.io/rAmAnujIyam/kriyA/venkaTa-nAtha-shAkhA/gopAla-deshika-shAkhA/tirumalai-tAtAryaH_sampradAya-pradIpaH/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/ekAdashI-nirNayaH.pdf		https://vishvasa.github.io/rAmAnujIyam/kriyA/rAmAnanda-shAkhA/balarAmAchAryaH_ekAdashI-nirNayaH/	LLM-gemini-4-hydrogen	add
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/fasts-feasts-and-festivals-in-hinduism_v4.pdf		https://vishvasa.github.io/rAmAnujIyam/kriyA/articles/anbil-rAmasvAmI_fasts-feasts-festivals/	LLM-gemini-4-neon	
+vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/gopAla-deshikaH_Ahnikam_AhnikArtha-prakAshikA_Ahnika-sheShaH.pdf		https://vishvasa.github.io/rAmAnujIyam/kriyA/venkaTa-nAtha-shAkhA/gopAla-deshika-shAkhA/gopAla-deshikaH/Ahnikam_AhnikArtha-prakAshikA/	LLM-gemini-4-hydrogen	add
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/kriyA-kairava-chandrikA_1.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/pAdma-saMhitA/3_kriyA/kriyA-kairava-chandrikA/	LLM-gemini-4-hydrogen	add
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/kriyA-kairava-chandrikA_2.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/pAdma-saMhitA/3_kriyA/kriyA-kairava-chandrikA/	LLM-gemini-4-hydrogen	add
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/laghv-Ahnikam.pdf	https://archive.org/details/Vaishvadeva https://archive.org/details/Vaishvadeva/laghvAhnikam	https://vishvasa.github.io/rAmAnujIyam/kriyA/venkaTa-nAtha-shAkhA/gopAla-deshika-shAkhA/koLHiyAla-ranga-rAmAnujaH/laghv-Ahnikam/	LLM-claude	
@@ -15884,6 +15889,7 @@ vv-pdfs:purANam/pullela-shrIrAmachandraH/rAmAyaNam/4-kiShkindhA.pdf			LLM-claude
 vv-pdfs:purANam/pullela-shrIrAmachandraH/rAmAyaNam/5-sundara.pdf			LLM-claude	
 vv-pdfs:purANam/rAmAyaNam/l-shrIdhar_hanumat-prabhAvam.pdf	https://archive.org/details/purANa-studies	https://vishvasa.github.io/rAmAyaNam/meta/articles/sridhar_hanumat-prabhAvam/	LLM-gemini-4-neon	add
 vv-pdfs:purANam/rAmAyaNam/vAlmIki-bhAva-dIpaH.pdf		https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/drAviDa-pAThaH/TIkA/anantAchArya-vAlmIkibhAvadIpaH/	LLM-gemini-4-hydrogen	add
+vv-pdfs:purANam/rAmAyaNam/vAlmIki-rAmAyaNam_bhUSaNA.pdf		https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/drAviDa-pAThaH/TIkA/govindarAja-bhUShaNam/	LLM-gemini-4-hydrogen	add
 vv-pdfs:purANam/rAmAyaNam/varadAchAri-shaThakopaH_sundara-kANDam.pdf	https://archive.org/details/purANa-studies	https://vishvasa.github.io/rAmAyaNam/meta/articles/sadagopan_sundara-kANDam/	LLM-gemini-4-neon	add
 vv-pdfs:purANam/ranganAtha-sharmA_vyAsa-rahasyam_kn.pdf	https://archive.org/details/wg1234	https://vishvasa.github.io/mahAbhAratam/meta/articles/ranganAthaH_vyAsa-rahasya/	LLM-claude	
 vv-pdfs:purANam/tryambaka-yajvA_dharmAkUtam/1-bAla.pdf		https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/drAviDa-pAThaH/TIkA/tryambaka-makhI_dharmAkUtam/1-bAla/	LLM-claude	
