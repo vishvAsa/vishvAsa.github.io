@@ -11137,6 +11137,8 @@ vv-pdfs:AgamaH/snuviskis_vaisesika-sources-in-east-asia.pdf	https://archive.org/
 vv-pdfs:AgamaH/sthAneshvaraH/shakti.pdf		https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/tantrAgamAH/sthAneshvaraH/shakti/	LLM-claude	
 vv-pdfs:AgamaH/sthAneshvaraH/tantric-mantras.pdf		https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/tattvam/mantraH/articles/sthAneshvaraH/sthAneshvara_mantra_intro/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/sthAneshvaraH/visualization-in-hindu-practice.pdf		https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/tantrAgamAH/sthAneshvaraH/visualization-in-hindu-practice/	LLM-gemini-4-neon	add
+vv-pdfs:AgamaH/vaiShNavaH/Agama_Pramanyam_rAmamishashAstri_edition.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/yAmunaH/Agama-prAmANyam/	LLM-gemini-4-hydrogen	
+vv-pdfs:AgamaH/vaiShNavaH/bhAskaraH_brahma-sUtra-bhAShyam.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/bhAskaraH/sarva-prastutiH/	LLM-gemini-4-hydrogen	
 vv-pdfs:AgamaH/vaiShNavaH/gauDIyam/bhaktivinoda-ThAkuraH/navadvIpa-dhAma-mAhAtmyam_1st-eng.pdf	https://archive.org/details/in.ernet.dli.2015.368566	https://vishvasa.github.io/AgamaH_vaiShNavaH/rAgAnuga-bhakti-parAH/kAvyam/bhakti-vinodaH/navadvIpa-dhAma-mAhAtmyam/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/gauDIyam/bhaktivinoda-ThAkuraH/navadvIpa-dhAma-mAhAtmyam_bhAnu-svAmI.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/rAgAnuga-bhakti-parAH/kAvyam/bhakti-vinodaH/navadvIpa-dhAma-mAhAtmyam/	LLM-dedup-slug	
 vv-pdfs:AgamaH/vaiShNavaH/gauDIyam/rAdhAgovinda-nAthaH_caitanya-sampradayas-acintya-bhedabheda-siddhanta.pdf	https://archive.org/details/in.ernet.dli.2015.368566	https://vishvasa.github.io/AgamaH_vaiShNavaH/rAgAnuga-bhakti-parAH/tattvam/articles/radhagovinda-nath_acintya-bhedabheda/	LLM-claude	
@@ -11166,8 +11168,10 @@ vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/nArAyaNa-paNDitAchAryaH/madhvAmRta-mahArNavaH_
 vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/padmanAbha-sUriH_padArtha-sangrahaH.pdf	https://archive.org/details/padArtha-sangrahaH	https://vishvasa.github.io/mAdhvam/tattvam/padma-nAbhaH/padArtha-sangrahaH/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/prahlAdAchAr/epistemology-in-indian-philosophy.pdf		https://vishvasa.github.io/mAdhvam/meta/articles/prahladachar_epistemology-in-indian-philosophy/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/prahlAdAchAr/vedApauruSheyatva.pdf		https://vishvasa.github.io/mAdhvam/meta/articles/prahladachar_vedapaurusheyatva/	LLM-gemini-4-neon	add
+vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/satyadhyAna-tIrthaH_chandrikA-maNDanam.pdf		https://vishvasa.github.io/mAdhvam/tattvam/satya-dhyAna-tIrthAH/chandrikA-maNDanam/	LLM-gemini-4-hydrogen	
 vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/shrIsha-rAvaH/klostermaier-critique.pdf		https://vishvasa.github.io/mAdhvam/meta/articles/shrisha-rao_klostermaier-critique/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/taDipatri-keshava/vishiShTAdvaita-vishleShaNa-vivechanam.pdf		https://vishvasa.github.io/mAdhvam/tattvam/taDipatri-keshavaH/contra-vishiShTAdvaita/	LLM-gemini-4-neon	
+vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/vanamAli-mishraH_madhva-mukhAlankAraH.pdf		https://vishvasa.github.io/mAdhvam/tattvam/pramANa-sankalanam/vanamali-venidatta_madhvamukhalamkara/sarva-prastutiH/	LLM-gemini-4-hydrogen	
 vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/vyAsatIrthaH_bhedojjIvanam_ShaT-TippaNI.pdf	https://archive.org/details/wg1234	https://vishvasa.github.io/mAdhvam/tattvam/vyAsa-tIrthaH/bhedojjIvanam/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/pAncharAtram/Jayakhya_Samhita_clear_scan.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/jayAkhya-saMhitA/	LLM-dedup-slug	
 vv-pdfs:AgamaH/vaiShNavaH/pAncharAtram/aShTAkShara-brahmavidyA-nAradIya-kalpaH.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/nAradaH/aShTAxara-brahma-vidyA/	LLM-gemini-4-neon	
