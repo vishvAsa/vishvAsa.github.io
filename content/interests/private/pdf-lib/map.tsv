@@ -11307,6 +11307,7 @@ vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/rAghavAbhyudayam.pdf		https:/
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/rAghava-sevA-vidhiH.pdf		https://vishvasa.github.io/rAmAnujIyam/kriyA/rAmAnanda-shAkhA/rAmabhadraH_rAghava-sevA-vidhiH/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/rAma-stava-rAja-stotra-bhAShyam.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/rAmAnanda-shAkhA/rAma-stava-rAja-stotra-bhAShyam/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/rAsa-panchAdhyAyI-vimarshaH.pdf		https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/meta/articles/rasa-panchAdhyAyi-vimarshaH/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/rcm-dates.pdf		https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/avadhI/tulasI-dAsaH/rAma-charita-mAnasa/rAmAdhAra-sharmA_rcm-dates/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/sItA-rAma-vivAha-darshanam.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/rAmAnanda-shAkhA/sItA-rAma-vivAha-darshanam/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/sandhyopAsanA.pdf		https://vishvasa.github.io/rAmAnujIyam/kriyA/rAmAnanda-shAkhA/rAmabhadraH_sandhyopAsanA/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/shvetAshvatara-bhAShyam.pdf		https://vishvasa.github.io/vedAH_yajuH/taittirIyam/shvetAshvataropaniShat/rAmabhadraH/	LLM-gemini-4-hydrogen	
@@ -11383,6 +11384,7 @@ vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Vedanta_Karikavali_Vimarsh_By_Kedar_Pra
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Vedanta_Vaadavali.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/anandALvAr_vedAnta-vAdAvalI/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Vedanta_Vaadavali_gm207.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/anandALvAr_vedAnta-vAdAvalI/	LLM-gemini-4-hydrogen	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Vedantamartanda_Murlidharacharya_Better_Scan.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/misc/muralIdharAchAryaH_vedAnta-mArtANDaH/	LLM-dedup-slug	add
+vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Vishistadwait_Siddhant_ka_Vistrit_Vivechan_Sri_Tribhuvan_Das_Ji.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/parichaya-sanxepAH/hi/tribhuvana-dAsa_vishiShTAdvaita-vedAnta-vivechana/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Visistadvaita_Vijaya_Vol__2.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/koLHiyAla-ranganAthAchAryaH/vishiShTAdvaita-vijayaH_2/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Visistadvaita_Vijaya_Vol__2_tiny.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/koLHiyAla-ranganAthAchAryaH/vishiShTAdvaita-vijayaH_2/	LLM-gemini-4-hydrogen	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Visistadvaitasiddhi_better_scan_but_some_Missing_Pages.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/DT-tAtAchAryaH/vishiShTAdvaita-siddhiH/	LLM-gemini-4-hydrogen	
@@ -11480,7 +11482,7 @@ vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/kenopaniShada_svAmI_tribhuvana_dAsa.pdf
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/kenopaniShada_svAmI_tribhuvana_dAsa_tiny.pdf		https://vishvasa.github.io/vedAH_sAma/jaiminIyam/AraNyakam/upaniShad-brAhmaNam/04/10_kenopaniShat/tribhuvana-dAsaH_hi/	LLM-gemini-4-hydrogen	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/kirITi-venkaTAchAryaH_prAmANyavAda-khaNDanam.pdf	https://web.archive.org/web/20100213161220im_/http://newstodaynet.com/images/stories/columns/sharpshot/2008-images/0708-sun2.gif	https://vishvasa.github.io/rAmAnujIyam/tattvam/pramANa-sankalanam/madhva-parapaksha-khandana_pramanyavadakhandana/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/koLHiyAla-ranganAthaH_vishiShTAdvaita-vijayaH.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/koLHiyAla-ranganAthAchAryaH/vishiShTAdvaita-vijayaH_2/	LLM-gemini-4-hydrogen	
-vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/kr-kRShNasvAmI_mudalAyiram_4000-divya-prabandham-v4.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/kr-kRShNasvAmI_mudalAyiram_4000-divya-prabandham-v4.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T	https://vishvasa.github.io/rAmAnujIyam/kAvyam/drAviDam/4k-divya-prabandha/kr-kRShNasvAmI_mudalAyiram_v4/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/kr-kRShNasvAmI_sharaNAgati_en.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/parichaya-sanxepAH/en/kr-kRShNasvAmI_sharaNAgati/	LLM-muse-ember-1.1	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/ks-nArAyaNAchAryaH_basic-concepts-of-visistadvaita.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/parichaya-sanxepAH/en/ks-nArAyaNAchArya_basic-concepts/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/ks-varadAchAryaH_satyAnveShaNam_2.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T	https://vishvasa.github.io/rAmAnujIyam/tattvam/shAnkhAntarANi/navya-mangala-varadAchAryaH/lekhA-sangrahaH/2/	LLM-claude	
@@ -11745,6 +11747,7 @@ vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/rastelli_service-as-an-end-in-itself_pa
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sAra-bodhinI_sampradAya-prakAshikA.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/ahobila-shAkhA/sAra-bodhinI_sampradAya-prakAshikA/	LLM-gemini-4-hydrogen	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sAra-bodhinI_sampradAya-prakAshikA_tiny.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/ahobila-shAkhA/sAra-bodhinI_sampradAya-prakAshikA/	LLM-gemini-4-hydrogen	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sItArAma-sharaNaH/shrI-vaibhavam_hi.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/parichaya-sanxepAH/hi/sItArAma-sharaNaH_shrI-vaibhavam/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sItArAma-sharaNaH/viShNu-tattva-tathA-vaiShNava_hi.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/rAmAnanda-shAkhA/sItArAma-sharaNaH_viShNu-tattva-tathA-vaiShNava_hi/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sadagopan_org/anbil-shrInivAsan_sarasaram-v1.pdf	https://archive.org/details/shrI-vaiShNava-tattva-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/chillarai-rahasyangaL/sadagopan_org/sh086_sarasaram-v1/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sadagopan_org/anbil-shrInivAsan_sarasaram-v2.pdf	https://archive.org/details/shrI-vaiShNava-tattva-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/chillarai-rahasyangaL/sadagopan_org/sh088_sarasaram-v2/	LLM-gemini-4-neon	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sadagopan_org/anbil-shrInivAsan_upakara-sangraham-part-1-v1.pdf	https://archive.org/details/shrI-vaiShNava-tattva-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/chillarai-rahasyangaL/sadagopan_org/av083_upakara-sangraham-part-1-v1/	LLM-gemini-4-neon	add
@@ -12009,7 +12012,7 @@ vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/deshika-prabandham_en/shr
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/deshika-prabandham_en/tiruchchinna-mAlai_en.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/deshika-prabandhAH/en_mysore-ANDavan/tiruchchinna-mAlai_en/	LLM-gemini-4-hydrogen	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/deshika-prabandham_en/tirumantira-chchurukku_en.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/deshika-prabandhAH/en_mysore-ANDavan/tirumantira-chchurukku_en/	LLM-gemini-4-hydrogen	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/deshika-prabandham_kn-sa_1.pdf	https://archive.org/details/deshika-prabandha	https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/deshika-prabandhAH/gopAlAchArya_kn_sa/1960/v1/	LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/gItA-bhAShya-ShaTka_2.pdf			LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/gItA-bhAShya-ShaTka_2.pdf		https://vishvasa.github.io/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/gItA-tAtparya-chandrikA_madhyama-ShaTka/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/gItArtha-sangrahaH_venkaTanAthaH.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/yAmunaH/gItArtha-sangraha-raxA_govindAchAryaH/	LLM-gemini-4-hydrogen	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/gItArtha-sangrahaH_venkaTanAthaH_tiny.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/yAmunaH/gItArtha-sangraha-raxA_govindAchAryaH/	LLM-gemini-4-hydrogen	add
 vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/minor-rahasyas_en.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/chillarai-rahasyangaL/en_srInivAsa-rAghavaH/	LLM-gemini-4-hydrogen	
@@ -12216,6 +12219,7 @@ vv-pdfs:AgamaH/vaiShNavaH/svAmi-nArAyaNa-sampradAyaH/shatAnanda-muniH_hari-vAkya
 vv-pdfs:AgamaH/vaiShNavaH/svAmi-nArAyaNa-sampradAyaH/svAmi-nArAyaNa-darshana-sAra-sangrahaH.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/svAmi-nArAyaNa-sampradAyaH/vaDatAla-paramparA/darshana-sAra-sangrahaH/	LLM-gemini-4-neon	
 vv-pdfs:AgamaH/vaiShNavaH/vAmanadattaH/saMvit-prakAshaH_dyczkowski.pdf	https://archive.org/details/TJkQ_the-samvit-prakash-of-vamanadatta-photocopy-mark-dyczkowski	https://vishvasa.github.io/AgamaH_vaiShNavaH/saMvit-pariNAma-vAdaH/vAmana-dattaH/saMvit-prakAshaH/mark_intro/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vAmanadattaH/saMvit-prakAshaH_vAgIsha-shAstrI.pdf	https://archive.org/details/miZj_samvit-prakash-of-vamanadatta-bhagiratha-prasada-tripathi-vagisha-shastri	https://vishvasa.github.io/AgamaH_vaiShNavaH/saMvit-pariNAma-vAdaH/vAmana-dattaH/saMvit-prakAshaH/tripAThi-bhAgIratha-prastAvaH/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/Abdika-mantra-vivaraNamu.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/Abdika-mantra-vivaraNamu_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/Abdika-mantra-vivaraNamu_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/AgamaH/atriH_samUrtArchanAdhikAraH.pdf	https://archive.org/details/vaikhAnasa-Agama-granthAH https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/atri-saMhitA/samUrtArchanAdhikaraNam/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/AgamaH/bhRguH_khilAdhikAraH.pdf	https://archive.org/details/vaikhAnasa-Agama-granthAH https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/bhRgu-saMhitA/khilAdhikAraH/	LLM-claude	
@@ -12238,7 +12242,8 @@ vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/AgamaH/vaikhAnasAgamam_1.pdf	https://archi
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/AgamaH/vaikhAnasopAkhyAnamu.pdf	https://archive.org/details/vaikhAnasa-Agama-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/AgamaH/vainateya-bhaTTAchAryaH_dhyAna-muktAvalI.pdf	https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/vainateya-dhyAna-muktAvalI/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/AgamaH/vainateya-bhaTTAchAryaH_dhyAna-muktAvalI_tiny.pdf	https://archive.org/details/vaikhAnasa-Agama-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/vainateya-dhyAna-muktAvalI/	LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/alagarkoyil-varalAru_ta_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/alagarkoyil-varalAru_ta.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/articles/alagarkoyil-varalAru_ta/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/alagarkoyil-varalAru_ta_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/articles/alagarkoyil-varalAru_ta/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/archAvatAramu-shrIvaikhAnasulu.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/articles/archAvatAramu-shrIvaikhAnasulu_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/archAvatAramu-shrIvaikhAnasulu_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/dIvi-shrInivAsa-dIxi-stotra-ratnAvalI.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kAvyam/padyam/misc/vikhanAH/stotra-ratnAvalI/	LLM-claude	
@@ -12247,7 +12252,9 @@ vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/de-satyanArAyaNaH_vaikhAnasa-siddhAnta-aur
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/done/colas_visnus-children.pdf		https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/articles/husken-ute/viShNus-children/	LLM-gemini-4-neon	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/dvAdasha-sUktam.pdf	https://archive.org/details/shrI-vidyA-saparyA		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/dvAdasha-sUktam_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/gajendra-mokShamu.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kAvyam/padyam/gajendra-mokShamu_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/gajendra-mokShamu_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/jagan-nAthAchAryaH_IshAvAsyopaniShat.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/upaniShat/jagan-nAthAchAryaH_IshAvAsyopaniShat_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/jagan-nAthAchAryaH_IshAvAsyopaniShat_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/kAlidAsaH_raghuvaMsham_5_narasiMhAchAryaH.pdf		https://vishvasa.github.io/rAmAyaNam/kAvyam/padyam/kAlidAsaH_raghu-vaMsham/sarva-prastutiH/	LLM-dedup-slug	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/kAlidAsaH_raghuvaMsham_5_narasiMhAchAryaH_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
@@ -12256,15 +12263,20 @@ vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/kkc-lakshmi-narasimhan_a-study-of-vaikhana
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/lakShmInArasiMha-bhaTTaH_vaikhAnasAgama-koshaH_1.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/laxmI-narasiMha-koshaH/1/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/mANDlikaH_padma-purANam_4.pdf		https://vishvasa.github.io/purANam_vaiShNavam/padma-purANam/	LLM-dedup-tiny/slug	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/mANDlikaH_padma-purANam_4_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/purANam_vaiShNavam/padma-purANam/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/nArAyaNAShTAkSharI-mahAmantrAnuShThAnam.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/nArAyaNAShTAkSharI-mahAmantrAnuShThAnam_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/nArAyaNAShTAkSharI-mahAmantrAnuShThAnam_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/nArAyaNa-rAmAnujAchAryaH_sharaNAgati-stavamu.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kAvyam/padyam/nArAyaNa-rAmAnujAchAryaH_sharaNAgati-stavamu_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/nArAyaNa-rAmAnujAchAryaH_sharaNAgati-stavamu_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/namas-sumAlu.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kAvyam/padyam/namas-sumAlu_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/namas-sumAlu_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/pArthasArathi-bhaTTAchAryaH_vaikhAnasa-vaibhavamu.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/articles/pArthasArathi-bhaTTAchAryaH_vaikhAnasa-vaibhavamu_te/	LLM-gemini-4-hydrogen	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/pArthasArathi-bhaTTAchAryaH_vaikhAnasa-vaibhavamu_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/paramAtmikopaniShat.pdf	https://archive.org/details/CuCy_unpublished-upanishads-by-pandits-of-adyar-library-and-dr.-c.-kunhan-raja-1938-adyar-library https://archive.org/details/aprakashita-upanishadah-unpublished-upanishads https://archive.org/details/GrihyaSutras/vaikhanasa%20grihya%20sutram%202	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/07_pAramAtmikopaniShat/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/paramAtmikopaniShat_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/07_pAramAtmikopaniShat/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/philosophical-study-of-vaikhanasa-agama-and-visistadvaita_en.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/sathyanArAyaNa_vaikhAnasa-visistadvaita/	LLM-gemini-4-hydrogen	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/prArthanA-sUktam_ta.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/ta/prArthanA-sUktam_ta/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/prArthanA-sUktam_ta_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/pramANa-shlokangaLum_ta.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/pramANa-shlokangaLum_ta/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/pramANa-shlokangaLum_ta_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/rAmAnujAchAryaH_rAmAyaNa-sangrahamu.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kAvyam/padyam/rAmAnujAchArya_rAmAyaNa-sangrahamu_te/	LLM-gemini-4-hydrogen	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/rAmAnujAchAryaH_rAmAyaNa-sangrahamu_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kAvyam/padyam/rAmAnujAchArya_rAmAyaNa-sangrahamu_te/	LLM-claude	
@@ -12274,6 +12286,8 @@ vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/raghupati-bhaTTAchAryaH_mokShopAya-pradIpi
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/raghupati-bhaTTAchAryaH_mokShopAya-pradIpikA_alt.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/vAsudeva-raghupatiH/moxopAya-pradIpikA/	LLM-dedup-tiny/slug	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/raghupati-bhaTTAchAryaH_mokShopAya-pradIpikA_alt_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/vAsudeva-raghupatiH/moxopAya-pradIpikA/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/raghupati-bhaTTAchAryaH_mokShopAya-pradIpikA_sa.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/vAsudeva-raghupatiH/moxopAya-pradIpikA/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/sAra-sangraha-mardanam.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/sAra-sangraha-mardanam_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/sAra-sangraha-mardanam_alt.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/sAra-sangraha-mardanam_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/sAra-sangraha-mardanam_alt_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/sAra-sangraha-mardanam_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/saMhitA-ratnAkaraH.pdf	https://archive.org/details/vaikhAnasa-Agama-granthAH https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/saMhitA-ratnAkaraH/	LLM-claude	
@@ -12281,6 +12295,7 @@ vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/sajjana-saMstavamu.pdf		https://vishvasa.g
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/sajjana-saMstavamu_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/adhi-vaikhAnasam/sajjana-sambhavaH/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/shrImad-vikhanasotpatti-charitram.pdf	https://archive.org/details/sri-dakshinamurti-samhita-series-no.-373-thanjavur-sarasvati-mahal-series https://archive.org/details/DakshinamurtiSamhitaAlm27Shlf160221633kDevanagariTantra/	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/shrImad-vikhanasotpatti-charitram/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/shrImad-vikhanasotpatti-charitram_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/shrImad-vikhanasotpatti-charitram/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/shrInivAsa-dIxita-charitramu.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/shrInivAsa-dIxita-charitramu_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/shrInivAsa-dIxita-charitramu_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/sundara-rAja-bhaTTAchAryaH/laxmI-vishiShTAdvaita-brahma-sUtra-bhAShyam.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/shrInivAsaH/brahma-sUtra-bhAShyam/2004_saMskaraNam/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/sundara-rAja-bhaTTAchAryaH/uttama-brahma-vidyA-sAra-sangrahaH.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/sundara-rAjaH/uttama-brahma-vidyA-sAraH/	LLM-dedup-tiny/slug	
@@ -12297,25 +12312,37 @@ vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/tri-shatI.pdf	https://archive.org/details/
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/tri-shatI_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/uttamUr-vIrarAghavAchAryaH_vaikhAnasa-vijayaH.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/uttamUru-vIrarAghavaH/vaikhAnasa-vijayaH/	LLM-gemini-4-hydrogen	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/uttamUr-vIrarAghavAchAryaH_vaikhAnasa-vijayaH_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/uttamUru-vIrarAghavaH/vaikhAnasa-vijayaH/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-divya-siddhAnta-silver-jubilee-souvenir_1959-1984.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/silver-jubilee-souvenir_1959-1984_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-divya-siddhAnta-silver-jubilee-souvenir_1959-1984_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-mahimA-manjarI.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/shrInivAsaH/vaikhAnasa-mahima-manjarI/	LLM-dedup-tiny/slug	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-mahimA-manjarI_alt.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/shrInivAsaH/vaikhAnasa-mahima-manjarI/	LLM-dedup-tiny/slug	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-mahimA-manjarI_alt_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-mahimA-manjarI_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/shrInivAsaH/vaikhAnasa-mahima-manjarI/	LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1996_01_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1996_03_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1997_04_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1997_05_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1997_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_01_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_07_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_alt_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1996_01.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1996_04_10_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1996_01_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1996_04_10_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1996_03.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1996_03_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1996_03_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1996_03_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1997.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1997_12_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1997_04.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1997_10_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1997_04_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1997_10_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1997_05.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1997_11_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1997_05_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1997_11_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1997_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1997_12_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1998_01_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_01.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1998_02_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_01_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1998_02_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_07.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1998_01_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_07_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1998_01_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_alt.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1998_02_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_alt_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1998_02_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1998_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-patrikA_1998_01_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-prabhA_2000.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-prabhA_2000_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-prabhA_2000_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-sUtrokta-sandhyAvandanam.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/vaikhAnasa-sUtrokta-sandhyAvandanam_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-sUtrokta-sandhyAvandanam_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-siddhAnta-leshAdarshaH.pdf	https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/kRShNa-bhaTTAchAryaH_siddhAnta-leshAdarshaH_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-siddhAnta-leshAdarshaH_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/tattvam/kRShNa-bhaTTAchAryaH_siddhAnta-leshAdarshaH_te/	LLM-claude	
-vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-souvenir_1995.pdf	https://archive.org/details/shrI-vidyA-saparyA		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-souvenir_1995.pdf	https://archive.org/details/shrI-vidyA-saparyA	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/articles/vaikhAnasa-souvenir_1995_ta/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-souvenir_1995_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-vijayaH.pdf		https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/uttamUru-vIrarAghavaH/vaikhAnasa-vijayaH/	LLM-dedup-tiny/slug	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasam_ta_2000_02.pdf		https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/	LLM-dedup-tiny/slug	
@@ -12326,8 +12353,12 @@ vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasam_ta_2000_05.pdf		https://vishva
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasam_ta_2000_05_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasam_ta_2000_07.pdf		https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/	LLM-dedup-tiny/slug	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasam_ta_2000_07_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasamu.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/articles/vaikhAnasamu_1_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasamu_1998.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/articles/vaikhAnasamu_2_te/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasamu_1998_alt.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/articles/vaikhAnasamu_1_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasamu_1998_alt_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasamu_1998_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasamu_alt2.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/articles/vaikhAnasamu_gopAlAchAryulu_te/	LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasamu_alt2_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasamu_tiny.pdf	https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
 vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasopAkhyAnamu.pdf	https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/paramparA/vaikhAnasopAkhyAnamu_te/	LLM-claude	
