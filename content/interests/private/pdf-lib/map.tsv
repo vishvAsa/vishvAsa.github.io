@@ -17511,3 +17511,6 @@ vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/vedAnta_vAdavali.pdf		https://vishvasa.
 vv-pdfs:AgamaH/vaiShNavaH/done/vishvAsaH_chAyAchitram.pdf			LLM-claude	skip (flyer)
 vv-pdfs:AgamaH/vaiShNavaH/done/vishvAsaH_shrIvaiShNava-patram.pdf			LLM-claude	skip (flyer)
 vv-pdfs:vedAH/puruSha-sUkta_ASR.pdf		https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/TIkA/puruSha-sUkta-vyAkhyAH/	LLM-gemini-4-hydrogen	
+vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Apte_pauShkara-samhitA_en.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/pauShkara-saMhitA/en_apte/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/setu-mAdhavAchAryaH_tattva-kaustubha-kulisham.pdf		https://vishvasa.github.io/mAdhvam/tattvam/setu-mAdhavAchAryaH_tattva-kaustubha-kulisham/	LLM-claude	
+vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/madhvAchAryaH/brahma-sUtra-bhAShyam_en_subbA-rAvaH.pdf		https://vishvasa.github.io/mAdhvam/tattvam/madhvaH/bhAShyam/sarva-prastutiH/	LLM-claude	
