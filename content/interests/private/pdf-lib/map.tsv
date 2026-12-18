@@ -15326,7 +15326,7 @@ vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/guru-paramparAdi/Arayirappadi_gu
 vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/guru-paramparAdi/guru-paramparA-prabhAvam.pdf	https://archive.org/details/shrI-vaiShNava-itihAsa-granthAH		LLM-claude	
 vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/guru-paramparAdi/vArtA-mAlA_hi.pdf		https://vishvasa.github.io/rAmAnujIyam/kAvyam/drAviDam/aitihyam/pinb-aLHagiya-perumAL-jIyar-vArtA-mAlA/hi-sa/	LLM-gemini-4-neon	add
 vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/jaggu-venkaTAchAryaH_yatIndra-praNava-prabhAvaH.pdf		https://vishvasa.github.io/rAmAnujIyam/kAvyam/drAviDam/aitihyam/yatIndra-pravaNa-prabhAvaH_jaggu-venkaTAchAryaH/	LLM-muse-ember-1.1	add
-vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/Document on history, characteristics and connection between the temple and tatachar with inscription and other proofs (1).pdf		https://vishvasa.github.io/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/history-temple-tatachar-proofs/	LLM-gemini-4-hydrogen	add
+vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/Document on history, characteristics and connection between the temple and tatachar with inscription and other proofs (1).pdf	https://archive.org/details/shrI-vaiShNava-itihAsa-granthAH	https://vishvasa.github.io/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/history-temple-tatachar-proofs/	LLM-gemini-4-hydrogen	add
 vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/lester_saTTAda-shrIvaiShNavas.pdf	https://archive.org/details/shrI-vaiShNava-itihAsa-granthAH	https://vishvasa.github.io/rAmAnujIyam/paramparA/articles/shAttAdas_Lester/	LLM-claude	
 vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/mA_bio.pdf		https://vishvasa.github.io/rAmAnujIyam/paramparA/venkaTa-nAtha-shAkhA/muni-traya-shAkhA/ANDavan-paramparA/mukhya-shAkhA/mysore-ANDavan_sunder-kidAmbi/	LLM-gemini-4-hydrogen	
 vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/manavALa-mAmuni-bio.pdf	https://archive.org/details/shrI-vaiShNava-itihAsa-granthAH https://archive.org/download/nArAyaNIyam-shlokawise-audio/094/094_01.mp3 https://archive.org/download/nArAyaNIyam-shlokawise-audio/094/094_02.mp3		LLM-claude	
@@ -16218,6 +16218,7 @@ vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/veNugopAlAchAryaH_shrI-vaiShNava-Ahnika
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/smRti-ratnAkaraH.pdf		https://vishvasa.github.io/rAmAnujIyam/kriyA/shAkhAntaram/hArIta-venkaTanAthaH_smRti-ratnAkaraH/	LLM-gemini-4-hydrogen	add
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/sudhI-vilochanam.pdf	https://archive.org/details/sudhi-vilochanam	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/pitR-medha-sAra-prashnaH/hArIta-venkaTanAtha-sudhI-vilochanam/	LLM-gemini-4-neon	add
 vv-pdfs:kalpaH/vaiShNavaH/shrIvaiShNavaH/yAdavaprakAshaH_yati-dharma-samuchchayaH_en.pdf		https://vishvasa.github.io/rAmAnujIyam/kriyA/govindaH_yati-dharma-samuchchayaH/en/	LLM-dedup-slug	add
+vv-pdfs:kalpaH/vaiShNavaH/vaiShNava-tilaka.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/meta/entwhistle_tilakas/	LLM-dedup-slug	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/AhnikAmRtam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-kalpaH https://ia902806.us.archive.org/11/items/Ahnikamrutam/Ahnikamrutam.pdf https://archive.org/details/Ahnikamrutam	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/gRhyam/paddhatiH/vAsudevaH_AhnikAmRtam/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/AhnikAmRtamu_te.pdf	https://archive.org/details/vaikhAnasa-kalpaH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/AhnikAmRtamu_te_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
@@ -16525,6 +16526,7 @@ vv-pdfs:purANam/viShNu-purANam/a-narasiMhan_viShNu-purANam/4.pdf	https://archive
 vv-pdfs:purANam/viShNu-purANam/a-narasiMhan_viShNu-purANam/5.pdf	https://archive.org/details/purANa-studies	https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:purANam/viShNu-purANam/a-narasiMhan_viShNu-purANam/6.pdf	https://archive.org/details/purANa-studies	https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/sarva-prastutiH/	LLM-gemini-4-neon	add
 vv-pdfs:purANam/viShNu-purANam/done/viShNu-purANam_viShNu-chittIyam_en.pdf		https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/sarva-prastutiH/	LLM-gemini-4-hydrogen	
+vv-pdfs:purANam/viShNu-purANam_shrIdharIya-vyAkhyA_1.pdf		https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/TIkAH/sridhara/	LLM-gemini-4-hydrogen	add
 vv-pdfs:purANam/ynbt-shAradA-devI_mahAbhAratasya-AdiparvaNi-granthi-shlokAnushIlanam.pdf		https://vishvasa.github.io/mahAbhAratam/meta/articles/granthishlokAH_1-5/	LLM-gemini-4-neon	
 vv-pdfs:shixaNam/gatto_dumbing-us-down.pdf		https://vishvasa.github.io/notes/skills/education/gatto_dumbing-us-down/	LLM-gemini-4-neon	add
 vv-pdfs:vedAH/arnold_vedic-metre.pdf	https://archive.org/details/madhvamRta-mahArNava	https://vishvasa.github.io/kAvyam/laxaNam/articles/pramANa-studies/literature_arnold-1905/	LLM-claude	
@@ -17693,5 +17695,3 @@ vv-pdfs:vyAkaraNam/varadarAjaH_laghu-siddhAnta-kaumudI_gItA-press_mUlam.pdf		htt
 vv-pdfs:vyAkaraNam/vyAsa-pANini-bhAva-nirNayaH.pdf		https://vishvasa.github.io/sanskrit/vyAkaraNam/pramANa-sankalanam/astadhyayi-school_vyasapaninibhavanirnaya/	LLM-gemini-4-hydrogen	add
 vv-pdfs:vyAkaraNam/yudhiShThira-mImAMsakaH_dashapAdy-uNAdi-vRttiH.pdf	https://ia800602.us.archive.org/19/items/Sarva-Darsana-Samgraha.by.Madhavacharya-Vidyaranya.tr.by.E.B.Cowell/Sarva-Darsana-Samgraha.by.Madhavacharya-Vidyaranya.tr.by.E.B.Cowell.pdf		LLM-claude	
 vv-pdfs:vyAyAmaH/baker/anaerobics.pdf		https://vishvasa.github.io/rahaShTippanyaH/vyAyAmaH/guruAnaerobic/anaerobics/	LLM-claude	
-vv-pdfs:purANam/viShNu-purANam_shrIdharIya-vyAkhyA_1.pdf		https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/TIkAH/sridhara/	LLM-gemini-4-hydrogen	add
-vv-pdfs:kalpaH/vaiShNavaH/vaiShNava-tilaka.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/meta/entwhistle_tilakas/	LLM-dedup-slug	add
