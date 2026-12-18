@@ -86,6 +86,38 @@ Source: [TW](https://youtu.be/Jwa06kESMus)
 1:01:45 - Many things to learn between traditions - maTha structure & rituals vs picking & handling pramANas.
 </details>
 
+## Ananda - source, equality, difference (mAdhva vs rAmAnujIya views - kn, subtitles)
+Source: [TW](https://youtu.be/EfCTmBcb5mc)
+
+<div class="videoEmbed" caption="Video" src="https://youtu.be/EfCTmBcb5mc"></div>
+
+Subtitles: [TW](/conversations/YT/mAdhvam/Ananda-srotas-sAmya-tAratamyAdi.srt)
+
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+A scholarly Kannada discussion between Dvaita (Mādhva) and Viśiṣṭādvaita (Rāmānujīya) Vedānta scholars on the nature of Ānanda (bliss): its source (ānanda-srotas), equality among liberated souls (ānanda-sāmya) vs. gradation/hierarchy (ānanda-tāratamya), and whether Bhagavān derives bliss from prakṛti/external objects or solely within His own svarūpa.
+
+Chapters & Timestamps:
+00:00 - [Mādhva] Eightfold divine powers vs. Ānanda-sāmya: why create if the liberated jīva equals Brahman's bliss?
+01:48 - [Rāmānujīya] Cooking analogy & śabdaika-gamya principle: accepting Śruti on ānanda-sāmya without forced logic
+03:11 - [Mādhva] Ant vs. elephant & "zero-candle bulb" analogy: bliss proportional to capacity (yogyatā) & sādhana
+05:42 - [Rāmānujīya] Taittirīya Śruti ("sa eko brahmaṇa ānandaḥ..."): gradation applies to bound souls (baddha-jīvas), not muktas
+06:59 - [Mādhva] Garuḍa & Brahma Purāṇa evidence for ānanda-tāratamya; Śruti applies to liberated deities as well
+09:21 - [Mādhva] Rāja-bhṛtya (king-servant) analogy: if all are equal in bliss, who remains the servant?
+09:42 - [Rāmānujīya] Jīva remains dāsa by svarūpa while enjoying equal bliss; Rāja-bhṛtya does not negate ānanda-sāmya
+10:49 - [Mādhva] Brahma-sāmya vs. Brahmaikya (Advaita) critique; single Śruti for bound & liberated souls
+12:18 - [Rāmānujīya] Brahmānanda-sāmya vs. Brahma-sāmya; Svarūpānanda vs. Dharmabhūta-ānanda
+13:17 - [Mādhva] Only Svarūpānanda in Dvaita; Bhagavān is independent Svaramaṇa (needs no external source of bliss)
+13:55 - [Rāmānujīya] Śrutis like "sa ekākī na rameta" & "eko nāramata": does Brahman derive bliss from creation?
+14:35 - [Mādhva] Fivefold eternal distinctions (Brahman, Lakṣmī, Jīvas, Jaḍa Prakṛti); object-derived bliss would bring defects (doṣa)
+15:40 - [Rāmānujīya] Only karma-induced enjoyment brings faults; Bhagavān is beyond karma
+16:08 - [Mādhva] Even without karma, relying on objects makes Bhagavān dependent (parāvalambī)
+16:55 - [Rāmānujīya] The universe is Bhagavān's own body (śarīra), so no external dependence arises
+17:17 - [Mādhva] Antaryāmī enters prakṛti & jīvas solely to sustain them and bestow bliss on jīvas, not to gain bliss for Himself
+21:15 - [Rāmānujīya] Śruti explicitly says Bhagavān creates for His own delight while also benefiting jīvas
+22:21 - [Mādhva] Comprehensive Śruti & Purāṇa synthesis ("yatra trisargo mṛṣā", Ātmatṛpta / Svaramaṇa): līlā-vinoda without dependence
+</details>
+
 ## Multiple meanings?
 > Madhvacharya himself said that vedic shlokas can have multiple meanings. But the prime motive of the vedas is letting us know about those things which can’t be known by mere Pratyaksha and Anumana.  I like how you and Ranga Ramanuja Muni interpreted this and it is more direct but how Madhvacharya interpret in a different way is also very interesting and may be more adhyatmika. Can’t both co-exist?  @saptarshimukherjee6622
 
