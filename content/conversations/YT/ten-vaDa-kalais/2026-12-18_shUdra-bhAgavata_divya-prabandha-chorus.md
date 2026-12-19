@@ -1,0 +1,47 @@
++++
+title = "2026-12-18 shUdra bhAgavata divya-prabandha chorus - tenkalai apachAra"
++++
+
+shUdra bhAgavata divya-prabandha chorus - apachAra/ hypocracy by tenkalai v1s?: [TW](https://youtu.be/g03vc7vCU74)
+
+<div class="videoEmbed" caption="Video" src="https://www.youtube.com/watch?v=g03vc7vCU74"></div>
+
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+00:00 - nammALvAr (Author of chief divya-prabandha-s, a shAstra-abiding shUdra)
+00:08 - Context: shUdra bhAgavata-s & divya-prabandha chorus
+00:18 - Video 1: Objection to reading/reciting from book
+01:27 - Video 2: Confrontation over court orders & recitation
+05:00 - Video 3: Priest on court orders & sanctum rules
+05:08 - Video 4: Contempt of court & instigation allegations
+05:45 - Closing note on hypocritical misleading against vaDakalai sect
+05:52 - Petition (16.12.26) regarding Kooram archaka's misleading of a vaDakalai family
+06:06 - Closing Sanskrit prayer
+06:13 - vedAnta-deshika on nammALvAr (यस्य सारस्वतं स्रोतो...)
+
+</details>
+
+Related: [2026-03-13 shUdra bhAgavatas mAmuni](../2026-03-13_shUdra-bhAgavatas_mAmuni/) ([YouTube](https://youtu.be/QScX0AsEPUM))
+
+## Ordinary worshippers in goShThI
+> Those who objected have clearly said that the point of contention is the lack of court order, not caste. If they allow anybody, then the Vadakalai may come in and say let us sing too. It looks like they've already went through a court proceeding and won a decision in favour of them. This is the fair assessment - @p007t  
+
+Court order (at varadarAja temple) is this - DP is open to all. Everyone (including v4s tk or vk) can join as ordinary worshippers from third row.  
+First two rows belong to TK v1s of kanchipuram. 
+Tenkalais don't want non v1s to join ghoshti.  
+Now non kanchi resident TKS are standing in first two rows.  
+Essentially they are not following court order properly.
+
+> @vishvasv the High court has defined clearly who "ordinary worshippers" are, and has ruled out that members of the Goshthi aren't ordinary worshippers, and the proceedings of the Goshti cannot be treated as ordinary worship. No one objected to non-v1 Bhagavatottamas joining the Goshti as "ordinary worshippers." The court has made it clear that Goshti members aren't ordinary worshippers, and that ordinary worshippers shall not disrupt the goshti in any way. Do not mislead people without proper understanding. - @ponnadiyaam_senkamalam  
+
+So, some ordinary worshippers can be goShThI memebers; and some goShThI members can be ordinary worshippers.  
+These ordinary worshippers were not disrupting the goShThI in anyway (which was merrily progressing).  
+Rather, the insulting tenkalai "brAhmaNas" were disrupting ordinary worshippers who were part of the goShThI.
+
+
+## Elsewhere?
+> Not so. Please also include videos released by Akkarakkani Srinidhi Swami about the actual status quo of Non-v1 TK bhagavatas also being part of Goshti in Mamunigal sannidhi and elsewhere in Kanchi. Few out of context clippings show your intent.  
+@ponnadiyaam_senkamalam  
+
+The clippings have all context necessary to show the insult to shUdra bhAgavata-s by the said tenkalai "brAhmaNas" at specific locations.  
+Rather than trying to hide this apachAra, you should work towards correcting it.
