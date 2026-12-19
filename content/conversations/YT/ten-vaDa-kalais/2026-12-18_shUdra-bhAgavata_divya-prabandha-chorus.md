@@ -55,6 +55,17 @@ These ordinary worshippers were not disrupting the goShThI in anyway (which was 
 Rather, the insulting tenkalai "brAhmaNas" were disrupting ordinary worshippers who were part of the goShThI.  
 Further, the person in https://x.com/starsurya1992/status/2133980955765559306 explains the court order better.
 
+> @vishvasv the question is still unresolved as usual. The hon. High Court has made ceremonial worship incl. Goshthis EXCLUSIVE for v1-TKs. This was the point of contention when some miscreants raised the allegation with the same clippings you have shared here. Just name calling and throwing allegations with zero idea of what the case is actually about.  
+ponnadiyaam_senkamalam
+
+
+17 May 2022 Interim Order — W.M.P. No. 12434 of 2022 in W.P. No. 12955 of 2022 (Justice S.M. Subramaniam, Madras HC)
+
+Relies on Articles 25–26 of the Constitution and Section 4 of the Tamil Nadu Temple Entry Authorization Act, 1947 (regulations "shall not discriminate in any way against any Hindu on the ground that he belongs to a particular caste or sect", paras 16–17).
+
+Para 22(1)–(2):
+"1) The Thengalai sect shall be permitted to sit in first two or three rows inside the Temple and behind them, the Vadagalai sect and ordinary devotees shall be permitted to sit in the remaining available space inside the Temple."
+"2) ...thereafter, both the Thengalai sect, Vadagalai sect and ordinary devotees shall be permitted to jointly chant Naalayira Divya Prabandham in an uniformed manner..."
 
 ## Elsewhere?
 > Not so. Please also include videos released by Akkarakkani Srinidhi Swami about the actual status quo of Non-v1 TK bhagavatas also being part of Goshti in Mamunigal sannidhi and elsewhere in Kanchi. Few out of context clippings show your intent.  
@@ -62,3 +73,4 @@ Further, the person in https://x.com/starsurya1992/status/2133980955765559306 ex
 
 The clippings have all context necessary to show the insult to shUdra bhAgavata-s by the said tenkalai "brAhmaNas" at specific locations. https://x.com/starsurya1992/status/2133980955765559306 appears to provide further context (with specific reference to PB rAjahaMsa's insulting behavior).  
 Rather than trying to hide this apachAra, you should work towards correcting it.  
+
