@@ -23,6 +23,22 @@ shUdra bhAgavata divya-prabandha chorus - apachAra/ hypocracy by tenkalai v1s?: 
 
 Related: [2026-03-13 shUdra bhAgavatas mAmuni](../2026-03-13_shUdra-bhAgavatas_mAmuni/) ([YouTube](https://youtu.be/QScX0AsEPUM))
 
+## v4 bhAgavata on PB rAjahaMsam's DP chorus disruption
+
+v4 bhAgavata on prativAdi-bhayankaram PB rAjahaMsam's DP chorus disruption: [TW](https://youtu.be/3KOfqJGxaME)
+
+<div class="videoEmbed" caption="Video" src="https://www.youtube.com/watch?v=3KOfqJGxaME"></div>
+
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+00:00 - 2024 Aippasi Thirumoolam at Kanchipuram Varadaraja Temple; eviction by EO/Maniyakarar & P.B. Rajahamsam
+01:00 - Reciting outside the threshold for 5 days; threats on day 6 by P.B. Rajahamsam against reading from a book
+02:00 - Gopalakrishnan Bhagavata recounts his book being snatched and contrasting childhood Patashala training vs. later initiates
+03:00 - Invoking Pancha Samskaram initiation & Madras HC rulings allowing all Shrivaishnavas to recite Divya Prabandham
+04:00 - Escalation, intimidation on day 7 by Akkarakkani Srinidhi, police threats, and false framing of obstructing worship
+
+</details>
+
 ## Ordinary worshippers in goShThI
 > Those who objected have clearly said that the point of contention is the lack of court order, not caste. If they allow anybody, then the Vadakalai may come in and say let us sing too. It looks like they've already went through a court proceeding and won a decision in favour of them. This is the fair assessment - @p007t  
 
