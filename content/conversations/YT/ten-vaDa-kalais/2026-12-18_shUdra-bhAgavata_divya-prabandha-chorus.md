@@ -36,12 +36,13 @@ Essentially they are not following court order properly.
 
 So, some ordinary worshippers can be goShThI memebers; and some goShThI members can be ordinary worshippers.  
 These ordinary worshippers were not disrupting the goShThI in anyway (which was merrily progressing).  
-Rather, the insulting tenkalai "brAhmaNas" were disrupting ordinary worshippers who were part of the goShThI.
+Rather, the insulting tenkalai "brAhmaNas" were disrupting ordinary worshippers who were part of the goShThI.  
+Further, the person in https://x.com/starsurya1992/status/2133980955765559306 explains the court order better.
 
 
 ## Elsewhere?
 > Not so. Please also include videos released by Akkarakkani Srinidhi Swami about the actual status quo of Non-v1 TK bhagavatas also being part of Goshti in Mamunigal sannidhi and elsewhere in Kanchi. Few out of context clippings show your intent.  
 @ponnadiyaam_senkamalam  
 
-The clippings have all context necessary to show the insult to shUdra bhAgavata-s by the said tenkalai "brAhmaNas" at specific locations.  
-Rather than trying to hide this apachAra, you should work towards correcting it.
+The clippings have all context necessary to show the insult to shUdra bhAgavata-s by the said tenkalai "brAhmaNas" at specific locations. https://x.com/starsurya1992/status/2133980955765559306 appears to provide further context (with specific reference to PB rAjahaMsa's insulting behavior).  
+Rather than trying to hide this apachAra, you should work towards correcting it.  
