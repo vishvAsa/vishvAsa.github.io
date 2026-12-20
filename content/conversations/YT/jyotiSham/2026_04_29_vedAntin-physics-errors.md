@@ -11,7 +11,7 @@ vedantin physics errors- shankara, madhva, venkaTanAtha (not full-avatAras) vs A
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-Ref - https://vishvasa.github.io/jyotiSham/astrophysics/history/heliocentrism_spherical_flat_earth/#aryabhata-500-ad
+Ref - https://vishvasa.github.io/jyotiSham/astrophysics/history/heliocentrism_spherical_flat_earth/#aryabhata-500-ad  
 
 00:00 - mangalam  
 00:30 - Intro  
@@ -49,67 +49,67 @@ Ref - https://vishvasa.github.io/jyotiSham/astrophysics/history/heliocentrism_sp
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-Source: [TW](https://youtu.be/VI-tecAz7rY)
+Source: [TW](https://youtu.be/VI-tecAz7rY)  
 
-https://youtu.be/VI-tecAz7rY
-vedAnta-deshika's pratyakSha, non-experimentation intuition vs Rotation, gravity, spherical earth.
+https://youtu.be/VI-tecAz7rY  
+vedAnta-deshika's pratyakSha, non-experimentation intuition vs Rotation, gravity, spherical earth.  
 
-00:10 - mangalam
-00:40 - Intro. vedAntin physics errors. Causes and implications. Noble tradition & intent vs implementation failure.
-03:35 - Extraordinary vedAnta-deshika's sarvArthasiddhi. Our fulfillment.
-04:40 - **Erroneous intuition 1.** Object thrown up from a rotating object doesn't fall behind. https://youtube.com/shorts/Bd4v38ir-jI (**Title & description corrected.**) Inertia. Initial velocity. vedAnta-deshika in sarvArtha-siddhi (सर्वार्थसिद्धिः) on tattva-muktA-kalApa (तत्त्व-मुक्ता-कलापः).
-08:50 - Rotating disk model. (**Correction** - AryabhaTa's was rotating sphere)
-11:30 - Lateral movement on birds and arrows from rotating object. vedAnta-deshika, varAhamihira ~600CE.
-13:55 - Rarity of air at altitude
-16:30 - **Erroneous intuition 2.** Falling weights reach ground at same time. https://youtube.com/shorts/n9F6SZiWaGw This is modulo air-resistence (https://www.youtube.com/watch?v=CUnDNk6Tqxc), which he does not recognize ("उपष्टम्भकादि-विशेषस्यानभ्युपगमात्" in the next sentence) - a separate flaw.
-19:10 - Galileo vs Aristóteles, vedAnta-deshika. 
-23:45 - **Spherical earth and gravity**. vedAnta-deshika's pUrvapaxa. 
-27:40 - Aristotle (384–322 BCE) & stars at lattitudes, ships disappear hull-first, Lunar Eclipses. 
-30:35 - Eratosthenes (c. 276 – c. 195 BCE) and shadow angles at lattitudes. Calculated radius of earth.
-32:00 - lalla of lATa 750CE, bhAskara-kaNTha. Vatasseri Parameshvara Nambudiri ( c. 1380–1460) and spherical grahas
-36:00 - venkaTanAtha's dismissal. pratyaxa-lack. 
-37:00 - **Primacy of pratyaxa**, even when **aided by gaNita/ anumAna** as per vedAnta-deshika in sarvArtha-siddhi. प्रत्यक्ष-विरोधाभावाच् च। गणितादिविरोधः।
-41:00 - **Primacy of pratyaxa** per yAmuna, rAmAnuja, vedAnta-deshika. anumAna only supports pratyaxa and shabda - can't violate.
+00:10 - mangalam  
+00:40 - Intro. vedAntin physics errors. Causes and implications. Noble tradition & intent vs implementation failure.  
+03:35 - Extraordinary vedAnta-deshika's sarvArthasiddhi. Our fulfillment.  
+04:40 - **Erroneous intuition 1.** Object thrown up from a rotating object doesn't fall behind. https://youtube.com/shorts/Bd4v38ir-jI (**Title & description corrected.**) Inertia. Initial velocity. vedAnta-deshika in sarvArtha-siddhi (सर्वार्थसिद्धिः) on tattva-muktA-kalApa (तत्त्व-मुक्ता-कलापः).  
+08:50 - Rotating disk model. (**Correction** - AryabhaTa's was rotating sphere)  
+11:30 - Lateral movement on birds and arrows from rotating object. vedAnta-deshika, varAhamihira ~600CE.  
+13:55 - Rarity of air at altitude  
+16:30 - **Erroneous intuition 2.** Falling weights reach ground at same time. https://youtube.com/shorts/n9F6SZiWaGw This is modulo air-resistence (https://www.youtube.com/watch?v=CUnDNk6Tqxc), which he does not recognize ("उपष्टम्भकादि-विशेषस्यानभ्युपगमात्" in the next sentence) - a separate flaw.  
+19:10 - Galileo vs Aristóteles, vedAnta-deshika.   
+23:45 - **Spherical earth and gravity**. vedAnta-deshika's pUrvapaxa.   
+27:40 - Aristotle (384–322 BCE) & stars at lattitudes, ships disappear hull-first, Lunar Eclipses.   
+30:35 - Eratosthenes (c. 276 – c. 195 BCE) and shadow angles at lattitudes. Calculated radius of earth.  
+32:00 - lalla of lATa 750CE, bhAskara-kaNTha. Vatasseri Parameshvara Nambudiri ( c. 1380–1460) and spherical grahas  
+36:00 - venkaTanAtha's dismissal. pratyaxa-lack.   
+37:00 - **Primacy of pratyaxa**, even when **aided by gaNita/ anumAna** as per vedAnta-deshika in sarvArtha-siddhi. प्रत्यक्ष-विरोधाभावाच् च। गणितादिविरोधः।  
+41:00 - **Primacy of pratyaxa** per yAmuna, rAmAnuja, vedAnta-deshika. anumAna only supports pratyaxa and shabda - can't violate.  
 46:00 - Solid principles, wide knowledge of scripture and theories vs Inadequate data gathering, experimentation, measurement, mathematical modelling. Cultural defect.  
-49:40 - Jñānarāja CE 1500's **nirvAha of purANa-s**. kalpa-bheda. Cosmic being's body. dRShTi-vidhi and mImAMsA.
-51:25 - **Conclusion**. **Fulfillment** of AchAryas' principles. **Love truth** more than pride. 
+49:40 - Jñānarāja CE 1500's **nirvAha of purANa-s**. kalpa-bheda. Cosmic being's body. dRShTi-vidhi and mImAMsA.  
+51:25 - **Conclusion**. **Fulfillment** of AchAryas' principles. **Love truth** more than pride.   
 </details>
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-Source: [TW](https://youtube.com/shorts/Bd4v38ir-jI)
+Source: [TW](https://youtube.com/shorts/Bd4v38ir-jI)  
 
-Ball thrown up on carousel/ merry-go-round doesn't fall behind - contra-rotating-earth vedAnta-deshika-yukti fails
+Ball thrown up on carousel/ merry-go-round doesn't fall behind - contra-rotating-earth vedAnta-deshika-yukti fails  
 
-shrI vedAnta-deshika in sarvArtha-siddhi on tattva-muktA-kalApa 1.63 ("तद्भ्रान्तौ प्राक्प्रतीचोः प्रसजति पतने पत्रिणोस्तारतम्यं") -
+shrI vedAnta-deshika in sarvArtha-siddhi on tattva-muktA-kalApa 1.63 ("तद्भ्रान्तौ प्राक्प्रतीचोः प्रसजति पतने पत्रिणोस्तारतम्यं") -  
 
 अत्रोत्क्षिप्ताश् शर-शिलादयः  
 स्वदेशे तद्-आसन्ने वा कथं निपतेयुः,  
 नित्यं च स्वदेशपश्चिमभाग एव तेषां निपातस्स्यात् ।  
 
-Argument made by vedAnta-deshika - 
+Argument made by vedAnta-deshika -   
 
-In case of rotation, 
+In case of rotation,   
 rock/ arrow thrown up  
 would not return to it's point of origin on the rotating object,  
-but would fall at some position backwards from it (along the counter-rotation-direction)
+but would fall at some position backwards from it (along the counter-rotation-direction)  
 
-Result of experiment: shrI venkaTanAtha was wrong. (Absence of centripetal force during the time in air causes the ball to proceed along the tangent at the point of release, like a slingshot (ignoring air resistence). For short heights relative to the radius, the place of return would be very close to the take-off-point.)
+Result of experiment: shrI venkaTanAtha was wrong. (Absence of centripetal force during the time in air causes the ball to proceed along the tangent at the point of release, like a slingshot (ignoring air resistence). For short heights relative to the radius, the place of return would be very close to the take-off-point.)  
 
-Likely cause of intuition error - Lack of experimentation, inadequate physics training.
+Likely cause of intuition error - Lack of experimentation, inadequate physics training.  
 
-Implication: This yukti is not adequate for dismissing earth's rotation, proposed by AryabhaTa.
+Implication: This yukti is not adequate for dismissing earth's rotation, proposed by AryabhaTa.  
 </details>
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 Falling weights reach ground at same time. Galileo vs Aristóteles, vedAnta-deshika  
-Source: [TW](https://youtube.com/shorts/n9F6SZiWaGw)
+Source: [TW](https://youtube.com/shorts/n9F6SZiWaGw)  
 
-वेदान्त-देशिकः सर्वार्थसिद्धौ -
+वेदान्त-देशिकः सर्वार्थसिद्धौ -  
 
 गौरव-प्रकर्ष-काष्ठा-भूताद् भू-मण्डलाद्  
-अतिलघीयसां रजः-प्रभृतीनाम् अधिक-पतन-कल्पनं चोपहास्यम् ।
+अतिलघीयसां रजः-प्रभृतीनाम् अधिक-पतन-कल्पनं चोपहास्यम् ।  
 
 </details>
 
@@ -137,21 +137,21 @@ The point of a commentary (bhAShya) is that the intended meaning should be clear
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-It is not about whose Acharya it is. Infact, Bhashyakara himself has quoted another Acharya, whom the Tikakara has identified as Dravidacharya as you mentioned. 
+It is not about whose Acharya it is. Infact, Bhashyakara himself has quoted another Acharya, whom the Tikakara has identified as Dravidacharya as you mentioned.   
 
-1. It is a Veda Bhashya. Discussing laukika phenomenon is generally aprasangika. 
-2. No use of logic seen. Use of logic is in general a clear sign that the thing talked about is laukika. Others have used logic, and their refutation is acceptable.
-3. The Bhashya itself makes it clear that what is talked about is the lives of residents of these different lokas. Had the different lokas been on earth or bhuloka itself, then where would different lifespans come from? The sun moves in a plane circle over these regions, clockwise. This again will make no sense from earth's perspective, as wherever you keep us in this model, it cannot match with the reality of day and night and the alignment of the sun's (apparent) motion. 
+1. It is a Veda Bhashya. Discussing laukika phenomenon is generally aprasangika.   
+2. No use of logic seen. Use of logic is in general a clear sign that the thing talked about is laukika. Others have used logic, and their refutation is acceptable.  
+3. The Bhashya itself makes it clear that what is talked about is the lives of residents of these different lokas. Had the different lokas been on earth or bhuloka itself, then where would different lifespans come from? The sun moves in a plane circle over these regions, clockwise. This again will make no sense from earth's perspective, as wherever you keep us in this model, it cannot match with the reality of day and night and the alignment of the sun's (apparent) motion.   
 
-Assuming we are at the centre of this model, the cyclical motion will never cause day and night, and we would be in eternal light. And this could never explain to us uttarayana below the tropic of cancer , for the sun will always move from east to west via south. 
+Assuming we are at the centre of this model, the cyclical motion will never cause day and night, and we would be in eternal light. And this could never explain to us uttarayana below the tropic of cancer , for the sun will always move from east to west via south.   
 
-One cannot say that 'Dravida'charya or Shankaraacharya who would be well aware of this, would make such mistakes. It is ridiculous to think these people could not think of these very basic problems with their model, had the model been made for the physical world, that is. The Sun moves through the four regions of the four direction, but this sun, it's movement and the cities are not physical objects in the physical universe which is perceptible. 
+One cannot say that 'Dravida'charya or Shankaraacharya who would be well aware of this, would make such mistakes. It is ridiculous to think these people could not think of these very basic problems with their model, had the model been made for the physical world, that is. The Sun moves through the four regions of the four direction, but this sun, it's movement and the cities are not physical objects in the physical universe which is perceptible.   
 
-The whole structure and context of the bhashya makes it clear, the 4 puris, though associated with particular directions, are not perceptible laukika places on earth, and thus the sun's motion in these places is also of alaukika nature. 
+The whole structure and context of the bhashya makes it clear, the 4 puris, though associated with particular directions, are not perceptible laukika places on earth, and thus the sun's motion in these places is also of alaukika nature.   
 
-And the Brhadaranyak Bhashya quotating is not relevant at all. Night is the shadow of the earth is an interesting way to put forward something that would be true regardless of heliocentric or geocentric model. 
+And the Brhadaranyak Bhashya quotating is not relevant at all. Night is the shadow of the earth is an interesting way to put forward something that would be true regardless of heliocentric or geocentric model.   
 
-Overall, the inclusion of Shankaracharya here seems forced here, and may I say, agenda driven. The basic distinction of Bhautika and Adhidaivika descriptions is quite well-known. Had he discussed some Jyotisha and Ganita here, as others did, then a critique was warranted for sure. But not here.
+Overall, the inclusion of Shankaracharya here seems forced here, and may I say, agenda driven. The basic distinction of Bhautika and Adhidaivika descriptions is quite well-known. Had he discussed some Jyotisha and Ganita here, as others did, then a critique was warranted for sure. But not here.  
 </details>
 
 ### bhArata is disk-world?
@@ -232,40 +232,40 @@ That is what Anandagiri and sureshvara understand shankara to mean by "पृथ
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-And how to recoincile this with the statement "night is the shadow of the earth" which implies that the sun goes somewhere on the opposite side of (our part) of the earth, something entirely missing in this model. What did Shankaracharya actually believe in? 
-Also, what you say still cannot explain things like mid-day. The sun never actually will appear on the meridian in such a model. The sun on its circular path over the cities will never actually pass over us. At most it might come closer. On a flat world rising and setting at different times, as is implied, will not make sense. 
+And how to recoincile this with the statement "night is the shadow of the earth" which implies that the sun goes somewhere on the opposite side of (our part) of the earth, something entirely missing in this model. What did Shankaracharya actually believe in?   
+Also, what you say still cannot explain things like mid-day. The sun never actually will appear on the meridian in such a model. The sun on its circular path over the cities will never actually pass over us. At most it might come closer. On a flat world rising and setting at different times, as is implied, will not make sense.   
 
-If reconciliation of the two statements of Bhashyakara are to be done, the only way to understand is that in the Chhandogya Bhashya, what is described is a non-perceptible fact about divine realms, while what the Brhadaranyaka Bhashya says is mostly about the physical universe, as is clear from the words, the amount spent to explain it (very less), the reason why it is explained, etc. 
+If reconciliation of the two statements of Bhashyakara are to be done, the only way to understand is that in the Chhandogya Bhashya, what is described is a non-perceptible fact about divine realms, while what the Brhadaranyaka Bhashya says is mostly about the physical universe, as is clear from the words, the amount spent to explain it (very less), the reason why it is explained, etc.   
 
-Often (but not always) other Acharyas and Puranas are invoked to know something which is actually not perceptible or inferrable. Shabda pramana. The Chhandogya Bhashya is an example. 
+Often (but not always) other Acharyas and Puranas are invoked to know something which is actually not perceptible or inferrable. Shabda pramana. The Chhandogya Bhashya is an example.   
 
-No such invocation in Brhadaranyaka, so that too shows the statement is a rather trivial one, made from the basis of laukika knowledge.
+No such invocation in Brhadaranyaka, so that too shows the statement is a rather trivial one, made from the basis of laukika knowledge.  
 
-@OkK-c4y
+@OkK-c4y  
 
 
-Let's see what the Br.U. Bhashya means:
+Let's see what the Br.U. Bhashya means:  
 
-Fire is the world, fuel is the earth, smoke is the fire(on earth), the flames are the night and so on. The first term and the second term are related in some way. The earth is fuel because it nourishes the world i.e fire. Similarly, the night is the flame because the cause of flames is the fuel, and the cause of night is the earth, as night is the shadow of the earth. The relationship between the earth and night is correlated with the relationship between fuel and flames. The point is to have a meditation upon the world as Agni and this is facilitated by the correlations between the different phenomenon of the two. The phenomenon themselves are not very important.
+Fire is the world, fuel is the earth, smoke is the fire(on earth), the flames are the night and so on. The first term and the second term are related in some way. The earth is fuel because it nourishes the world i.e fire. Similarly, the night is the flame because the cause of flames is the fuel, and the cause of night is the earth, as night is the shadow of the earth. The relationship between the earth and night is correlated with the relationship between fuel and flames. The point is to have a meditation upon the world as Agni and this is facilitated by the correlations between the different phenomenon of the two. The phenomenon themselves are not very important.  
 
-I do not see any need for a stretched interpretation that the earth element or meru are reason for night. Prthiviichhaaya only means shadow of earth; any extra efforts in interpretation are unnecessary. Yes the Meru and earth elements are different forms of earth itself, but they are not mentioned directly here. Tikakara also doesn't mention anything like that, he discusses the shadow of Earth itself and not some modification or part of it . 
+I do not see any need for a stretched interpretation that the earth element or meru are reason for night. Prthiviichhaaya only means shadow of earth; any extra efforts in interpretation are unnecessary. Yes the Meru and earth elements are different forms of earth itself, but they are not mentioned directly here. Tikakara also doesn't mention anything like that, he discusses the shadow of Earth itself and not some modification or part of it .   
 
-The earth element in air simply cannot explain our experience of sun's movement, rising or setting. And with regards to meru, it being in the north cannot explain the setting of the sun in the west. 
+The earth element in air simply cannot explain our experience of sun's movement, rising or setting. And with regards to meru, it being in the north cannot explain the setting of the sun in the west.   
 
-Our daily experience of sun rising from east into south and setting in west and disappearing in north actually corresponds to the experience of the people of Yama's loka. Are we in Yama's loka? No, it is specifically mentioned as another place. 
+Our daily experience of sun rising from east into south and setting in west and disappearing in north actually corresponds to the experience of the people of Yama's loka. Are we in Yama's loka? No, it is specifically mentioned as another place.   
 
-So what is the cause of rising and setting, the torch like sun model wherein regional light and darkness could be present, or the meru's shadow causes rising and setting? The meru's shadow model works better for the 4 puris if meru is considered to be in the centre with sun revolving around it, as it is more indicated in the scriptures. However, both of these will not work for us. 
+So what is the cause of rising and setting, the torch like sun model wherein regional light and darkness could be present, or the meru's shadow causes rising and setting? The meru's shadow model works better for the 4 puris if meru is considered to be in the centre with sun revolving around it, as it is more indicated in the scriptures. However, both of these will not work for us.   
 
-In the meru shadow model, the rising of the sun's disc cannot appear as the upper half disc; it would appear sideways. Similarly for setting. The only model that work (at least naively) for is either the helio or geocentric model, and the earth itself causing night. The same, very obvious and perceptible model wherein sun just moves east-west, then goes below causing shadow of earth, or night, is explained in Br. Bhashya.
+In the meru shadow model, the rising of the sun's disc cannot appear as the upper half disc; it would appear sideways. Similarly for setting. The only model that work (at least naively) for is either the helio or geocentric model, and the earth itself causing night. The same, very obvious and perceptible model wherein sun just moves east-west, then goes below causing shadow of earth, or night, is explained in Br. Bhashya.  
 
-Only possible explanation: Just as Indra, Yama, Varuna, Soma are not perceptible, their worlds too are not, though associated with certain directions. The movement of the sun there is different from the one seen in our world, the beings and their lifespans are also different there. To correlate these Puranic accounts with the real world is not wise. Studying the Upanishadam, Bhashyam and the Tika, this would be  clear.
+Only possible explanation: Just as Indra, Yama, Varuna, Soma are not perceptible, their worlds too are not, though associated with certain directions. The movement of the sun there is different from the one seen in our world, the beings and their lifespans are also different there. To correlate these Puranic accounts with the real world is not wise. Studying the Upanishadam, Bhashyam and the Tika, this would be  clear.  
 
-Tikakara (Anandagiri's) reference in the tika on Br. U. Bhashya
+Tikakara (Anandagiri's) reference in the tika on Br. U. Bhashya  
 
 उद्भुत्य पृथिवीछायं निर्मितं मण्डलाकृति  
-स्वर्भनोस् तु बृहत्-स्थानं तृतीयं यत् तमोमयं
+स्वर्भनोस् तु बृहत्-स्थानं तृतीयं यत् तमोमयं  
 
-Refutes both Meru and earth element in air position promptly .
+Refutes both Meru and earth element in air position promptly .  
 </details>
 
 ### Ball thrown up from rotating disk
@@ -390,7 +390,7 @@ _After_ that happens, the intellectual aspect comes forth; and then it's not har
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
- I understand where you are coming from, with true analytic thought process. Many including me want to follow a Guru/Acharya who is infallible and get angry or dejected when he makes mistakes (Never meet your heroes). On the other hand, it is really difficult to try understanding concepts (like picking food in a buffet dinner) from different teachers of different times. It may be true for scientific / literary endevours (lots of analysis has gone into Panini's mistakes, Apaniniya Prayogas by other greats, mistakes in Siddhanta Kaumudi etc) but in Adyatma vishaya we need vishwasa (!) and that gets shaken when we come across mistakes.
+ I understand where you are coming from, with true analytic thought process. Many including me want to follow a Guru/Acharya who is infallible and get angry or dejected when he makes mistakes (Never meet your heroes). On the other hand, it is really difficult to try understanding concepts (like picking food in a buffet dinner) from different teachers of different times. It may be true for scientific / literary endevours (lots of analysis has gone into Panini's mistakes, Apaniniya Prayogas by other greats, mistakes in Siddhanta Kaumudi etc) but in Adyatma vishaya we need vishwasa (!) and that gets shaken when we come across mistakes.  
 </details>
 
 > I have a question, I agree that Pratyaksha has highest importance regarding material knowledge, for spiritual matter then how can we completely trust shaastras if it contradicts on the material knowledge how can it be true for spiritual knowledge, or is it like as we don’t have anyother means to gain spiritual knowledge so, we rely on shaastras by having leap of faith. In that case how are Vedas different from abrahamic scriptures. - @saptarshimukherjee6622
@@ -434,10 +434,10 @@ No - there is no such rule. brahma himself is said to have created tAmasa purANa
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-How can Vedanta Desika’s works be trusted if he believed in a geocentric model? This ultimately reduces him to just another ordinary human, later hyped by his followers. It also calls into question the story of Hayagriva blessing Vedanta Desika at Tiruvaheendrapuram—was it nothing more than a fabrication? How can someone make such mistakes if he was truly blessed by none other than Hayagriva?
-So are titles like Kavi Tarkika Simha and Sarva Tantra Svatantra merely meaningless or exaggerated? Does this also imply that Vedanta Desika was not truly bestowed with “mayarvara mayarnalam”?
+How can Vedanta Desika’s works be trusted if he believed in a geocentric model? This ultimately reduces him to just another ordinary human, later hyped by his followers. It also calls into question the story of Hayagriva blessing Vedanta Desika at Tiruvaheendrapuram—was it nothing more than a fabrication? How can someone make such mistakes if he was truly blessed by none other than Hayagriva?  
+So are titles like Kavi Tarkika Simha and Sarva Tantra Svatantra merely meaningless or exaggerated? Does this also imply that Vedanta Desika was not truly bestowed with “mayarvara mayarnalam”?  
 
-@beigomaacademymathsclub5873
+@beigomaacademymathsclub5873  
 </details>
 
 

@@ -8,45 +8,47 @@ shUdra bhAgavata divya-prabandha chorus - apachAra/ hypocracy by tenkalai v1s?: 
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-shUdra bhAgavata-s can join divya-prabandha chorus in exclusive rows, yet some from the tenkalai cult object and insult them.
+shUdra bhAgavata-s can join divya-prabandha chorus in exclusive rows, yet some from the tenkalai cult object and insult them.  
 
-Related discussion on shUdra-jAti-bhAgavata-s (lokAchArya, maNavALa-mAmuni, vedAnta-deshika): https://youtu.be/QScX0AsEPUM
+Related discussion on shUdra-jAti-bhAgavata-s (lokAchArya, maNavALa-mAmuni, vedAnta-deshika): https://youtu.be/QScX0AsEPUM  
 
-00:00 - nammALvAr (Author of chief divya-prabandha-s, a shAstra-abiding shUdra)
-00:08 - Context: shUdra bhAgavata-s & divya-prabandha chorus
-00:18 - Video 1: Objection to reading/reciting from book
-01:27 - Video 2: Confrontation over court orders & recitation
-05:00 - Video 3: Priest on court orders & sanctum rules
-05:08 - Video 4: Contempt of court & instigation allegations
-05:45 - Closing note on hypocritical misleading against vaDakalai sect
-05:52 - Petition (16.12.26) regarding Kooram archaka's misleading of a vaDakalai family
-06:06 - Closing Sanskrit prayer
-06:13 - vedAnta-deshika on nammALvAr (यस्य सारस्वतं स्रोतो...)
+00:00 - nammALvAr (Author of chief divya-prabandha-s, a shAstra-abiding shUdra)  
+00:08 - Context: shUdra bhAgavata-s & divya-prabandha chorus  
+00:18 - Video 1: Objection to reading/reciting from book  
+01:27 - Video 2: Confrontation over court orders & recitation  
+05:00 - Video 3: Priest on court orders & sanctum rules  
+05:08 - Video 4: Contempt of court & instigation allegations  
+05:45 - Closing note on hypocritical misleading against vaDakalai sect  
+05:52 - Petition (16.12.26) regarding Kooram archaka's misleading of a vaDakalai family  
+06:06 - Closing Sanskrit prayer  
+06:13 - vedAnta-deshika on nammALvAr (यस्य सारस्वतं स्रोतो...)  
 
 </details>
 
 Related: [2026-03-13 shUdra bhAgavatas mAmuni](../2026-03-13_shUdra-bhAgavatas_mAmuni/) ([YouTube](https://youtu.be/QScX0AsEPUM))
 
-## v4 bhAgavata on PB rAjahaMsam's DP chorus disruption
+## v4 bhAgavata on PB rAjahaMsam's DP chorus disruption (caveat in description)
 
-v4 bhAgavata on prativAdi-bhayankaram PB rAjahaMsam's DP chorus disruption: [TW](https://youtu.be/3KOfqJGxaME)
+v4 bhAgavata on prativAdi-bhayankaram PB rAjahaMsam's DP chorus disruption (caveat in description): [TW](https://youtu.be/3KOfqJGxaME)
 
 <div class="videoEmbed" caption="Video" src="https://www.youtube.com/watch?v=3KOfqJGxaME"></div>
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-A shUdra / v4 Shrivaishnava bhAgavata (Gopalakrishnan Bhagavata) recounts how prativAdi-bhayaMkaram P.B. Rajahamsam, temple staff, and Akkarakkani Srinidhi disrupted their nAlAyira divya prabandham recitation at Kanchipuram Varadaraja (Athi Varadar) Perumal Temple during the 2026 Aippasi Thirumoolam (Manavala Mamunigal) festival.
+A shUdra / v4 Shrivaishnava bhAgavata (Gopalakrishnan Bhagavata) recounts how prativAdi-bhayaMkaram P.B. Rajahamsam, temple staff, and Akkarakkani Srinidhi disrupted their nAlAyira divya prabandham recitation at Kanchipuram Varadaraja (Athi Varadar) Perumal Temple during the 2026 Aippasi Thirumoolam (Manavala Mamunigal) festival.  
 
-Chapters:
-00:00 - 2026 Aippasi Thirumoolam at Kanchipuram Varadaraja Temple; eviction by EO/Maniyakarar & P.B. Rajahamsam
-01:00 - Reciting outside the threshold for 5 days; threats on day 6 by P.B. Rajahamsam against reading from a book
-02:00 - Gopalakrishnan Bhagavata recounts his book being snatched and contrasting childhood Patashala training vs. later initiates
-03:00 - Invoking Pancha Samskaram initiation & Madras HC rulings allowing all Shrivaishnavas to recite Divya Prabandham
-04:00 - Escalation, intimidation on day 7 by Akkarakkani Srinidhi, police threats, and false framing of obstructing worship
+Caveat: Gopalakrishnan Bhagavata is alleged to have engaged in anti-brAhmin and anti-shAstra activity (felicitation of Veeramani, promotion of all-jAti-archaka-program) — https://x.com/azhagiyavaradar/status/2134519922118344704  
 
-Related:
-- 2026-12-18 shUdra bhAgavata divya-prabandha chorus: https://youtu.be/g03vc7vCU74
-- 2026-03-13 shUdra bhAgavatas mAmuni: https://youtu.be/QScX0AsEPUM
+Chapters:  
+00:00 - 2026 Aippasi Thirumoolam at Kanchipuram Varadaraja Temple; eviction by EO/Maniyakarar & P.B. Rajahamsam  
+01:00 - Reciting outside the threshold for 5 days; threats on day 6 by P.B. Rajahamsam against reading from a book  
+02:00 - Gopalakrishnan Bhagavata recounts his book being snatched and contrasting childhood Patashala training vs. later initiates  
+03:00 - Invoking Pancha Samskaram initiation & Madras HC rulings allowing all Shrivaishnavas to recite Divya Prabandham  
+04:00 - Escalation, intimidation on day 7 by Akkarakkani Srinidhi, police threats, and false framing of obstructing worship  
+
+Related:  
+- 2026-12-18 shUdra bhAgavata divya-prabandha chorus: https://youtu.be/g03vc7vCU74  
+- 2026-03-13 shUdra bhAgavatas mAmuni: https://youtu.be/QScX0AsEPUM  
 
 </details>
 

@@ -14,31 +14,31 @@ Source: [TW](https://youtu.be/djK61750fbM)
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-vaishvadeva avoidance, devatAntara-pUjA, pAncharAtra vs smRti/ sUtra, sad-anuShThAna-darpaNaH
+vaishvadeva avoidance, devatAntara-pUjA, pAncharAtra vs smRti/ sUtra, sad-anuShThAna-darpaNaH  
 
 00:00 - Intro, amAvAsya rituals, sthAlIpAka, aupAsana  
-01:45 - tenkalai shrIvaiShNava claims.
-02:30 - Hypocritical unread claim to be Apastamba-sUtra, brahma-sUtra, rAmAnuja followers while opposing vaishvadeva.
-02:50 - instagram person's (bharatan?) confusion
-05:00 - Actually brahma-sUtra-s and rAmAnuja's shrI-bhAShya require nitya-karma anuShThAna with either antaryAmi bhAvanA or etymological understanding.
-06:30 - साक्षाद् अपि जैमिनिः। etymological understanding of deity names to refer to bhagavAn
-07:15 - parAshara-smRti does not forbid.
-07:35 - Confusion extends to vaidikas. Position is mainstream - you'll find video series like https://www.youtube.com/playlist?list=PLuRaUOzj4B4mXcBnxnLcja85NCs1lJXA5 by shrI vakulAbharaNan reiterating that.
-08:45 - Why even do sandhyAvandanam etc.?
-09:30 - sad-anuShThAna-darpaNa quotes "vAsudeva-saMhitA" (typo - मध्याह्नानन्तरं → मद्यागानन्तरम्). (Edit - seemingly available in manuscript form.)
-12:00 - Verse can be understood otherwise - show us the context.
-12:45 - Overridden by smRti-s
-13:15 - yAmuna's Agama-prAmANya says so.
-15:00 - yAmuna thought sva-shAkhokta nitya-karma abandonment to lead to loss of varNa.
-18:50 - Frauds in सदनुष्ठानदर्पण (**sad-anuShThAna-darpaNa**/ sadanushtana/sadanuShThAnadarpaNam / sadhanuShThAnadarpaNam / sadhanuShTAnadarpaNam/ Sadanushtanadarpanam) by shuddha-sattva-varadAchArya - https://archive.org/details/Vaishvadeva/sadanuShThAna-darpaNaH_d2/page/45/mode/1up .
-20:45 - Availability of highly respected kANva-shAkhAnuyAyins in TN.
-22:50 - Conclusion
+01:45 - tenkalai shrIvaiShNava claims.  
+02:30 - Hypocritical unread claim to be Apastamba-sUtra, brahma-sUtra, rAmAnuja followers while opposing vaishvadeva.  
+02:50 - instagram person's (bharatan?) confusion  
+05:00 - Actually brahma-sUtra-s and rAmAnuja's shrI-bhAShya require nitya-karma anuShThAna with either antaryAmi bhAvanA or etymological understanding.  
+06:30 - साक्षाद् अपि जैमिनिः। etymological understanding of deity names to refer to bhagavAn  
+07:15 - parAshara-smRti does not forbid.  
+07:35 - Confusion extends to vaidikas. Position is mainstream - you'll find video series like https://www.youtube.com/playlist?list=PLuRaUOzj4B4mXcBnxnLcja85NCs1lJXA5 by shrI vakulAbharaNan reiterating that.  
+08:45 - Why even do sandhyAvandanam etc.?  
+09:30 - sad-anuShThAna-darpaNa quotes "vAsudeva-saMhitA" (typo - मध्याह्नानन्तरं → मद्यागानन्तरम्). (Edit - seemingly available in manuscript form.)  
+12:00 - Verse can be understood otherwise - show us the context.  
+12:45 - Overridden by smRti-s  
+13:15 - yAmuna's Agama-prAmANya says so.  
+15:00 - yAmuna thought sva-shAkhokta nitya-karma abandonment to lead to loss of varNa.  
+18:50 - Frauds in सदनुष्ठानदर्पण (**sad-anuShThAna-darpaNa**/ sadanushtana/sadanuShThAnadarpaNam / sadhanuShThAnadarpaNam / sadhanuShTAnadarpaNam/ Sadanushtanadarpanam) by shuddha-sattva-varadAchArya - https://archive.org/details/Vaishvadeva/sadanuShThAna-darpaNaH_d2/page/45/mode/1up .  
+20:45 - Availability of highly respected kANva-shAkhAnuyAyins in TN.  
+22:50 - Conclusion  
 
-सम्बन्धेऽस्मिन्न् अनुक्तं किञ्चिद् भाष्यकारवचनम् -
-"॥18.9॥ नित्यनैमित्तिक-महायज्ञादिवर्णाश्रमविहितं *कर्म* मदाराधनरूपतया *कार्यं* स्वयम्प्रयोजनम् इति मत्वा"
+सम्बन्धेऽस्मिन्न् अनुक्तं किञ्चिद् भाष्यकारवचनम् -  
+"॥18.9॥ नित्यनैमित्तिक-महायज्ञादिवर्णाश्रमविहितं *कर्म* मदाराधनरूपतया *कार्यं* स्वयम्प्रयोजनम् इति मत्वा"  
 
 तादृशं पुष्कलं लभ्यते गीताभाष्ये। शरीरधारणं यावन् महायज्ञा अवश्यं कार्या इति।  
-तथा च वेङ्कटनाथार्यकृता वैश्वदेवकारिकाः स्वयम् अण्णङ्गरार्यः प्रकाशयामासेति श्रूयते।
+तथा च वेङ्कटनाथार्यकृता वैश्वदेवकारिकाः स्वयम् अण्णङ्गरार्यः प्रकाशयामासेति श्रूयते।  
 </details>
 
 
@@ -48,9 +48,9 @@ vaishvadeva avoidance, devatAntara-pUjA, pAncharAtra vs smRti/ sUtra, sad-anuShT
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-Source: [TW](https://youtu.be/RtxDpqjV3n0)
+Source: [TW](https://youtu.be/RtxDpqjV3n0)  
 
-tenkalai shaurirAja, shuddhasattva vs dharmashAstra, shruti, vangivaMsheshvara, parAsharabhaTTa, ghaNTA
+tenkalai shaurirAja, shuddhasattva vs dharmashAstra, shruti, vangivaMsheshvara, parAsharabhaTTa, ghaNTA  
 
 00:00 - **Intro** - dharma, pramANas and shaurirAja  
 00:55 - **sad-anuShThAna-darpaNa**/ sadanuShThAnadarpaNam / sadhanuShThAnadarpaNam / sadhanuShTAnadarpaNam  
@@ -92,32 +92,32 @@ tenkalai shaurirAja, shuddhasattva vs dharmashAstra, shruti, vangivaMsheshvara, 
 42:50 - **Conclusion** - shaurirAja does not understand dharmashAstra, shruti; endorses shuddha-sattva varadAchArya who throws away AchArya's words.  
 44:20 - AchAryas were not hypocrites. Flimsy logic.  
 44:40 - **Recommendation** to tenkalai vaiShNava brothers - don't twist the words of your AchAryas.  
-45:25 - shaurirAja's error. **Good wishes**. Proper pramANa hierarchy.
+45:25 - shaurirAja's error. **Good wishes**. Proper pramANa hierarchy.  
 </details>
 
 
 
 <details><summary>SR Vid Response notes</summary>
 
-SR's video: [TW](https://www.youtube.com/watch?v=0JGItEmXYQg)
+SR's video: [TW](https://www.youtube.com/watch?v=0JGItEmXYQg)  
 
-- 01:49 - madhyAhnAnantaram Typo.
-- 07:39 - vAsudeva-saMhitA available.
-- 12:28 - Agama-prAmANya.
-- 16:35 - भगवच्छास्त्रवेदयोः
-- 21:00 - shAkhA fidelity
-- 27:06 - you cannot understand, leave it.
-- 29:00 - ekAyana-shAkhA "then so they also are considered as having completely followed swashaka."
-- 32:51 - adhikAra - "people they do not converge in one point"
-- 36:12 - ekAyana shAkhA vs pAncharAtrAgamas
-- 41:00 - panchakAlaparAyaNatva
-- 42:33 - shiShTAchAra
-- 46:10 - capacity to understand Vedas - so dharmajnasamaya wins over.
-- 48:35 dharmajnasamaya sUtra - need to write that? He could have as well written vehum done and dusted closed
-- 51:42 - smRtiratnAkara - samayashchApi sAdhUnAm vedavat pramANam bhavet.
-- 53:25 - False claim - (rAmAyaNa shloka second) half shows that dharma can be understood by anyone .
-- 56:46 - vAtsalya.
-- 1:04:04 - alasinga bhaTTa on mAmuni on vedavyAsa
+- 01:49 - madhyAhnAnantaram Typo.  
+- 07:39 - vAsudeva-saMhitA available.  
+- 12:28 - Agama-prAmANya.  
+- 16:35 - भगवच्छास्त्रवेदयोः  
+- 21:00 - shAkhA fidelity  
+- 27:06 - you cannot understand, leave it.  
+- 29:00 - ekAyana-shAkhA "then so they also are considered as having completely followed swashaka."  
+- 32:51 - adhikAra - "people they do not converge in one point"  
+- 36:12 - ekAyana shAkhA vs pAncharAtrAgamas  
+- 41:00 - panchakAlaparAyaNatva  
+- 42:33 - shiShTAchAra  
+- 46:10 - capacity to understand Vedas - so dharmajnasamaya wins over.  
+- 48:35 dharmajnasamaya sUtra - need to write that? He could have as well written vehum done and dusted closed  
+- 51:42 - smRtiratnAkara - samayashchApi sAdhUnAm vedavat pramANam bhavet.  
+- 53:25 - False claim - (rAmAyaNa shloka second) half shows that dharma can be understood by anyone .  
+- 56:46 - vAtsalya.  
+- 1:04:04 - alasinga bhaTTa on mAmuni on vedavyAsa  
 
 </details>
 
@@ -129,30 +129,30 @@ SR's video: [TW](https://www.youtube.com/watch?v=0JGItEmXYQg)
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
-Source: [TW](https://youtu.be/KP5wNawjSZM)
+Source: [TW](https://youtu.be/KP5wNawjSZM)  
 
 00:00 - mangalam  
 00:30 - **mahAparakAla yati's shloka**, from a khaNDana of shrI-vachana-bhUShaNa mImAMsA-bhAShya  
-02:20 - **False claim** - "venkaTanAtha says/ implies vaishvadeva is optional"
-02:55 - (**sad-anuShThAna-darpaNa**/ sadanushtana/sadanuShThAnadarpaNam / sadhanuShThAnadarpaNam / sadhanuShTAnadarpaNam/ Sadanushtanadarpanam) by shuddha-sattva-varadAchArya - provably fraudulent - fabricated shruti - https://youtu.be/djK61750fbM (timestamp in description). 
-05:00 - shrInivAsa rAjan's false claim on eligibility to use vAsudevAya etc..
-06:00 - Actual **sachcharitra-rakShA text**
-07:50 - vAsudevAya etc. is **shAkhA-specific**
-09:19 - shrInivAsa rAjan's **false claim** on **vaishvadeva being optional** ("vikalpa") and not mandatory.
-09:31 - sachcharitra raxA - vedAnta deshika venkaTanAtha says it is compulsory.
-10:45 - Some tenkalai-s perform vaishvadeva
-11:50 - **Origin** of the fraudulent representation
-12:25 - **shrIvaiShNava-samayAchAra-niShkarSha** - vedAnta-deshika's words misquoted
-15:00 - Correct text in kAnchI aNNangarAchArya's edition.
-15:45 - **shuddha-sattva varadAchArya knew** about the lie. Quotes extensively from sachcharitra raxA.
-17:40 - shuddha-sattva varadAchArya lies about venkaTanAtha saying vaishvadeva is optional
-19:30 - varadAchArya's pathetic attempt to use venkaTanAtha's words to support abandonment of smArta vaishvadeva
-20:40 - **shuddha-sattva varadAchArya's motivations?**
-21:20 - **Tradition of fraud**. shrIvaiShNava-samayAchAra-niShkarSha → shuddha-sattva varadAchArya → shrInivAsa-rAjan → YT viewers.
-22:45 - **Good tradition contrast** - venkaTanAtha's work - quotes yAmuna, who quotes Apastamba and shruti. 
-24:20 - instagram bharatan's excitement
-24:40 - Reminder on yAmuna's opinion on proper vaiShNava brAhmaNa practice
-25:15 - Conclusion
+02:20 - **False claim** - "venkaTanAtha says/ implies vaishvadeva is optional"  
+02:55 - (**sad-anuShThAna-darpaNa**/ sadanushtana/sadanuShThAnadarpaNam / sadhanuShThAnadarpaNam / sadhanuShTAnadarpaNam/ Sadanushtanadarpanam) by shuddha-sattva-varadAchArya - provably fraudulent - fabricated shruti - https://youtu.be/djK61750fbM (timestamp in description).   
+05:00 - shrInivAsa rAjan's false claim on eligibility to use vAsudevAya etc..  
+06:00 - Actual **sachcharitra-rakShA text**  
+07:50 - vAsudevAya etc. is **shAkhA-specific**  
+09:19 - shrInivAsa rAjan's **false claim** on **vaishvadeva being optional** ("vikalpa") and not mandatory.  
+09:31 - sachcharitra raxA - vedAnta deshika venkaTanAtha says it is compulsory.  
+10:45 - Some tenkalai-s perform vaishvadeva  
+11:50 - **Origin** of the fraudulent representation  
+12:25 - **shrIvaiShNava-samayAchAra-niShkarSha** - vedAnta-deshika's words misquoted  
+15:00 - Correct text in kAnchI aNNangarAchArya's edition.  
+15:45 - **shuddha-sattva varadAchArya knew** about the lie. Quotes extensively from sachcharitra raxA.  
+17:40 - shuddha-sattva varadAchArya lies about venkaTanAtha saying vaishvadeva is optional  
+19:30 - varadAchArya's pathetic attempt to use venkaTanAtha's words to support abandonment of smArta vaishvadeva  
+20:40 - **shuddha-sattva varadAchArya's motivations?**  
+21:20 - **Tradition of fraud**. shrIvaiShNava-samayAchAra-niShkarSha → shuddha-sattva varadAchArya → shrInivAsa-rAjan → YT viewers.  
+22:45 - **Good tradition contrast** - venkaTanAtha's work - quotes yAmuna, who quotes Apastamba and shruti.   
+24:20 - instagram bharatan's excitement  
+24:40 - Reminder on yAmuna's opinion on proper vaiShNava brAhmaNa practice  
+25:15 - Conclusion  
 </details>
 
 
@@ -170,11 +170,11 @@ Source: [TW](https://youtu.be/Tf483EnnUsA)
 01:20 - **Error acknowledgements** - vAsudeva-saMhitA quote typo, vAsudeva-saMhitA existence. Fixed, Thanks! Error notices welcome (even about venkaTanAtha).   
 02:30 - Fabrication, misinterpretation not ruled out. Recap - satapatha-brAhmaNa https://youtu.be/djK61750fbM, sachcharitra-raxA https://youtu.be/KP5wNawjSZM .  
 04:00 - purANa insertion - ब्रह्माण्ड-पुराणे बदरिकाश्रम-माहात्म्ये  
-06:55 - **Apastamba** quote **fabrication** - सर्वान्वैश्वदेवे … आ-श्वचण्डालेभ्यः . vaishvadeva-kArikA.
+06:55 - **Apastamba** quote **fabrication** - सर्वान्वैश्वदेवे … आ-श्वचण्डालेभ्यः . vaishvadeva-kArikA.  
 12:25 - **"shruti" fabrication**/ remix. ("यूयं वर्ण-धर्मिणः")  
 15:00 - smRti- fraud tradition, रहस्य-सर्वस्वम्.  
 16:45 - bizarre justification vs sUtra-strength - **विरोधे त्वनपेक्षं स्यात्** (पू.मी.१.१.३)  
-21:00 - Wide promotion, Conclusion
+21:00 - Wide promotion, Conclusion  
 </details>
 
 ### Degeneracy extant - homa unnecessary?
@@ -186,15 +186,15 @@ Source: [TW](https://youtu.be/pbzxsT89NcI)
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-(Apologies for poor audio - bad mic settings.)
+(Apologies for poor audio - bad mic settings.)  
 
-00:00 - mangalam
-00:30 - Intro, fabrications (**sad-anuShThAna-darpaNa**/ sadanushtana/sadanuShThAnadarpaNam / sadhanuShThAnadarpaNam / sadhanuShTAnadarpaNam/ Sadanushtanadarpanam) by shuddha-sattva-varadAchArya. - https://youtu.be/Tf483EnnUsA .
-03:20 - All **agnikArya optional**! "… नाग्निकर्मेति केचन" No aupAsana, samidAdhAna, vaiShNava homas needed. सीमन्तोन्नयनादिकम् too. Form samAshrayaNa queue :-D
-06:00 - No gRha-pravesha homa (naimittika karman) per shrI sArathi of koyil.org (aitihya override)!
-09:45 - Actual meaning of bhAradvAja saMhitA verse. "… नाग्निकर्मेति केचन".
-16:45 - All Ashrama-dharma, **AshramAnga-karma optional**! "शास्त्रस्य केवलाश्रमि-विषयतया". No vedAdhyayana etc. needed.
-20:30 - Conclusion
+00:00 - mangalam  
+00:30 - Intro, fabrications (**sad-anuShThAna-darpaNa**/ sadanushtana/sadanuShThAnadarpaNam / sadhanuShThAnadarpaNam / sadhanuShTAnadarpaNam/ Sadanushtanadarpanam) by shuddha-sattva-varadAchArya. - https://youtu.be/Tf483EnnUsA .  
+03:20 - All **agnikArya optional**! "… नाग्निकर्मेति केचन" No aupAsana, samidAdhAna, vaiShNava homas needed. सीमन्तोन्नयनादिकम् too. Form samAshrayaNa queue :-D  
+06:00 - No gRha-pravesha homa (naimittika karman) per shrI sArathi of koyil.org (aitihya override)!  
+09:45 - Actual meaning of bhAradvAja saMhitA verse. "… नाग्निकर्मेति केचन".  
+16:45 - All Ashrama-dharma, **AshramAnga-karma optional**! "शास्त्रस्य केवलाश्रमि-विषयतया". No vedAdhyayana etc. needed.  
+20:30 - Conclusion  
 </details>
 
 
@@ -207,26 +207,26 @@ Source: [TW](https://youtu.be/3hWpcii3BDc)
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-00:00 - मङ्गलम्
-00:50 - Intro - (**sad-anuShThAna-darpaNa**/ sadanushtana/sadanuShThAnadarpaNam / sadhanuShThAnadarpaNam / sadhanuShTAnadarpaNam/ Sadanushtanadarpanam) by shuddha-sattva-varadAchArya - provably fraudulent - fabricated shruti - https://youtu.be/djK61750fbM , sachcharitra-raxA, Apastamba-dharma-sUtra, aboriginal quotes shamelessly justified https://youtu.be/KP5wNawjSZM
-03:30 - madhurAntakam-IchchambADi-vIrarAghava's (**madhurAntakam svAmi**)'s 1970s dismissal found in NYPL.
-03:30 - Lies about **rAmAnuja-shrI-bhAShya** - "अनुष्ठेयं बादरायणः साम्य-श्रुतेः". Contradicts sUtra! Check with Dr Venkatesh etc. "ब्रह्मचर्यं समाप्य गृही भवेत्"। 
-11:40 - Lies about rAmAnuja-shrI-bhAShya - **अशुद्धम् इति चेन् न शब्दात्**। 
-17:38 - Lies about rAmAnuja-shrI-bhAShya - **तुल्यं तु दर्शनम्** and **सहकारित्वेन च** (Error in presentation order acked)
+00:00 - मङ्गलम्  
+00:50 - Intro - (**sad-anuShThAna-darpaNa**/ sadanushtana/sadanuShThAnadarpaNam / sadhanuShThAnadarpaNam / sadhanuShTAnadarpaNam/ Sadanushtanadarpanam) by shuddha-sattva-varadAchArya - provably fraudulent - fabricated shruti - https://youtu.be/djK61750fbM , sachcharitra-raxA, Apastamba-dharma-sUtra, aboriginal quotes shamelessly justified https://youtu.be/KP5wNawjSZM  
+03:30 - madhurAntakam-IchchambADi-vIrarAghava's (**madhurAntakam svAmi**)'s 1970s dismissal found in NYPL.  
+03:30 - Lies about **rAmAnuja-shrI-bhAShya** - "अनुष्ठेयं बादरायणः साम्य-श्रुतेः". Contradicts sUtra! Check with Dr Venkatesh etc. "ब्रह्मचर्यं समाप्य गृही भवेत्"।   
+11:40 - Lies about rAmAnuja-shrI-bhAShya - **अशुद्धम् इति चेन् न शब्दात्**।   
+17:38 - Lies about rAmAnuja-shrI-bhAShya - **तुल्यं तु दर्शनम्** and **सहकारित्वेन च** (Error in presentation order acked)  
 21:30 - vaishvadeva - **फलोक्तिमात्रेण** काम्यत्वम्? अशुद्धम् इति चेन् न शब्दात्।  
-22:00 - phalokti, pratyavAyokti similar to **sandhyAvandanam**. why not leave sandhyAvandanam? "ईश्वरो नाधो निनीषति" - Argument by poetry.
-25:20 - Pure hypocracy - quotes **shrIdhara-bhAShya of taittirIyopaniShat** endorsing Apastamba, not mahAlaya-shrAddham; while throwing him into the dust-bin for vaishvadeva and Ashrama-karmas. ("आपस्तम्बोक्तानि त्वया संस्कारवता तानि +उपास्यानि")
-27:20 - **Forbids lokasangraha** (unlike brahmayajna) “सङ्ग्रहाय च लोकानाम्". Even kAmyArchana - न हि … काम्यार्चनाद्य्-अवकाशः।
-30:30 - **vaishvadeva** required by **sages**? "That's for aprapannas". यस्याग्नौ न कृतम् …
-31:40 - vaishvadeva - major **pAncharAtra** saMhitAs ordain? "That's for mandAdhikAri prapannas". 
-33:40 - vaishvadeva required by **own AchArya-s** ("होमाद्य्-अनुयागान्तम्")? That's for "mandAdhikAri prapannas". "न कुत्सिताहृतं नैव जुगुप्सावदसंस्कृतम् ।" इत्यत्र विष्णुचित्तः "अ-संस्कृतं - वैश्वदेवादिना"। मामुनि in periya-tirumoLHi vyAkhyAnam of भूतम् ऐन्दोडु. 
-37:40 - भागवत-श्रीधर-स्वामी citations.
-38:40 - घण्टानादे - पराशरभट्ट-प्रजाः - दर्पणेन तस्य तर्पणं स्याद् अपि ॥ 
-39:20 - rAmAnuja-nitya-grantha commonality - अनुक्तम् अन्यतो ग्राह्यम्। 
-40:30 - **Follow fashion**! vaishvadeva brAhmaNa in shrAddhas.
-41:20 - IchchambADi-vIrarAghava handling of **vAsudeva-saMhitA** - अनुयागस् तदा ऽकार्यः, अनुः हीने। 
-44:10 - Result - **degeneracy**. Ideal vs approximation. Public promotion. Authority-claim challenged. 
-44:50 - Not a role model. Good wishes.
+22:00 - phalokti, pratyavAyokti similar to **sandhyAvandanam**. why not leave sandhyAvandanam? "ईश्वरो नाधो निनीषति" - Argument by poetry.  
+25:20 - Pure hypocracy - quotes **shrIdhara-bhAShya of taittirIyopaniShat** endorsing Apastamba, not mahAlaya-shrAddham; while throwing him into the dust-bin for vaishvadeva and Ashrama-karmas. ("आपस्तम्बोक्तानि त्वया संस्कारवता तानि +उपास्यानि")  
+27:20 - **Forbids lokasangraha** (unlike brahmayajna) “सङ्ग्रहाय च लोकानाम्". Even kAmyArchana - न हि … काम्यार्चनाद्य्-अवकाशः।  
+30:30 - **vaishvadeva** required by **sages**? "That's for aprapannas". यस्याग्नौ न कृतम् …  
+31:40 - vaishvadeva - major **pAncharAtra** saMhitAs ordain? "That's for mandAdhikAri prapannas".   
+33:40 - vaishvadeva required by **own AchArya-s** ("होमाद्य्-अनुयागान्तम्")? That's for "mandAdhikAri prapannas". "न कुत्सिताहृतं नैव जुगुप्सावदसंस्कृतम् ।" इत्यत्र विष्णुचित्तः "अ-संस्कृतं - वैश्वदेवादिना"। मामुनि in periya-tirumoLHi vyAkhyAnam of भूतम् ऐन्दोडु.   
+37:40 - भागवत-श्रीधर-स्वामी citations.  
+38:40 - घण्टानादे - पराशरभट्ट-प्रजाः - दर्पणेन तस्य तर्पणं स्याद् अपि ॥   
+39:20 - rAmAnuja-nitya-grantha commonality - अनुक्तम् अन्यतो ग्राह्यम्।   
+40:30 - **Follow fashion**! vaishvadeva brAhmaNa in shrAddhas.  
+41:20 - IchchambADi-vIrarAghava handling of **vAsudeva-saMhitA** - अनुयागस् तदा ऽकार्यः, अनुः हीने।   
+44:10 - Result - **degeneracy**. Ideal vs approximation. Public promotion. Authority-claim challenged.   
+44:50 - Not a role model. Good wishes.  
 </details>
 
 ## Actual fraud
@@ -273,71 +273,71 @@ Also - I subscribe to the below, quoted by a shAnkaran friend -
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-Mahodaya,
+Mahodaya,  
 
-I write to you with due respect and a sense of responsibility toward the Śrīvaiṣṇava sampradāya.
+I write to you with due respect and a sense of responsibility toward the Śrīvaiṣṇava sampradāya.  
 
-It is a well-established principle within the tradition that all Śrīvaiṣṇavas and ācāryas are to be treated with the highest degree of respect, irrespective of kalai distinctions. While proficiency in Sanskrit is indeed commendable, it does not, in itself, establish authoritative competence in matters of sampradāya or traditional interpretation; it is sincerely hoped that due consideration is given to this distinction.
+It is a well-established principle within the tradition that all Śrīvaiṣṇavas and ācāryas are to be treated with the highest degree of respect, irrespective of kalai distinctions. While proficiency in Sanskrit is indeed commendable, it does not, in itself, establish authoritative competence in matters of sampradāya or traditional interpretation; it is sincerely hoped that due consideration is given to this distinction.  
 
-It is historically evident that differences such as kalai existed even during the times of Piḷḷai Lokācārya and Vedānta Deśika. Notwithstanding such differences, these revered ācāryas conducted themselves with exemplary restraint, mutual regard, and fidelity to the dignity of the paramparā. Texts such as Lokācārya Pañcāśat stand as enduring evidence of this balanced and respectful engagement.
+It is historically evident that differences such as kalai existed even during the times of Piḷḷai Lokācārya and Vedānta Deśika. Notwithstanding such differences, these revered ācāryas conducted themselves with exemplary restraint, mutual regard, and fidelity to the dignity of the paramparā. Texts such as Lokācārya Pañcāśat stand as enduring evidence of this balanced and respectful engagement.  
 
-In this context, the public dissemination of content employing intemperate language or critical assertions—particularly when such content bears upon sensitive doctrinal or intra-sampradāya matters—may reasonably be construed as diminishing the sanctity of the paramparā and undermining the collective esteem of its ācāryas. Such expressions are not consistent with established Śrīvaiṣṇava standards of conduct (lakṣaṇa). A Vaidika brāhmaṇa, grounded in śāstra and ācāra, would not resort to disparaging or sensational expressions merely for attention or popularity; such conduct is inconsistent with the dignity expected of one representing the tradition.
+In this context, the public dissemination of content employing intemperate language or critical assertions—particularly when such content bears upon sensitive doctrinal or intra-sampradāya matters—may reasonably be construed as diminishing the sanctity of the paramparā and undermining the collective esteem of its ācāryas. Such expressions are not consistent with established Śrīvaiṣṇava standards of conduct (lakṣaṇa). A Vaidika brāhmaṇa, grounded in śāstra and ācāra, would not resort to disparaging or sensational expressions merely for attention or popularity; such conduct is inconsistent with the dignity expected of one representing the tradition.  
 
-Further, in the present social context where cohesion within the broader Hindu community is of significance, content that has the effect of creating division—even within the Śrīvaiṣṇava fold—risks contributing to buddhi-bheda (intellectual and spiritual discord), which is to be carefully avoided.
+Further, in the present social context where cohesion within the broader Hindu community is of significance, content that has the effect of creating division—even within the Śrīvaiṣṇava fold—risks contributing to buddhi-bheda (intellectual and spiritual discord), which is to be carefully avoided.  
 
-It is respectfully submitted that, in instances of doubt or disagreement—whether pertaining to traditional doctrine, interpretation, or contemporary representations—the appropriate course is to seek clarification through competent scholars or authoritative sources, rather than to resort to public criticism. In this regard, it may also be appropriate to reflect, under the guidance of one’s own ācārya, whether such expressions are in keeping with the expectations of the sampradāya and the discipline imparted therein.
+It is respectfully submitted that, in instances of doubt or disagreement—whether pertaining to traditional doctrine, interpretation, or contemporary representations—the appropriate course is to seek clarification through competent scholars or authoritative sources, rather than to resort to public criticism. In this regard, it may also be appropriate to reflect, under the guidance of one’s own ācārya, whether such expressions are in keeping with the expectations of the sampradāya and the discipline imparted therein.  
 
-In this context, the guidance of Vedānta Deśika in the 7th śloka of Nyāsa Viṃśati may be noted as illustrative of the expected disposition of a disciple:
+In this context, the guidance of Vedānta Deśika in the 7th śloka of Nyāsa Viṃśati may be noted as illustrative of the expected disposition of a disciple:  
 
-“सद्बुद्धिः साधुसेवी समुचितचरितस्तत्त्वबोधाभिलाषी
-शुश्रूषुः त्यक्तमानः प्रणिपतनपरः प्रश्नकालप्रतीक्षः ।
-शान्तो दान्तोऽनसूयुः शरणमुपगतः शास्त्रविश्वासशाली
-शिष्यः प्राप्तः परीक्षां कृतविधभिमतस्तत्त्वतः शिक्षणीयः ॥”
-(sadbuddhiḥ sādhusevī samucita-caritas tattva-bodhābhilāṣī
-śuśrūṣuḥ tyakta-mānaḥ praṇipatanaparaḥ praśna-kāla-pratīkṣaḥ |
-śānto dānto’nasūyuḥ śaraṇam-upagataḥ śāstra-viśvāsa-śālī
-śiṣyaḥ prāptaḥ parīkṣāṃ kṛta-vidha-abhimatas tattvataḥ śikṣaṇīyaḥ ||)
+“सद्बुद्धिः साधुसेवी समुचितचरितस्तत्त्वबोधाभिलाषी  
+शुश्रूषुः त्यक्तमानः प्रणिपतनपरः प्रश्नकालप्रतीक्षः ।  
+शान्तो दान्तोऽनसूयुः शरणमुपगतः शास्त्रविश्वासशाली  
+शिष्यः प्राप्तः परीक्षां कृतविधभिमतस्तत्त्वतः शिक्षणीयः ॥”  
+(sadbuddhiḥ sādhusevī samucita-caritas tattva-bodhābhilāṣī  
+śuśrūṣuḥ tyakta-mānaḥ praṇipatanaparaḥ praśna-kāla-pratīkṣaḥ |  
+śānto dānto’nasūyuḥ śaraṇam-upagataḥ śāstra-viśvāsa-śālī  
+śiṣyaḥ prāptaḥ parīkṣāṃ kṛta-vidha-abhimatas tattvataḥ śikṣaṇīyaḥ ||)  
 
-The qualities enumerated therein—humility, discipline, reverence, restraint, and adherence to śāstra—are instructive benchmarks against which conduct may be measured.
+The qualities enumerated therein—humility, discipline, reverence, restraint, and adherence to śāstra—are instructive benchmarks against which conduct may be measured.  
 
-In light of the foregoing, it is respectfully urged that restraint be exercised in the creation and dissemination of content that may adversely affect the dignity, unity, or doctrinal clarity of the sampradāya. Constructive engagement that preserves harmony and reflects fidelity to tradition would be of far greater benefit.
+In light of the foregoing, it is respectfully urged that restraint be exercised in the creation and dissemination of content that may adversely affect the dignity, unity, or doctrinal clarity of the sampradāya. Constructive engagement that preserves harmony and reflects fidelity to tradition would be of far greater benefit.  
 
-I pray that better sense prevails, and that personal intelligence be guided by Bhagavān toward the propagation of His glory and that of our tradition. This communication is not intended as a personal reproach, but is offered in the larger interest of preserving the integrity and well-being of the Śrīvaiṣṇava sampradāya.
+I pray that better sense prevails, and that personal intelligence be guided by Bhagavān toward the propagation of His glory and that of our tradition. This communication is not intended as a personal reproach, but is offered in the larger interest of preserving the integrity and well-being of the Śrīvaiṣṇava sampradāya.  
 </details>
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-Mahodaya,
+Mahodaya,  
 
-Thank you for sharing the verse:
+Thank you for sharing the verse:  
 
-परस्परविरोधे तु
-वयं पञ्च च ते शतम् ।
-परैस्तु विग्रहे प्राप्ते
-वयं पञ्चाधिकं शतम् ॥
+परस्परविरोधे तु  
+वयं पञ्च च ते शतम् ।  
+परैस्तु विग्रहे प्राप्ते  
+वयं पञ्चाधिकं शतम् ॥  
 
-This sentiment, reflective of the spirit seen in the Mahabharata, is indeed worthy of appreciation. It emphasizes that internal differences must give way to unity when faced with larger concerns.
+This sentiment, reflective of the spirit seen in the Mahabharata, is indeed worthy of appreciation. It emphasizes that internal differences must give way to unity when faced with larger concerns.  
 
-However, its application in the present context requires careful consideration.
+However, its application in the present context requires careful consideration.  
 
-The concern raised is not about denying doctrinal differences or creating an artificial uniformity. Differences within the sampradāya are acknowledged and have historically existed. The issue is about the manner of articulation—how such differences are expressed in public forums.
+The concern raised is not about denying doctrinal differences or creating an artificial uniformity. Differences within the sampradāya are acknowledged and have historically existed. The issue is about the manner of articulation—how such differences are expressed in public forums.  
 
-There is an important distinction:
+There is an important distinction:  
 
-Recognizing doctrinal divergence is legitimate
-Expressing it in a way that diminishes, provokes, or creates division is a matter of conduct (ācāra)
+Recognizing doctrinal divergence is legitimate  
+Expressing it in a way that diminishes, provokes, or creates division is a matter of conduct (ācāra)  
 
-The comparison with entirely distinct traditions does not hold here. The kalai distinctions exist within a shared framework—common pramāṇas, a connected ācārya-paramparā, and a shared commitment to Bhagavān. The disagreements are internal, not civilizationally disjoint.
+The comparison with entirely distinct traditions does not hold here. The kalai distinctions exist within a shared framework—common pramāṇas, a connected ācārya-paramparā, and a shared commitment to Bhagavān. The disagreements are internal, not civilizationally disjoint.  
 
-Further, the question of “not hankering after dignity” must be properly understood. The concern expressed is not about personal dignity, but about preserving the dignity of the sampradāya and its ācārya lineage. That is not pride—it is responsibility.
+Further, the question of “not hankering after dignity” must be properly understood. The concern expressed is not about personal dignity, but about preserving the dignity of the sampradāya and its ācārya lineage. That is not pride—it is responsibility.  
 
-Indeed, the very verse cited reinforces this: if unity is expected in the face of external challenges, it follows that internal discourse should not be conducted in a manner that weakens cohesion.
+Indeed, the very verse cited reinforces this: if unity is expected in the face of external challenges, it follows that internal discourse should not be conducted in a manner that weakens cohesion.  
 
-It is in this spirit that I have stated what I believe to be the appropriate course. Every individual is endowed with intelligence; however, its application varies. In some, it is guided by humility and discernment; in others, it may be influenced by pride or preconceived notions; and in certain cases, it may even be shaped—consciously or otherwise—by forces that thrive on discord and seek to undermine traditional foundations. It is not for me to determine where any individual stands.
+It is in this spirit that I have stated what I believe to be the appropriate course. Every individual is endowed with intelligence; however, its application varies. In some, it is guided by humility and discernment; in others, it may be influenced by pride or preconceived notions; and in certain cases, it may even be shaped—consciously or otherwise—by forces that thrive on discord and seek to undermine traditional foundations. It is not for me to determine where any individual stands.  
 
-At this point, I will refrain from further elaboration and leave it to your discretion as to how you wish to proceed. The intent of this communication is neither personal nor adversarial, but rooted in concern for preserving the integrity and harmony of the sampradāya.
+At this point, I will refrain from further elaboration and leave it to your discretion as to how you wish to proceed. The intent of this communication is neither personal nor adversarial, but rooted in concern for preserving the integrity and harmony of the sampradāya.  
 
-I pray that better sense prevails
+I pray that better sense prevails  
 </details>
 
 ## YouTube fit
@@ -379,20 +379,20 @@ See [this page](/conversations/YT/AchAraH/vishvAsAshiShTatA).
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-I’ve been noticing your recent videos where you criticize the Thenacharya sampradayam, and honestly, it feels unnecessary and uncalled for. I’m not sure what qualifies you to speak on such a public platform about these matters especially when you seem to struggle with properly reciting pasurams, quoting the Divya Prabandham accurately, or even saying thaniyans correctly.
+I’ve been noticing your recent videos where you criticize the Thenacharya sampradayam, and honestly, it feels unnecessary and uncalled for. I’m not sure what qualifies you to speak on such a public platform about these matters especially when you seem to struggle with properly reciting pasurams, quoting the Divya Prabandham accurately, or even saying thaniyans correctly.  
 
-Please take this seriously and reconsider the direction and tone of your content.
+Please take this seriously and reconsider the direction and tone of your content.  
 
-Also, on a lighter but still sincere note what’s with the French bread in your videos? What kind of anushtana permits that?
+Also, on a lighter but still sincere note what’s with the French bread in your videos? What kind of anushtana permits that?  
 
-Hoping for more respectful and responsible content going forward.
+Hoping for more respectful and responsible content going forward.  
 
 </details>
 
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
-There’s a clear difference between a respectful philosophical discussion and what comes across as personal attacks. The tone, along with the smirking at times, feels disrespectful. Many of us consciously choose not to mock or belittle Vadakalai texts or practices not because we can’t, but out of genuine respect for the great Vaishnavas who follow them. They are paramaekantis and prapannas, and deserve that dignity.
+There’s a clear difference between a respectful philosophical discussion and what comes across as personal attacks. The tone, along with the smirking at times, feels disrespectful. Many of us consciously choose not to mock or belittle Vadakalai texts or practices not because we can’t, but out of genuine respect for the great Vaishnavas who follow them. They are paramaekantis and prapannas, and deserve that dignity.  
 
-It is said to be a sin to find faults in Bhagavatas let alone Srivaishnavas. Whether intentional or not, this kind of content risks becoming bhagavata apacharam. More importantly, it reflects poorly on the sampradayam as a whole, especially to outsiders who may not understand the internal nuances.
+It is said to be a sin to find faults in Bhagavatas let alone Srivaishnavas. Whether intentional or not, this kind of content risks becoming bhagavata apacharam. More importantly, it reflects poorly on the sampradayam as a whole, especially to outsiders who may not understand the internal nuances.  
 </details>
