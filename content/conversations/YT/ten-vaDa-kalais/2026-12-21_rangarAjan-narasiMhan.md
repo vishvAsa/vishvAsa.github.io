@@ -70,4 +70,14 @@ https://www.jeyamohan.in/159777/
 
 </details>
 
-- **Public Statements Archive (video clips & screenshots):** <https://archive.org/details/rangarajan-narasimhan-public-statements>
+## Image theft and damage
+
+> why dont you speak about the theft of namperumal and the broken thiruvadi of periyaperumal? - @krish-i2d6u  
+
+Because, I don't have knowledge of these matters.  
+Unlike certain tenkalais, I avoid blabbering about things I don't understand.  
+If you're braver, you're welcome to follow in the footsteps of shrI rangarAjan narasiMhan, and earn the opportunity to apologise to the court and TVS person in shame.
+
+Further, if some stucco was damaged by some worker(s) or their well intentioned supervisor due to incompetence;  
+it suffices to point it out and hire someone else.  
+It does not warrant cursing AchArya-s who share some stage with the said person(s).
