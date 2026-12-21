@@ -1,16 +1,12 @@
 +++
-title = "narasiMhan-rangarAjan"
+title = "2026-12-21 rangarAjan narasimhan - Lies, bigotry, foul-mouth? vaidika shrIvaiShNava solutions"
 +++
 
+rangarAjan narasimhan - Lies, bigotry, foul-mouth? vaidika shrIvaiShNava solutions: [TW](https://youtu.be/CwMHr_NjMLY)
 
-## YouTube Title & Description (Draft)
+<div class="videoEmbed" caption="Video" src="https://www.youtube.com/watch?v=CwMHr_NjMLY"></div>
 
-- **Title:** `rangarAjan narasimhan - Lies, bigotry, foul-mouth?`
-- **Video:** `/home/vvasuki/Downloads/rangarAjan-narasiMhan_lies-bigotry-foul-mouth.mp4` (`12:05`)
-- **Captions:** `/home/vvasuki/Downloads/rangarAjan-narasiMhan_lies-bigotry-foul-mouth.en.srt`
-- **Public Statements Archive:** <https://archive.org/details/rangarajan-narasimhan-public-statements> (`41` dated files)
-
-<details open><summary>YouTube Description (4991 / 5000 chars)</summary>
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 "satyam vada, dharmam chara" — Vedas, followed by Vadakalai Shrivaishnavas. What about Rangarajan Narasimhan (@OurTemples)? Lies? Bigotry? Foul mouth? Hypocrisy? You decide.  
 
@@ -73,3 +69,5 @@ https://www.jeyamohan.in/159777/
 11:16 Vedic solution & Closing (11:27)  
 
 </details>
+
+- **Public Statements Archive (video clips & screenshots):** <https://archive.org/details/rangarajan-narasimhan-public-statements>
