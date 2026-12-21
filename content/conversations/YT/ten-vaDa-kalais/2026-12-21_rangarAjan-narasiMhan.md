@@ -81,3 +81,7 @@ If you're braver, you're welcome to follow in the footsteps of shrI rangarAjan n
 Further, if some stucco was damaged by some worker(s) or their well intentioned supervisor due to incompetence;  
 it suffices to point it out and hire someone else.  
 It does not warrant cursing AchArya-s who share some stage with the said person(s).
+
+> if you dont have knowledge on perumal's thirumeni in srirangam, you dont have the right to interfere in this sampradaya matters,you are not a srivaishnava. - @krish-i2d6u  
+
+Oh is that the tengalai definition of who a shrIvaiShNava is? It's quite comical, but apt for you people. Thanks for educating me.
