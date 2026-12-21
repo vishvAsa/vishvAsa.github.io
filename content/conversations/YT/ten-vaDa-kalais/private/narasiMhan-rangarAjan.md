@@ -6,25 +6,26 @@ title = "narasiMhan-rangarAjan"
 ## YouTube Title & Description (Draft)
 
 - **Title:** `rangarAjan narasimhan - Lies, bigotry, foul-mouth?`
-- **Video:** `/home/vvasuki/Downloads/rangarAjan-narasiMhan_lies-bigotry-foul-mouth.mp4` (`11:22`)
+- **Video:** `/home/vvasuki/Downloads/rangarAjan-narasiMhan_lies-bigotry-foul-mouth.mp4` (`12:05`)
 - **Captions:** `/home/vvasuki/Downloads/rangarAjan-narasiMhan_lies-bigotry-foul-mouth.en.srt`
+- **Public Statements Archive:** <https://archive.org/details/rangarajan-narasimhan-public-statements> (`41` dated files)
 
-<details open><summary>YouTube Description (4773 / 5000 chars)</summary>
+<details open><summary>YouTube Description (4991 / 5000 chars)</summary>
 
 "satyam vada, dharmam chara" — Vedas, followed by Vadakalai Shrivaishnavas. What about Rangarajan Narasimhan (@OurTemples)? Lies? Bigotry? Foul mouth? Hypocrisy? You decide.  
 
 00:00 Intro  
-00:14 https://x.com/OurTemples/status/2133634944027300124  
-00:22 https://x.com/OurTemples/status/1636248500479442944  
-00:32 https://youtu.be/HSp-Eh_cR8Y?t=1251  
-01:48 https://x.com/OurTemples/status/1822136047062442205 ; https://youtu.be/f8uaMG7eks0  
-03:09 Dushyanth Sridhar ₹1 Cr suit & HC injunction:  
+00:18 https://x.com/OurTemples/status/2133634944027300124  
+00:26 https://x.com/OurTemples/status/1636248500479442944  
+00:35 https://youtu.be/HSp-Eh_cR8Y?t=1251  
+01:52 https://x.com/OurTemples/status/1822136047062442205 ; https://youtu.be/f8uaMG7eks0  
+03:12 Dushyanth Sridhar ₹1 Cr suit & HC injunction:  
 https://www.thehindu.com/news/national/tamil-nadu/public-speaker-dushyanth-sridhar-sues-temple-activist-rangarajan-narasimhan-in-madras-hc/article69407609.ece  
 https://www.thehindu.com/news/national/tamil-nadu/madras-hc-restrains-temple-activist-rangarajan-narasimhan-from-making-defamatory-remarks-against-vedic-scholar-dushyanth-sridhar/article69809619.ece  
-03:27 https://x.com/OurTemples/status/1822261132322640222  
-03:36 https://x.com/OurTemples/status/2133634944027300124  
-03:48 https://x.com/OurTemples/status/1874551455262384475  
-04:01 Court reprimands & suits (https://x.com/dyugangaa/status/2134159661268128202):  
+03:30 https://x.com/OurTemples/status/1822261132322640222  
+03:39 https://x.com/OurTemples/status/2133634944027300124  
+03:51 https://x.com/OurTemples/status/1874551455262384475  
+04:04 Court reprimands & suits (https://x.com/dyugangaa/status/2134159661268128202):  
 https://www.thehindu.com/news/national/tamil-nadu/sanatana-dharma-protectors-cannot-use-unsavoury-words-on-social-media-platforms-madras-high-court/article67503383.ece  
 https://www.dtnext.in/news/tamilnadu/mhc-imposes-fine-on-rangarajan-narasimhan-for-using-derogatory-comment-746629  
 https://www.newindianexpress.com/states/tamil-nadu/2022/Oct/29/apology-in-madras-hc-for-abhorrent-tweets-on-venu-srinivasan-2513122.html  
@@ -33,20 +34,21 @@ https://timesofindia.indiatimes.com/city/chennai/hc-orders-petitioner-to-deposit
 https://economictimes.indiatimes.com/news/india/srirangam-temple-accounts-properly-audited-no-need-for-cag-audit-says-court/printarticle/96378162.cms  
 https://www.verdictum.in/court-updates/high-courts/audit-srirangam-temple-comptroller-auditor-general-madras-high-court-1453565  
 https://indiankanoon.org/doc/ (75397524, 90204234, 50645123, 195209734)  
-04:16 https://x.com/OurTemples/status/2134086528074932539  
-04:27 Collages (https://x.com/dyugangaa/status/2134159011704680872); https://x.com/OurTemples/status/ (1705638593761579092, 1801920440199421964, 1748602052115145195, 1634446273704263680, 1807044856683884947, 1732105848342839793, 1748430636568686979, 1818673762113298819, 1813250366114340918, 1819051696003191078, 1791682547958833387, 1718943193159569715, 1703760280981848291, 1815617339402182902, 1714667052663791803, 1746455309340627294, 1745138649845452883, 1704007431251005592, 1829434681479020657, 1750121945264218329, 2134162489042714797)  
-04:44 Hypocrisy clip + question (05:33): https://youtu.be/282IVSZM_QE (Pesu Thamizha Pesu)  
-05:35 Testing denial vs. public records  
-05:43 https://x.com/OurTemples/status/1687537323074846728 (05:59 pic, PII redacted)  
-06:15 Was this photoshopped?  
+04:20 https://x.com/OurTemples/status/2134086528074932539 ; https://x.com/dyugangaa/status/2134685171756777780  
+04:29 Collages (https://x.com/dyugangaa/status/2134159011704680872); https://x.com/OurTemples/status/ (1705638593761579092, 1801920440199421964, 1748602052115145195, 1634446273704263680, 1807044856683884947, 1732105848342839793, 1748430636568686979, 1818673762113298819, 1813250366114340918, 1819051696003191078, 1791682547958833387, 1718943193159569715, 1703760280981848291, 1815617339402182902, 1714667052663791803, 1746455309340627294, 1745138649845452883, 1704007431251005592, 1829434681479020657, 1750121945264218329, 2134162489042714797)  
+04:46 Hypocrisy clip + question (05:35)  
+05:38 Testing denial vs. public records  
+05:45 https://x.com/OurTemples/status/1687537323074846728 (06:01 pic, PII redacted)  
+06:18 Was this photoshopped?  
 https://portal-txcollin.tylertech.cloud/PublicAccess/JailingSearch.aspx?ID=600  
 https://portal-txcollin.tylertech.cloud/PublicAccess/JailingDetail.aspx?JailingID=112610  
 https://www.jeyamohan.in/159777/  
-06:18 Tirumala Jeeyars + question (07:02)  
-07:05 Velukkudi Krishnan (https://youtu.be/yRGvxJslLlE) + question (08:53)  
-08:56 Andavan & Vanamamalai Jeeyars + question (09:49)  
-09:51 K. Annamalai + question (10:07)  
-10:09 People targeted (https://x.com/OurTemples/status/):  
+06:21 Tirumala Jeeyars (https://youtu.be/lSIEsAQA3m4) + question (07:05)  
+07:07 Velukkudi Krishnan (https://youtu.be/yRGvxJslLlE) + question (08:55)  
+08:58 Andavan & Vanamamalai Jeeyars (https://youtu.be/jMknt-IsXSI) + question (09:51)  
+09:54 K. Annamalai (https://youtu.be/ZS8vG1rjz6U) + question (10:09)  
+10:12 Alleged threats  
+10:20 People targeted (https://x.com/OurTemples/status/):  
 1. Vivekananda: 2011296337254576638, 1929106905336791104  
 2. Kanchi Acharya: 1831051612510375967, 1828633674864111865  
 3. Sadhguru: 2130511083689726144, 1863072720583299293 ; https://youtu.be/aOJhRakj4XU  
@@ -67,7 +69,7 @@ https://www.jeyamohan.in/159777/
 18. Tirupati Jeeyar: 1346784009355886596  
 19. Srimad Andavan: 1921096428849688580, 1697439605652603111  
 20. Sri Sri Ravi Shankar: 1895393959268258298, 2128437577724334523  
-10:52 On-camera denial + question (11:03)  
-11:05 Vedic solution & Closing (11:16)  
+11:03 On-camera denial (https://youtu.be/TQf4YD10Cgk?t=2779) + question (11:14)  
+11:16 Vedic solution & Closing (11:27)  
 
 </details>
