@@ -162,6 +162,37 @@ tenkalai ahobila/ parakAla mutt/ tAtAchArya/ annamAchArya lies - TA rAjagopAlan,
 31:50 - **Conclusion**. "stories would gain currency and corrupt the minds of lakhs of people".  
 </details>
 
+## Dolai KaNNan — Tenkalai claim dismissed
+
+<div class="videoEmbed"  caption="Video" src="https://youtu.be/EkWQXckYzZE"></div>
+
+Source: [TW](https://youtu.be/EkWQXckYzZE)
+
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Examining and dismissing the Tenkalai claim on Ahobila MaTha's Dolai KaNNan vigraha based on aitihyas, iconography (the UrdhvapuNDra on the vigraha), and MaTha history.
+
+00:00 - Intro: Dolai KaNNan & the Tenkalai claim  
+00:11 - Motivation: viewer comment (@sanjaykrishnav858 on https://www.youtube.com/watch?v=3D5bz6DAuXo&lc=UgyYg0vPWBnljXkU8fB4AaABAg)  
+00:23 - 1. Ahobila MaTha aitihya (KiDAmbi AchchAn, Adi VaN ShaThakopa Yati, ThoNDanUr)  
+00:39 - 2. Looks: hand-etched tilaka (visible in some lighting conditions) on the small forehead space  
+00:56 - Bare-metal vigraha: brow dot/feature does not go below the brows  
+01:11 - Not Tenkalai by their own definition (no descending pAda covering half the nose)  
+01:24 - 3. Origin irrelevant & 18th Ahobila Yati NArAyaNa Muni / Koyil KandADai ANNan (DashAvatAra Sannidhi & RanganAtha vigraha)  
+01:55 - AchArya-s' own words trump aitihyas (2nd Yati's Rahasya-traya-jIvAtu & 14th Yati's PuruShakAra-mImAMsA)  
+02:20 - Even supposing a "conversion", it is a guiding beacon; prior videos on Ahobila AchAryas  
+02:35 - Welcoming returnees: Ozhapakkam RAmAnujAchAriar  
+
+Prior Ahobila AchAryas videos:  
+- https://youtu.be/cwlrsQ_KepA  
+- https://youtu.be/HSEPH4u1jL8  
+- https://youtu.be/vFWAyqldH8U  
+- https://youtu.be/3D5bz6DAuXo  
+
+Thanks to SM, Bh and SV for the info.
+
+</details>
+
 
 ## Mysore edict date
 
