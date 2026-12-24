@@ -38,7 +38,7 @@ Credit: Documentation and temple photographs by Vivek Surya, a Kāñcī Mādhva 
 
 <div class="videoEmbed" caption="Video" src="https://youtu.be/NWAjj2H1EVs"></div>
 
-Source: [TW](https://youtu.be/NWAjj2H1EVs) *(scheduled 2026-12-24 19:00 IST)*
+Source: [TW](https://youtu.be/NWAjj2H1EVs)
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
