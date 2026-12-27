@@ -17335,6 +17335,8 @@ vv-pdfs:purANam/tryambaka-yajvA_dharmAkUtam/4-kiShkindhA.pdf		https://vishvasa.g
 vv-pdfs:purANam/tryambaka-yajvA_dharmAkUtam/5-sundara.pdf		https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/drAviDa-pAThaH/TIkA/tryambaka-makhI_dharmAkUtam/5-sundara/	LLM-claude	
 vv-pdfs:purANam/tryambaka-yajvA_dharmAkUtam/6-yuddha.pdf		https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/drAviDa-pAThaH/TIkA/tryambaka-makhI_dharmAkUtam/6-yuddha/	LLM-claude	
 vv-pdfs:purANam/varAha/kaisika-purANam_bhaTTar-vyAkhyAnam_ta.pdf	https://archive.org/details/kp-bv-ao	https://vishvasa.github.io/purANam/mahApurANa-TIkAH-khaNDAshcha/varaha_kaisikapurana/	LLM-dedup-alt	add
+vv-pdfs:purANam/varAha/varAha-purANam_1_s-venkitasubramonia-iyer_en.pdf	https://archive.org/details/vp1-svsi-ao	https://vishvasa.github.io/purANam_vaiShNavam/varAha-purANam/en_venkitasubramonia_iyer/01_part_1/	drive-20261227	add
+vv-pdfs:purANam/varAha/varAha-purANam_2_s-venkitasubramonia-iyer_en.pdf	https://archive.org/details/vp2-svsi-ao	https://vishvasa.github.io/purANam_vaiShNavam/varAha-purANam/en_venkitasubramonia_iyer/02_part_2/	drive-20261227	add
 vv-pdfs:purANam/varadAchAri-shaThakopaH_varAha-purANam.pdf	https://archive.org/details/purANa-studies	https://vishvasa.github.io/purANam_vaiShNavam/varAha-purANam/sadagopan_en/	LLM-gemini-4-neon	add
 vv-pdfs:purANam/venkaTAchala-mAhAtmyam/te-skt_1.pdf		https://vishvasa.github.io/purANam_vaiShNavam/sthala-purANam/tirupati-mandiram/venkaTAchala-mAhAtmyam/	LLM-gemini-4-hydrogen	
 vv-pdfs:purANam/venkaTAchala-mAhAtmyam/te-skt_2.pdf		https://vishvasa.github.io/purANam_vaiShNavam/sthala-purANam/tirupati-mandiram/venkaTAchala-mAhAtmyam/	LLM-gemini-4-hydrogen	
@@ -17349,6 +17351,7 @@ vv-pdfs:purANam/viShNu-purANam/a-narasiMhan_viShNu-purANam/6.pdf	https://archive
 vv-pdfs:purANam/viShNu-purANam/done/viShNu-purANam_viShNu-chittIyam_en.pdf		https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/sarva-prastutiH/	LLM-gemini-4-hydrogen	
 vv-pdfs:purANam/viShNu-purANam_shrIdharIya-vyAkhyA_1.pdf		https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/TIkAH/sridhara/	LLM-gemini-4-hydrogen	add
 vv-pdfs:purANam/viShNu/viShNu-purANam_IchchampADi-shrInivAsa_vachanam_ta.pdf	https://archive.org/details/svp-esr-ao	https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/ta_IchchampADi-shrInivAsa_vachanam/	drive-20261227	add
+vv-pdfs:purANam/viShNu/viShNu-purANam_mUlam_narinder-sharma_en.pdf	https://archive.org/details/svpt-dns-ao	https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/en_narinder-sharma/	drive-20261227	add
 vv-pdfs:purANam/ynbt-shAradA-devI_mahAbhAratasya-AdiparvaNi-granthi-shlokAnushIlanam.pdf		https://vishvasa.github.io/mahAbhAratam/meta/articles/granthishlokAH_1-5/	LLM-gemini-4-neon	
 vv-pdfs:sanskrit/shixA/aNNangarAchArya_saMskRta-bAla-yuvashixA_ta.pdf	https://archive.org/details/sbys-pba-ao	https://vishvasa.github.io/sanskrit/bAla-bodhaH/aNNangarAchArya_saMskRta-bAla-yuvashixA_ta/	LLM-gemini-4-hydrogen	add
 vv-pdfs:shixaNam/gatto_dumbing-us-down.pdf		https://vishvasa.github.io/notes/skills/education/gatto_dumbing-us-down/	LLM-gemini-4-neon	add
