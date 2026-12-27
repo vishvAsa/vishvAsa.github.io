@@ -544,7 +544,7 @@
           const arrow =
             idx === 0
               ? `${indent ? `${indent} ` : ""}Start:`
-              : `${indent}--[<strong>${escHtml(s.edge)}</strong>]--&gt;`;
+              : `${indent}[<strong>${escHtml(s.edge)}</strong>]--&gt;`;
           return `<li style="margin:0.3rem 0;"><span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">${arrow}</span> ${personChipHtml(gen, s.id)}</li>`;
         })
         .join("");
