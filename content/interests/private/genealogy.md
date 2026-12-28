@@ -160,7 +160,7 @@ Interactive browser explorer for the Geni.com family tree (all available brāhma
 }
 </style>
 
-<div id="genealogy-lookup-app" data-source-url="/interests/private/genealogy/geni_tree.toml.gz" data-pagefind-ignore="all">
+<div id="genealogy-lookup-app" data-source-url="/interests/private/genealogy/geni_tree.toml.gz" data-wasm-url="/js/genealogy_wasm.wasm" data-pagefind-ignore="all">
 <div class="cl-presets">
 <span class="cl-presets-label">Presets:</span>
 <button type="button" class="cl-preset-btn gl-preset-btn" data-id="6000000001408151471">Vishvas</button>
