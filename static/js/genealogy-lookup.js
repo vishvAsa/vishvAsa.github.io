@@ -274,54 +274,223 @@
     return hits;
   }
 
-  function shortestKinshipPath(gen, fromId, toId) {
-    if (!gen.people[fromId] || !gen.people[toId]) return null;
-    if (fromId === toId) return [{ id: fromId, edge: "self" }];
-    const visited = new Set([fromId]);
-    const parent = Object.create(null);
-    const queue = [fromId];
-    let head = 0;
+  const DEFAULT_PATH_COUNT = 3;
 
-    while (head < queue.length) {
-      const cur = queue[head++];
-      const p = gen.people[cur];
-      if (!p) continue;
-      const edges = [];
-      for (const par of p.parents || []) {
-        const g = gen.people[par] && gen.people[par].gender;
-        edges.push([par, g === "m" ? "father" : g === "f" ? "mother" : "parent"]);
-      }
-      for (const sp of p.spouses || []) {
-        const g = gen.people[sp] && gen.people[sp].gender;
-        edges.push([sp, g === "m" ? "husband" : g === "f" ? "wife" : "spouse"]);
-      }
-      for (const ch of p.children || []) {
-        const g = gen.people[ch] && gen.people[ch].gender;
-        edges.push([ch, g === "m" ? "son" : g === "f" ? "daughter" : "child"]);
-      }
-      for (const sib of p.siblings || []) {
-        const g = gen.people[sib] && gen.people[sib].gender;
-        edges.push([sib, g === "m" ? "brother" : g === "f" ? "sister" : "sibling"]);
-      }
-      for (const [nxt, lbl] of edges) {
-        if (visited.has(nxt)) continue;
-        visited.add(nxt);
-        parent[nxt] = { prev: cur, edge: lbl };
-        if (nxt === toId) {
-          const steps = [];
-          let trace = toId;
-          while (parent[trace]) {
-            steps.push({ id: trace, edge: parent[trace].edge });
-            trace = parent[trace].prev;
-          }
-          steps.push({ id: fromId, edge: "start" });
-          steps.reverse();
-          return steps;
+  function getPersonNeighborIds(p) {
+    if (!p) return [];
+    const seen = new Set();
+    const out = [];
+    const lists = [p.parents, p.spouses, p.children, p.siblings];
+    for (let li = 0; li < lists.length; li++) {
+      const arr = lists[li];
+      if (!arr) continue;
+      for (let i = 0; i < arr.length; i++) {
+        const nid = arr[i];
+        if (!seen.has(nid)) {
+          seen.add(nid);
+          out.push(nid);
         }
-        queue.push(nxt);
       }
     }
-    return null;
+    return out;
+  }
+
+  function getEdgeLabel(gen, fromId, toId) {
+    const p = gen.people[fromId];
+    if (!p) return "relative";
+    const target = gen.people[toId];
+    const g = target && target.gender;
+    if (p.parents && p.parents.includes(toId)) return g === "m" ? "father" : g === "f" ? "mother" : "parent";
+    if (p.spouses && p.spouses.includes(toId)) return g === "m" ? "husband" : g === "f" ? "wife" : "spouse";
+    if (p.children && p.children.includes(toId)) return g === "m" ? "son" : g === "f" ? "daughter" : "child";
+    if (p.siblings && p.siblings.includes(toId)) return g === "m" ? "brother" : g === "f" ? "sister" : "sibling";
+    return "relative";
+  }
+
+  function getReverseAdj(gen) {
+    const keys = Object.keys(gen.people);
+    if (gen._revAdj && gen._revAdjCount === keys.length) {
+      return gen._revAdj;
+    }
+    const rev = Object.create(null);
+    for (let ki = 0; ki < keys.length; ki++) {
+      const pid = keys[ki];
+      const p = gen.people[pid];
+      if (!p) continue;
+      const lists = [p.parents, p.spouses, p.children, p.siblings];
+      for (let li = 0; li < 4; li++) {
+        const arr = lists[li];
+        if (!arr) continue;
+        for (let i = 0; i < arr.length; i++) {
+          const nxt = arr[i];
+          if (!rev[nxt]) rev[nxt] = [pid];
+          else rev[nxt].push(pid);
+        }
+      }
+    }
+    if (keys.length > 1000) {
+      gen._revAdj = rev;
+      gen._revAdjCount = keys.length;
+    }
+    return rev;
+  }
+
+  function findKinshipPathsDetailed(gen, fromId, toId, n, options) {
+    const opts = options || {};
+    const targetCount = Math.max(1, parseInt(n, 10) || DEFAULT_PATH_COUNT);
+    const chordless = opts.chordless !== false;
+    const maxExtraHops = opts.maxExtraHops != null ? opts.maxExtraHops : 10;
+    const maxVisits = opts.maxVisits != null ? opts.maxVisits : 200000;
+    const maxPathsHard = opts.maxPathsHard != null ? opts.maxPathsHard : 500;
+
+    if (!gen || !gen.people || !gen.people[fromId] || !gen.people[toId]) {
+      return { paths: [], minHops: null, truncated: false, searchedUpToHops: 0 };
+    }
+    if (fromId === toId) {
+      return { paths: [[{ id: fromId, edge: "self" }]], minHops: 0, truncated: false, searchedUpToHops: 0 };
+    }
+
+    const dStart = Object.create(null);
+    dStart[fromId] = 0;
+    const q = [fromId];
+    let minDist = Infinity;
+    for (let h = 0; h < q.length; h++) {
+      const u = q[h];
+      const du = dStart[u];
+      if (du >= minDist) break;
+      const nbrs = getPersonNeighborIds(gen.people[u]);
+      for (let i = 0; i < nbrs.length; i++) {
+        const v = nbrs[i];
+        if (!gen.people[v]) continue;
+        if (dStart[v] === undefined) {
+          dStart[v] = du + 1;
+          if (v === toId) minDist = du + 1;
+          q.push(v);
+        }
+      }
+    }
+    if (!isFinite(minDist)) {
+      return { paths: [], minHops: null, truncated: false, searchedUpToHops: 0 };
+    }
+
+    const maxLen = minDist + maxExtraHops;
+    const revAdj = getReverseAdj(gen);
+    const dTarget = Object.create(null);
+    dTarget[toId] = 0;
+    const rq = [toId];
+    for (let h = 0; h < rq.length; h++) {
+      const u = rq[h];
+      const du = dTarget[u];
+      if (du >= maxLen) break;
+      const prevs = revAdj[u];
+      if (!prevs) continue;
+      for (let i = 0; i < prevs.length; i++) {
+        const prev = prevs[i];
+        if (prev === fromId) continue;
+        if (dTarget[prev] === undefined) {
+          dTarget[prev] = du + 1;
+          rq.push(prev);
+        }
+      }
+    }
+
+    const nbrCache = new Map();
+    const getNbrsCached = (pid) => {
+      let entry = nbrCache.get(pid);
+      if (!entry) {
+        const ids = getPersonNeighborIds(gen.people[pid]);
+        entry = { ids, set: new Set(ids) };
+        nbrCache.set(pid, entry);
+      }
+      return entry;
+    };
+
+    const allIdPaths = [];
+    let visits = 0;
+    let truncated = false;
+    let searchedUpToHops = minDist;
+
+    for (let targetLen = minDist; targetLen <= maxLen; targetLen++) {
+      searchedUpToHops = targetLen;
+      const levelPaths = [];
+      const path = [fromId];
+      const onPath = new Set([fromId]);
+
+      function dfs(cur, hops) {
+        if (truncated) return;
+        visits++;
+        if (visits > maxVisits) {
+          truncated = true;
+          return;
+        }
+        if (cur === toId) {
+          if (hops === targetLen) {
+            levelPaths.push(path.slice());
+            if (allIdPaths.length + levelPaths.length >= maxPathsHard) {
+              truncated = true;
+            }
+          }
+          return;
+        }
+        if (hops >= targetLen) return;
+        const rem = targetLen - hops;
+        const nbrs = getNbrsCached(cur).ids;
+        for (let i = 0; i < nbrs.length; i++) {
+          if (truncated) return;
+          const nxt = nbrs[i];
+          if (!gen.people[nxt]) continue;
+          if (onPath.has(nxt)) continue;
+          if (nxt !== toId) {
+            const dt = dTarget[nxt];
+            if (dt === undefined || dt > rem - 1) continue;
+          } else if (hops + 1 !== targetLen) {
+            continue;
+          }
+          if (chordless) {
+            let hasChord = false;
+            for (let k = 0; k < path.length - 1; k++) {
+              if (k === 0 && nxt === toId && hops >= 2) continue;
+              if (getNbrsCached(path[k]).set.has(nxt)) {
+                hasChord = true;
+                break;
+              }
+            }
+            if (hasChord) continue;
+          }
+          onPath.add(nxt);
+          path.push(nxt);
+          dfs(nxt, hops + 1);
+          path.pop();
+          onPath.delete(nxt);
+        }
+      }
+
+      dfs(fromId, 0);
+      for (let i = 0; i < levelPaths.length; i++) {
+        allIdPaths.push(levelPaths[i]);
+      }
+      if (allIdPaths.length >= targetCount || truncated) {
+        break;
+      }
+    }
+
+    const paths = allIdPaths.map((idPath) =>
+      idPath.map((id, idx) => ({
+        id,
+        edge: idx === 0 ? "start" : getEdgeLabel(gen, idPath[idx - 1], id),
+      }))
+    );
+
+    return { paths, minHops: minDist, truncated, searchedUpToHops };
+  }
+
+  function shortestKinshipPaths(gen, fromId, toId, n, options) {
+    return findKinshipPathsDetailed(gen, fromId, toId, n, options).paths;
+  }
+
+  function shortestKinshipPath(gen, fromId, toId) {
+    const paths = shortestKinshipPaths(gen, fromId, toId, 1, { chordless: false });
+    return paths.length ? paths[0] : null;
   }
 
   function edgeGenerationDelta(edge) {
@@ -528,31 +697,76 @@
         </div>`;
     }
 
-    function renderPath(gen, fromQ, toQ, brahOnly) {
+    function renderPath(gen, fromQ, toQ, opts) {
+      const pathOpts = opts || {};
       const aHits = findPeople(gen, fromQ, false);
       const bHits = findPeople(gen, toQ, false);
       if (!aHits.length) return `<p class="cl-empty">Could not find "${escHtml(fromQ)}".</p>`;
       if (!bHits.length) return `<p class="cl-empty">Could not find "${escHtml(toQ)}".</p>`;
-      const steps = shortestKinshipPath(gen, aHits[0].id, bHits[0].id);
-      if (!steps) {
+      const targetN = Math.max(1, parseInt(pathOpts.n || pathOpts.paths || DEFAULT_PATH_COUNT, 10) || DEFAULT_PATH_COUNT);
+      const includeDetours = pathOpts.detours === "1" || pathOpts.detours === true || pathOpts.chordless === false;
+      const res = findKinshipPathsDetailed(gen, aHits[0].id, bHits[0].id, targetN, { chordless: !includeDetours });
+      const paths = res.paths;
+      if (!paths.length) {
         return `<p class="cl-empty">No kinship path found between ${escHtml(aHits[0].name)} and ${escHtml(bHits[0].name)}.</p>`;
       }
-      const annotated = annotatePathLevels(steps);
-      const listItems = annotated
-        .map((s, idx) => {
-          const indent = "--".repeat(s.level);
-          const arrow =
-            idx === 0
-              ? `${indent ? `${indent} ` : ""}Start:`
-              : `${indent}[<strong>${escHtml(s.edge)}</strong>]--&gt;`;
-          return `<li style="margin:0.3rem 0;"><span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">${arrow}</span> ${personChipHtml(gen, s.id)}</li>`;
+
+      const lenCounts = new Map();
+      for (const steps of paths) {
+        const hops = steps.length - 1;
+        lenCounts.set(hops, (lenCounts.get(hops) || 0) + 1);
+      }
+      const breakdown = [...lenCounts.entries()]
+        .map(([hops, count]) => `${count} &times; ${hops} hop${hops === 1 ? "" : "s"}`)
+        .join(", ");
+
+      const expandLimit = Math.max(targetN, 6);
+      const pathCards = paths
+        .map((steps, pIdx) => {
+          const hops = steps.length - 1;
+          const annotated = annotatePathLevels(steps);
+          const listItems = annotated
+            .map((s, idx) => {
+              const indent = "--".repeat(s.level);
+              const arrow =
+                idx === 0
+                  ? `${indent ? `${indent} ` : ""}Start:`
+                  : `${indent}[<strong>${escHtml(s.edge)}</strong>]--&gt;`;
+              return `<li style="margin:0.3rem 0;"><span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">${arrow}</span> ${personChipHtml(gen, s.id)}</li>`;
+            })
+            .join("");
+          const chainSummary = steps
+            .map((s) => escHtml((gen.people[s.id] && gen.people[s.id].name) || s.id))
+            .join(" &rarr; ");
+          const isOpen = paths.length <= 8 || pIdx < expandLimit || (hops === res.minHops && pIdx < 12);
+          return `
+            <details class="cl-form-card" style="margin-top:0.65rem;"${isOpen ? " open" : ""}>
+              <summary style="cursor:pointer;font-weight:600;">
+                Path ${pIdx + 1} (${hops} hop${hops === 1 ? "" : "s"})
+                <span class="cl-sub-note" style="font-weight:400;margin-left:0.35rem;">${chainSummary}</span>
+              </summary>
+              <ol style="padding-left:1.3rem;margin:0.6rem 0 0.2rem;">${listItems}</ol>
+            </details>`;
         })
         .join("");
+
+      const modeNote = includeDetours ? "including shortcut detours" : "chordless (shortcut detours hidden)";
+      const truncNote = res.truncated
+        ? `<p class="cl-status cl-error" style="margin-top:0.5rem;">Search limit reached at ${res.searchedUpToHops} hop(s); showing the ${paths.length} path(s) found so far.</p>`
+        : paths.length < targetN
+          ? `<p class="cl-sub-note" style="margin-top:0.4rem;">Fewer than ${targetN} ${includeDetours ? "simple" : "chordless"} path(s) found within ${res.searchedUpToHops} hops.${!includeDetours ? " Try checking \"Include shortcut detours\" if you want nuclear-family triangle variants." : ""}</p>`
+          : "";
+
       return `
-        <div class="cl-form-card" style="margin-top:0.85rem;">
-          <h3 style="margin-top:0;">Kinship Path (${steps.length - 1} hop(s))</h3>
-          <ol style="padding-left:1.3rem;margin:0.4rem 0;">${listItems}</ol>
-        </div>`;
+        <div class="cl-summary-bar" style="margin-top:0.85rem;">
+          <div>
+            <strong>${paths.length} path${paths.length === 1 ? "" : "s"}</strong>
+            (${breakdown}; requested <code>n=${targetN}</code> + ties, ${escHtml(modeNote)})
+          </div>
+          <div class="cl-sub-note">${personChipHtml(gen, aHits[0].id)} &rarr; ${personChipHtml(gen, bHits[0].id)}</div>
+        </div>
+        ${truncNote}
+        ${pathCards}`;
     }
 
     function renderTree(gen, startQ, dir, depth) {
@@ -609,7 +823,7 @@
         return;
       }
       if (paramsObj.from && paramsObj.to) {
-        outEl.innerHTML = renderPath(gen, paramsObj.from, paramsObj.to, paramsObj.brah !== "0");
+        outEl.innerHTML = renderPath(gen, paramsObj.from, paramsObj.to, paramsObj);
         return;
       }
       if (paramsObj.tree) {
@@ -630,11 +844,17 @@
       const q = (document.getElementById("gl-q") || {}).value || "";
       const from = (document.getElementById("gl-from") || {}).value || "";
       const to = (document.getElementById("gl-to") || {}).value || "";
+      const n = (document.getElementById("gl-n") || {}).value || String(DEFAULT_PATH_COUNT);
+      const detours = (document.getElementById("gl-detours") || {}).checked ? "1" : "0";
       const tree = (document.getElementById("gl-tree") || {}).value || "";
       const dir = (document.getElementById("gl-dir") || {}).value || "ancestors";
       const depth = (document.getElementById("gl-depth") || {}).value || "4";
       const brah = (document.getElementById("gl-brah") || {}).checked ? "1" : "0";
-      if (from.trim() && to.trim()) return { from: from.trim(), to: to.trim(), brah };
+      if (from.trim() && to.trim()) {
+        const res = { from: from.trim(), to: to.trim(), n: String(Math.max(1, parseInt(n, 10) || DEFAULT_PATH_COUNT)) };
+        if (detours === "1") res.detours = "1";
+        return res;
+      }
       if (tree.trim()) return { tree: tree.trim(), dir, depth, brah };
       return { q: q.trim(), brah };
     }
@@ -644,6 +864,9 @@
       setVal("gl-q", params.q || "");
       setVal("gl-from", params.from || "");
       setVal("gl-to", params.to || "");
+      setVal("gl-n", params.n || params.paths || String(DEFAULT_PATH_COUNT));
+      const detCb = document.getElementById("gl-detours");
+      if (detCb) detCb.checked = params.detours === "1";
       setVal("gl-tree", params.tree || "");
       setVal("gl-dir", params.dir || "ancestors");
       setVal("gl-depth", params.depth || "4");
@@ -663,7 +886,7 @@
           const f = document.getElementById("gl-from"); if (f) f.value = "";
           const t = document.getElementById("gl-to"); if (t) t.value = "";
           const tr = document.getElementById("gl-tree"); if (tr) tr.value = "";
-        } else if (id === "gl-from" || id === "gl-to") {
+        } else if (id === "gl-from" || id === "gl-to" || id === "gl-n") {
           const q = document.getElementById("gl-q"); if (q) q.value = "";
           const tr = document.getElementById("gl-tree"); if (tr) tr.value = "";
         } else if (id === "gl-tree") {
@@ -693,7 +916,11 @@
         if (ev.target && ev.target.id === "gl-btn-path") {
           const from = ((document.getElementById("gl-from") || {}).value || "").trim();
           const to = ((document.getElementById("gl-to") || {}).value || "").trim();
-          runView({ from, to }, true);
+          const n = String(Math.max(1, parseInt((document.getElementById("gl-n") || {}).value || DEFAULT_PATH_COUNT, 10) || DEFAULT_PATH_COUNT));
+          const detours = (document.getElementById("gl-detours") || {}).checked ? "1" : undefined;
+          const params = { from, to, n };
+          if (detours) params.detours = detours;
+          runView(params, true);
           return;
         }
         if (ev.target && ev.target.id === "gl-btn-tree") {
@@ -725,10 +952,14 @@
 
         const pathBtn = ev.target.closest(".gl-path-root-btn");
         if (pathBtn) {
+          const n = String(Math.max(1, parseInt((document.getElementById("gl-n") || {}).value || DEFAULT_PATH_COUNT, 10) || DEFAULT_PATH_COUNT));
+          const detours = (document.getElementById("gl-detours") || {}).checked ? "1" : undefined;
           const params = {
             from: pathBtn.getAttribute("data-from"),
             to: pathBtn.getAttribute("data-to"),
+            n,
           };
+          if (detours) params.detours = detours;
           applyParamsToInputs(params);
           runView(params, true);
           return;
@@ -737,9 +968,12 @@
         const presetBtn = ev.target.closest(".gl-preset-btn");
         if (presetBtn) {
           const params = {};
-          for (const k of ["id", "q", "from", "to", "tree", "dir", "depth", "brah"]) {
+          for (const k of ["id", "q", "from", "to", "n", "detours", "tree", "dir", "depth", "brah"]) {
             const val = presetBtn.getAttribute(`data-${k}`);
             if (val !== null) params[k] = val;
+          }
+          if (params.from && params.to && !params.n) {
+            params.n = (document.getElementById("gl-n") || {}).value || String(DEFAULT_PATH_COUNT);
           }
           applyParamsToInputs(params);
           runView(params, true);
@@ -776,6 +1010,8 @@
       parseGenealogyToml,
       findPeople,
       shortestKinshipPath,
+      shortestKinshipPaths,
+      findKinshipPathsDetailed,
       edgeGenerationDelta,
       annotatePathLevels,
       walkLineage,

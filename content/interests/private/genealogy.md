@@ -1,11 +1,11 @@
 +++
 title = "वंशवृक्षः (Genealogy Lookup)"
 unicode_script = "devanagari"
-lastmod = "2026-12-27"
+lastmod = "2026-12-28"
 scribe = "google/antigravity-gemini-4-hydrogen-xhigh"
 +++
 
-Interactive browser explorer for the Geni.com family tree (all available brāhmaṇa branches; non-brāhmaṇa in-law branches capped at 2 hops), loaded from [`/interests/private/genealogy/geni_tree.toml.gz`](/interests/private/genealogy/geni_tree.toml.gz). Shareable links use GET query parameters (`?id=...`, `?q=...`, `?from=...&to=...`, `?tree=...&dir=ancestors|descendants&depth=4`).
+Interactive browser explorer for the Geni.com family tree (all available brāhmaṇa branches; non-brāhmaṇa in-law branches capped at 2 hops), loaded from [`/interests/private/genealogy/geni_tree.toml.gz`](/interests/private/genealogy/geni_tree.toml.gz). Shareable links use GET query parameters (`?id=...`, `?q=...`, `?from=...&to=...&n=3`, `?tree=...&dir=ancestors|descendants&depth=4`).
 
 <style>
 #genealogy-lookup-app {
@@ -185,6 +185,11 @@ Interactive browser explorer for the Geni.com family tree (all available brāhma
 <div class="cl-field">
 <label for="gl-to">Kinship Path — To (name or ID)</label>
 <input id="gl-to" type="text" placeholder="e.g. Aditya A.M.">
+</div>
+<div class="cl-field">
+<label for="gl-n">Max Paths (n, + ties)</label>
+<input id="gl-n" type="number" min="1" max="50" value="3">
+<label class="cl-check"><input id="gl-detours" type="checkbox"> Include shortcut detours (chords)</label>
 </div>
 <div class="cl-field">
 <label for="gl-tree">Lineage Walk — Person (name or ID)</label>
