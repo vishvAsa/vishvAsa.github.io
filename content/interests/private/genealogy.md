@@ -5,7 +5,7 @@ lastmod = "2026-12-28"
 scribe = "google/antigravity-gemini-4-hydrogen-xhigh"
 +++
 
-Interactive browser explorer for the Geni.com family tree (all available brāhmaṇa branches; non-brāhmaṇa in-law branches capped at 2 hops), loaded from [`/interests/private/genealogy/geni_tree.toml.gz`](/interests/private/genealogy/geni_tree.toml.gz). Shareable links use GET query parameters (`?id=...`, `?q=...`, `?from=...&to=...&n=3`, `?tree=...&dir=ancestors|descendants&depth=4`).
+Interactive browser explorer for the Geni.com family tree (all available brāhmaṇa branches; non-brāhmaṇa in-law branches capped at 2 hops), loaded from [`/interests/private/genealogy/geni_tree.toml.gz`](/interests/private/genealogy/geni_tree.toml.gz). Shareable links use GET query parameters (`?id=...`, `?q=...`, `?from=...&to=...&n=3`, `?from=...&to=...&common=8`, `?tree=...&dir=ancestors|descendants&depth=4`).
 
 <style>
 #genealogy-lookup-app {
@@ -209,6 +209,7 @@ Interactive browser explorer for the Geni.com family tree (all available brāhma
 <div class="cl-actions">
 <button type="button" id="gl-btn-search" class="cl-btn-primary">Search</button>
 <button type="button" id="gl-btn-path" class="cl-btn-secondary">Find Path</button>
+<button type="button" id="gl-btn-common" class="cl-btn-secondary">Common Ancestors (8 gen)</button>
 <button type="button" id="gl-btn-tree" class="cl-btn-secondary">Walk Lineage</button>
 <button type="button" id="gl-reset" class="cl-btn-secondary">Reset</button>
 <span class="cl-sub-note">Click any relative chip to open their full card.</span>

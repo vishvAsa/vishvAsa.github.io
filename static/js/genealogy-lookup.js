@@ -538,6 +538,87 @@
     return out;
   }
 
+  function collectAncestorsWithDepth(gen, startId, maxGenerations) {
+    const info = new Map();
+    if (!gen || !gen.people || !gen.people[startId]) return info;
+    const maxGen = Math.max(0, maxGenerations);
+    info.set(startId, { depth: 0, via: null });
+    const queue = [startId];
+    for (let head = 0; head < queue.length; head++) {
+      const cur = queue[head];
+      const curDepth = info.get(cur).depth;
+      if (curDepth >= maxGen) continue;
+      const p = gen.people[cur];
+      if (!p || !p.parents) continue;
+      for (const par of p.parents) {
+        if (!gen.people[par]) continue;
+        if (!info.has(par)) {
+          info.set(par, { depth: curDepth + 1, via: cur });
+          queue.push(par);
+        }
+      }
+    }
+    return info;
+  }
+
+  function traceAncestorLineage(infoMap, ancestorId) {
+    const chain = [];
+    let cur = ancestorId;
+    const guard = new Set();
+    while (cur != null && !guard.has(cur)) {
+      guard.add(cur);
+      chain.push(cur);
+      const entry = infoMap.get(cur);
+      cur = entry ? entry.via : null;
+    }
+    chain.reverse();
+    return chain;
+  }
+
+  function findCommonAncestors(gen, idA, idB, maxGenerations) {
+    const maxGen = Math.max(1, Math.min(20, parseInt(maxGenerations, 10) || 8));
+    if (!gen || !gen.people || !gen.people[idA] || !gen.people[idB]) {
+      return { maxGenerations: maxGen, ancestorsA: 0, ancestorsB: 0, common: [] };
+    }
+    const mapA = collectAncestorsWithDepth(gen, idA, maxGen);
+    const mapB = collectAncestorsWithDepth(gen, idB, maxGen);
+    const commonIds = new Set();
+    for (const aid of mapA.keys()) {
+      if (mapB.has(aid)) commonIds.add(aid);
+    }
+    const common = [];
+    for (const aid of commonIds) {
+      const p = gen.people[aid];
+      const isLowest = !(p && p.children ? p.children : []).some((cid) => commonIds.has(cid));
+      common.push({
+        id: aid,
+        genA: mapA.get(aid).depth,
+        genB: mapB.get(aid).depth,
+        isLowest,
+        lineageA: traceAncestorLineage(mapA, aid),
+        lineageB: traceAncestorLineage(mapB, aid),
+      });
+    }
+    common.sort((a, b) => {
+      if (a.isLowest !== b.isLowest) return a.isLowest ? -1 : 1;
+      const sumA = a.genA + a.genB;
+      const sumB = b.genA + b.genB;
+      if (sumA !== sumB) return sumA - sumB;
+      const maxA = Math.max(a.genA, a.genB);
+      const maxB = Math.max(b.genA, b.genB);
+      if (maxA !== maxB) return maxA - maxB;
+      const na = (gen.people[a.id] && gen.people[a.id].name) || "";
+      const nb = (gen.people[b.id] && gen.people[b.id].name) || "";
+      return na.localeCompare(nb);
+    });
+    return {
+      maxGenerations: maxGen,
+      ancestorsA: Math.max(0, mapA.size - 1),
+      ancestorsB: Math.max(0, mapB.size - 1),
+      common,
+    };
+  }
+
   function escHtml(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;")
@@ -656,7 +737,9 @@
             <button type="button" class="cl-preset-btn gl-walk-btn" data-person-id="${escHtml(p.id)}" data-dir="ancestors">Ancestors (5 gen)</button>
             <button type="button" class="cl-preset-btn gl-walk-btn" data-person-id="${escHtml(p.id)}" data-dir="descendants">Descendants (5 gen)</button>
             <button type="button" class="cl-preset-btn gl-path-root-btn" data-from="${escHtml(gen.root_id)}" data-to="${escHtml(p.id)}">Path from Vishvas</button>
+            <button type="button" class="cl-preset-btn gl-common-btn" data-from="${escHtml(gen.root_id)}" data-to="${escHtml(p.id)}" data-common="8">Common Ancestors w/ Vishvas (8 gen)</button>
             ${gen.spouse_root_id ? `<button type="button" class="cl-preset-btn gl-path-root-btn" data-from="${escHtml(gen.spouse_root_id)}" data-to="${escHtml(p.id)}">Path from Shruthi</button>` : ""}
+            ${gen.spouse_root_id ? `<button type="button" class="cl-preset-btn gl-common-btn" data-from="${escHtml(gen.spouse_root_id)}" data-to="${escHtml(p.id)}" data-common="8">Common Ancestors w/ Shruthi (8 gen)</button>` : ""}
           </div>
         </div>`;
     }
@@ -763,10 +846,93 @@
             <strong>${paths.length} path${paths.length === 1 ? "" : "s"}</strong>
             (${breakdown}; requested <code>n=${targetN}</code> + ties, ${escHtml(modeNote)})
           </div>
-          <div class="cl-sub-note">${personChipHtml(gen, aHits[0].id)} &rarr; ${personChipHtml(gen, bHits[0].id)}</div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
+            <span class="cl-sub-note">${personChipHtml(gen, aHits[0].id)} &rarr; ${personChipHtml(gen, bHits[0].id)}</span>
+            <button type="button" class="cl-preset-btn gl-common-btn" data-from="${escHtml(aHits[0].id)}" data-to="${escHtml(bHits[0].id)}" data-common="8">Common Ancestors (8 gen)</button>
+          </div>
         </div>
         ${truncNote}
         ${pathCards}`;
+    }
+
+    function generationLabel(d) {
+      if (d === 0) return "0 (self)";
+      if (d === 1) return "1 (parent)";
+      if (d === 2) return "2 (grandparent)";
+      if (d === 3) return "3 (great-grandparent)";
+      return `${d} (${d - 2}&times;great-grandparent)`;
+    }
+
+    function renderCommonAncestors(gen, fromQ, toQ, maxGenerations) {
+      const aHits = findPeople(gen, fromQ, false);
+      const bHits = findPeople(gen, toQ, false);
+      if (!aHits.length) return `<p class="cl-empty">Could not find "${escHtml(fromQ)}".</p>`;
+      if (!bHits.length) return `<p class="cl-empty">Could not find "${escHtml(toQ)}".</p>`;
+      const pA = aHits[0];
+      const pB = bHits[0];
+      const maxGen = Math.max(1, Math.min(20, parseInt(maxGenerations, 10) || 8));
+      const res = findCommonAncestors(gen, pA.id, pB.id, maxGen);
+
+      const headerBar = `
+        <div class="cl-summary-bar" style="margin-top:0.85rem;">
+          <div>
+            <strong>${res.common.length} common ancestor${res.common.length === 1 ? "" : "s"}</strong> within ${res.maxGenerations} generations
+            <span class="cl-sub-note">(${res.common.filter((c) => c.isLowest).length} nearest / MRCA; searched ${res.ancestorsA} ancestors of ${escHtml(pA.name)} &amp; ${res.ancestorsB} of ${escHtml(pB.name)})</span>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
+            <span class="cl-sub-note">${personChipHtml(gen, pA.id)} &amp; ${personChipHtml(gen, pB.id)}</span>
+            <button type="button" class="cl-preset-btn gl-path-root-btn" data-from="${escHtml(pA.id)}" data-to="${escHtml(pB.id)}">Find Kinship Path</button>
+          </div>
+        </div>`;
+
+      if (!res.common.length) {
+        return `${headerBar}<p class="cl-empty">No common blood ancestors found within ${res.maxGenerations} generations. Try "Find Kinship Path" for marriage or in-law connections.</p>`;
+      }
+
+      const formatChain = (ids) =>
+        ids
+          .slice()
+          .reverse()
+          .map((id) => personChipHtml(gen, id))
+          .join(" &rarr; ");
+
+      const rowsHtml = res.common
+        .map((c) => {
+          const anc = gen.people[c.id];
+          const yr = anc && (anc.birth_year || anc.death_year)
+            ? `${anc.birth_year || "?"}–${anc.death_year || ""}`
+            : (anc && anc.deceased ? "dec." : "—");
+          const mrcaBadge = c.isLowest ? ` <span class="cl-badge">Nearest (MRCA)</span>` : "";
+          return `
+            <tr>
+              <td>${personChipHtml(gen, c.id)}${mrcaBadge}</td>
+              <td class="cl-nowrap">Gen ${generationLabel(c.genA)}</td>
+              <td class="cl-nowrap">Gen ${generationLabel(c.genB)}</td>
+              <td class="cl-nowrap">${escHtml(yr)}</td>
+              <td>
+                <div><strong>${escHtml(pA.name)}:</strong> ${formatChain(c.lineageA)}</div>
+                <div style="margin-top:0.25rem;"><strong>${escHtml(pB.name)}:</strong> ${formatChain(c.lineageB)}</div>
+              </td>
+            </tr>`;
+        })
+        .join("");
+
+      return `
+        ${headerBar}
+        <div class="cl-table-wrap">
+          <table class="cl-table">
+            <thead>
+              <tr>
+                <th>Common Ancestor</th>
+                <th>From ${escHtml(pA.name)}</th>
+                <th>From ${escHtml(pB.name)}</th>
+                <th>Years</th>
+                <th>Descent Lineages</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>`;
     }
 
     function renderTree(gen, startQ, dir, depth) {
@@ -820,6 +986,10 @@
       if (paramsObj.id) {
         const p = gen.people[paramsObj.id] || findPeople(gen, paramsObj.id, false)[0];
         outEl.innerHTML = p ? renderPersonCard(gen, p) : `<p class="cl-empty">Profile ID ${escHtml(paramsObj.id)} not found.</p>`;
+        return;
+      }
+      if (paramsObj.from && paramsObj.to && paramsObj.common) {
+        outEl.innerHTML = renderCommonAncestors(gen, paramsObj.from, paramsObj.to, parseInt(paramsObj.common, 10) || 8);
         return;
       }
       if (paramsObj.from && paramsObj.to) {
@@ -916,11 +1086,27 @@
         if (ev.target && ev.target.id === "gl-btn-path") {
           const from = ((document.getElementById("gl-from") || {}).value || "").trim();
           const to = ((document.getElementById("gl-to") || {}).value || "").trim();
+          if (!from || !to) {
+            const outEl = document.getElementById("gl-results");
+            if (outEl) outEl.innerHTML = `<p class="cl-empty">Enter both "From" and "To" people to find kinship paths.</p>`;
+            return;
+          }
           const n = String(Math.max(1, parseInt((document.getElementById("gl-n") || {}).value || DEFAULT_PATH_COUNT, 10) || DEFAULT_PATH_COUNT));
           const detours = (document.getElementById("gl-detours") || {}).checked ? "1" : undefined;
           const params = { from, to, n };
           if (detours) params.detours = detours;
           runView(params, true);
+          return;
+        }
+        if (ev.target && ev.target.id === "gl-btn-common") {
+          const from = ((document.getElementById("gl-from") || {}).value || "").trim();
+          const to = ((document.getElementById("gl-to") || {}).value || "").trim();
+          if (!from || !to) {
+            const outEl = document.getElementById("gl-results");
+            if (outEl) outEl.innerHTML = `<p class="cl-empty">Enter both "From" and "To" people to find common ancestors within 8 generations.</p>`;
+            return;
+          }
+          runView({ from, to, common: "8" }, true);
           return;
         }
         if (ev.target && ev.target.id === "gl-btn-tree") {
@@ -965,10 +1151,22 @@
           return;
         }
 
+        const commonBtn = ev.target.closest(".gl-common-btn");
+        if (commonBtn) {
+          const params = {
+            from: commonBtn.getAttribute("data-from"),
+            to: commonBtn.getAttribute("data-to"),
+            common: commonBtn.getAttribute("data-common") || "8",
+          };
+          applyParamsToInputs(params);
+          runView(params, true);
+          return;
+        }
+
         const presetBtn = ev.target.closest(".gl-preset-btn");
         if (presetBtn) {
           const params = {};
-          for (const k of ["id", "q", "from", "to", "n", "detours", "tree", "dir", "depth", "brah"]) {
+          for (const k of ["id", "q", "from", "to", "n", "detours", "common", "tree", "dir", "depth", "brah"]) {
             const val = presetBtn.getAttribute(`data-${k}`);
             if (val !== null) params[k] = val;
           }
@@ -1015,6 +1213,7 @@
       edgeGenerationDelta,
       annotatePathLevels,
       walkLineage,
+      findCommonAncestors,
     };
   }
 })(typeof window !== "undefined" ? window : globalThis);
