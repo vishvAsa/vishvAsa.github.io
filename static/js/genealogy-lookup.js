@@ -237,41 +237,314 @@
     return gen;
   }
 
-  function findPeople(gen, query, brahmanaOnly) {
+  function devanagariToPhonetic(str) {
+    const consonants = {
+      क: "k", ख: "kh", ग: "g", घ: "gh", ङ: "G",
+      च: "ch", छ: "chh", ज: "j", झ: "jh", ञ: "J",
+      ट: "T", ठ: "Th", ड: "D", ढ: "Dh", ण: "N",
+      त: "t", थ: "th", द: "d", ध: "dh", न: "n",
+      प: "p", फ: "ph", ब: "b", भ: "bh", म: "m",
+      य: "y", र: "r", ल: "l", ळ: "L", व: "v",
+      श: "sh", ष: "Sh", स: "s", ह: "h",
+      क़: "k", ख़: "kh", ग़: "g", ज़: "j", ड़: "D", ढ़: "Dh", फ़: "f",
+    };
+    const matras = {
+      "ा": "a", "ि": "i", "ी": "I", "ु": "u", "ू": "U", "ृ": "R", "ॄ": "R",
+      "े": "e", "ै": "ai", "ो": "o", "ौ": "au", "्": "",
+    };
+    const vowels = {
+      अ: "a", आ: "a", इ: "i", ई: "I", उ: "u", ऊ: "U", ऋ: "R", ॠ: "R",
+      ए: "e", ऐ: "ai", ओ: "o", औ: "au",
+    };
+    let out = "";
+    const chars = Array.from(str);
+    for (let i = 0; i < chars.length; i++) {
+      const ch = chars[i];
+      if (consonants[ch] !== undefined) {
+        out += consonants[ch];
+        const nxt = chars[i + 1];
+        if (nxt && matras[nxt] !== undefined) {
+          out += matras[nxt];
+          i++;
+        } else {
+          out += "a";
+        }
+      } else if (vowels[ch] !== undefined) {
+        out += vowels[ch];
+      } else if (ch === "ं" || ch === "ँ") {
+        out += "n";
+      } else if (ch === "ः") {
+        out += "h";
+      } else {
+        out += ch;
+      }
+    }
+    return out;
+  }
+
+  function normalizeIndicToken(raw) {
+    let s = String(raw || "").trim();
+    if (!s) return "";
+    if (/[\u0900-\u097F]/.test(s)) {
+      s = devanagariToPhonetic(s);
+    }
+    s = s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+    // Apply case-sensitive Optitrans/HK markers only when the token has lowercase letters
+    // (avoid mangling ALL-CAPS names like KRISHNASWAMY or initial capitals like Manjunath).
+    const hasLower = /[a-z]/.test(s);
+    if (hasLower) {
+      s = s.replace(/([bcdfghjklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ])R(?![aeiouAEIOU])/g, "$1ri");
+      s = s.replace(/^R(?=[bcdfghjklmnpqrstvwxyz])/, "ri");
+      s = s.replace(/([aeiouAEIOU])M(?=[pPbBmM])/g, "$1m").replace(/([aeiouAEIOU])M/g, "$1n");
+      s = s.replace(/jJ/g, "gn").replace(/([aeiouAEIOU])J/g, "$1ny").replace(/([aeiouAEIOU])G/g, "$1n");
+    }
+
+    s = s
+      .toLowerCase()
+      .replace(/x/g, "ks")
+      .replace(/jn|gn|gy/g, "gn")
+      .replace(/ph|f/g, "p")
+      .replace(/bh/g, "b")
+      .replace(/dh/g, "d")
+      .replace(/th/g, "t")
+      .replace(/kh/g, "k")
+      .replace(/gh/g, "g")
+      .replace(/jh/g, "j")
+      .replace(/chh|ch/g, "c")
+      .replace(/sh/g, "s")
+      .replace(/w/g, "v")
+      .replace(/([bcdfghjklmnpqrstvwxyz])ru/g, "$1ri")
+      .replace(/ee|ii|ea|ie/g, "i")
+      .replace(/oo|uu/g, "u")
+      .replace(/aa/g, "a")
+      .replace(/aiy|aye/g, "ai")
+      .replace(/^iy/g, "ai")
+      .replace(/ay/g, "ai")
+      .replace(/ou|ow/g, "au")
+      .replace(/y\b/g, "i")
+      .replace(/([a-z])\1+/g, "$1")
+      .replace(/[^a-z0-9]/g, "");
+
+    if (s.length >= 4 && s.endsWith("a")) {
+      s = s.slice(0, -1);
+    }
+    return s;
+  }
+
+  function consonantSkeleton(normTok) {
+    if (!normTok) return "";
+    return normTok[0] + normTok.slice(1).replace(/[aeiou]/g, "");
+  }
+
+  function damerauLevenshteinMax(a, b, maxDist) {
+    const la = a.length;
+    const lb = b.length;
+    if (Math.abs(la - lb) > maxDist) return maxDist + 1;
+    if (a === b) return 0;
+    const dp = new Array(la + 1);
+    for (let i = 0; i <= la; i++) {
+      dp[i] = new Int16Array(lb + 1);
+      dp[i][0] = i;
+    }
+    for (let j = 0; j <= lb; j++) dp[0][j] = j;
+    for (let i = 1; i <= la; i++) {
+      let rowMin = maxDist + 1;
+      for (let j = 1; j <= lb; j++) {
+        const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+        let val = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+          val = Math.min(val, dp[i - 2][j - 2] + cost);
+        }
+        dp[i][j] = val;
+        if (val < rowMin) rowMin = val;
+      }
+      if (rowMin > maxDist) return maxDist + 1;
+    }
+    return dp[la][lb];
+  }
+
+  function foldSearchText(s) {
+    return String(s || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+  }
+
+  function splitSearchTokens(s) {
+    return String(s || "")
+      .split(/[^a-zA-Z0-9\u00C0-\u024F\u1E00-\u1EFF\u0900-\u097F]+/)
+      .filter(Boolean);
+  }
+
+  function parseRegexQuery(q, forceRegex) {
+    const m = q.match(/^\/(.+)\/([dgimsuvy]*)$/);
+    if (m) {
+      const flags = m[2] || "i";
+      return new RegExp(m[1], flags);
+    }
+    if (forceRegex) {
+      return new RegExp(q, "i");
+    }
+    return null;
+  }
+
+  function getSearchIndex(gen) {
+    const keys = Object.keys(gen.people);
+    if (gen._searchIdx && gen._searchIdxCount === keys.length) {
+      return gen._searchIdx;
+    }
+    const normCache = new Map();
+    const getNorm = (raw) => {
+      let v = normCache.get(raw);
+      if (v === undefined) {
+        v = normalizeIndicToken(raw);
+        normCache.set(raw, v);
+      }
+      return v;
+    };
+    const entries = new Array(keys.length);
+    for (let i = 0; i < keys.length; i++) {
+      const p = gen.people[keys[i]];
+      const nameFolded = foldSearchText(p.name);
+      const otherRaw = [p.id, p.location || "", p.rel_to_root || "", p.rel_to_spouse || "", p.birth || "", p.death || ""].join(" ");
+      const hayFolded = nameFolded + " " + foldSearchText(otherRaw);
+      const nameNorms = [];
+      const nameSkels = [];
+      const rawNameToks = splitSearchTokens(p.name);
+      for (let j = 0; j < rawNameToks.length; j++) {
+        const nt = getNorm(rawNameToks[j]);
+        if (nt) {
+          nameNorms.push(nt);
+          nameSkels.push(consonantSkeleton(nt));
+        }
+      }
+      const otherNorms = [];
+      const rawOtherToks = splitSearchTokens([p.location || "", p.rel_to_root || "", p.rel_to_spouse || ""].join(" "));
+      for (let j = 0; j < rawOtherToks.length; j++) {
+        const ot = getNorm(rawOtherToks[j]);
+        if (ot) otherNorms.push(ot);
+      }
+      entries[i] = {
+        p,
+        nameFolded,
+        hayFolded,
+        nameNorms,
+        nameSkels,
+        otherNorms,
+        relLen: (p.rel_to_root || p.rel_to_spouse || "").length || 999,
+      };
+    }
+    if (keys.length > 1000) {
+      gen._searchIdx = entries;
+      gen._searchIdxCount = keys.length;
+    }
+    return entries;
+  }
+
+  function findPeople(gen, query, brahmanaOnly, options) {
     const q = String(query || "").trim();
-    if (!q) return [];
+    if (!q || !gen || !gen.people) return [];
     const exact = gen.people[q];
     if (exact && (!brahmanaOnly || exact.capped_branch_hop == null)) {
       return [exact];
     }
-    const ql = q.toLowerCase();
-    const tokens = ql.split(/\s+/).filter(Boolean);
-    const hits = [];
-    for (const pid of Object.keys(gen.people)) {
-      const p = gen.people[pid];
-      if (brahmanaOnly && p.capped_branch_hop != null) continue;
-      const hay = [
-        p.id,
-        p.name,
-        p.location || "",
-        p.rel_to_root || "",
-        p.rel_to_spouse || "",
-        p.birth || "",
-        p.death || "",
-      ]
-        .join(" ")
-        .toLowerCase();
-      if (tokens.every((t) => hay.includes(t))) {
-        hits.push(p);
+    const opts = options || {};
+    const useFuzzy = opts.fuzzy !== false;
+    const regex = parseRegexQuery(q, opts.regex === true);
+    const entries = getSearchIndex(gen);
+
+    if (regex) {
+      const hits = [];
+      for (let i = 0; i < entries.length; i++) {
+        const e = entries[i];
+        const p = e.p;
+        if (brahmanaOnly && p.capped_branch_hop != null) continue;
+        const nameHit = regex.test(p.name) || regex.test(e.nameFolded);
+        const otherHit =
+          !nameHit &&
+          (regex.test(p.id) ||
+            regex.test(p.location || "") ||
+            regex.test(p.rel_to_root || "") ||
+            regex.test(p.rel_to_spouse || "") ||
+            regex.test(p.birth || "") ||
+            regex.test(p.death || ""));
+        if (nameHit || otherHit) {
+          hits.push({ p, tier: nameHit ? 0 : 1, relLen: e.relLen });
+        }
+      }
+      hits.sort((a, b) => {
+        if (a.tier !== b.tier) return a.tier - b.tier;
+        if (a.relLen !== b.relLen) return a.relLen - b.relLen;
+        return a.p.name.localeCompare(b.p.name);
+      });
+      return hits.map((h) => h.p);
+    }
+
+    const rawTokens = q.split(/\s+/).filter(Boolean);
+    const qSpecs = rawTokens.map((raw) => {
+      const folded = foldSearchText(raw);
+      const norm = useFuzzy ? normalizeIndicToken(raw) : "";
+      const skel = useFuzzy && norm ? consonantSkeleton(norm) : "";
+      const isDigits = /^\d+$/.test(folded);
+      const maxEdit = !useFuzzy || isDigits ? 0 : norm.length >= 7 ? 2 : norm.length >= 4 ? 1 : 0;
+      return { folded, norm, skel, isDigits, maxEdit, editCache: new Map() };
+    });
+
+    const tokenEditMatches = (spec, candidateNorm) => {
+      let cached = spec.editCache.get(candidateNorm);
+      if (cached === undefined) {
+        cached = damerauLevenshteinMax(candidateNorm, spec.norm, spec.maxEdit) <= spec.maxEdit;
+        spec.editCache.set(candidateNorm, cached);
+      }
+      return cached;
+    };
+
+    const scored = [];
+    for (let i = 0; i < entries.length; i++) {
+      const e = entries[i];
+      if (brahmanaOnly && e.p.capped_branch_hop != null) continue;
+
+      let worstTier = 0;
+      let matchedAll = true;
+      for (let ti = 0; ti < qSpecs.length; ti++) {
+        const sp = qSpecs[ti];
+        let tokTier = 99;
+        if (e.nameFolded.includes(sp.folded)) {
+          tokTier = 0;
+        } else if (e.hayFolded.includes(sp.folded)) {
+          tokTier = 1;
+        } else if (useFuzzy && !sp.isDigits && sp.norm) {
+          if (e.nameNorms.some((nt) => nt === sp.norm || nt.startsWith(sp.norm))) {
+            tokTier = 2;
+          } else if (sp.norm.length >= 3 && e.nameNorms.some((nt) => nt.includes(sp.norm))) {
+            tokTier = 3;
+          } else if (e.otherNorms.some((ot) => ot === sp.norm || ot.startsWith(sp.norm) || (sp.norm.length >= 3 && ot.includes(sp.norm)))) {
+            tokTier = 4;
+          } else if (sp.skel.length >= 4 && e.nameSkels.some((sk) => sk === sp.skel)) {
+            tokTier = 5;
+          } else if (sp.maxEdit > 0 && e.nameNorms.some((nt) => tokenEditMatches(sp, nt))) {
+            tokTier = 6;
+          }
+        }
+        if (tokTier === 99) {
+          matchedAll = false;
+          break;
+        }
+        if (tokTier > worstTier) worstTier = tokTier;
+      }
+
+      if (matchedAll) {
+        scored.push({ p: e.p, tier: worstTier, relLen: e.relLen });
       }
     }
-    hits.sort((a, b) => {
-      const ra = (a.rel_to_root || a.rel_to_spouse || "").length || 999;
-      const rb = (b.rel_to_root || b.rel_to_spouse || "").length || 999;
-      if (ra !== rb) return ra - rb;
-      return a.name.localeCompare(b.name);
+
+    scored.sort((a, b) => {
+      if (a.tier !== b.tier) return a.tier - b.tier;
+      if (a.relLen !== b.relLen) return a.relLen - b.relLen;
+      return a.p.name.localeCompare(b.p.name);
     });
-    return hits;
+    return scored.map((h) => h.p);
   }
 
   const DEFAULT_PATH_COUNT = 3;
@@ -780,10 +1053,23 @@
         </div>`;
     }
 
+    function safeFindPeople(gen, query, brahmanaOnly, options) {
+      try {
+        return { hits: findPeople(gen, query, brahmanaOnly, options), error: null };
+      } catch (err) {
+        return { hits: [], error: err && err.message ? err.message : String(err) };
+      }
+    }
+
     function renderPath(gen, fromQ, toQ, opts) {
       const pathOpts = opts || {};
-      const aHits = findPeople(gen, fromQ, false);
-      const bHits = findPeople(gen, toQ, false);
+      const searchOpts = { fuzzy: pathOpts.fuzzy !== "0", regex: pathOpts.regex === "1" };
+      const aRes = safeFindPeople(gen, fromQ, false, searchOpts);
+      if (aRes.error) return `<p class="cl-empty cl-status cl-error">Invalid regex in From: ${escHtml(aRes.error)}</p>`;
+      const bRes = safeFindPeople(gen, toQ, false, searchOpts);
+      if (bRes.error) return `<p class="cl-empty cl-status cl-error">Invalid regex in To: ${escHtml(bRes.error)}</p>`;
+      const aHits = aRes.hits;
+      const bHits = bRes.hits;
       if (!aHits.length) return `<p class="cl-empty">Could not find "${escHtml(fromQ)}".</p>`;
       if (!bHits.length) return `<p class="cl-empty">Could not find "${escHtml(toQ)}".</p>`;
       const targetN = Math.max(1, parseInt(pathOpts.n || pathOpts.paths || DEFAULT_PATH_COUNT, 10) || DEFAULT_PATH_COUNT);
@@ -863,9 +1149,13 @@
       return `${d} (${d - 2}&times;great-grandparent)`;
     }
 
-    function renderCommonAncestors(gen, fromQ, toQ, maxGenerations) {
-      const aHits = findPeople(gen, fromQ, false);
-      const bHits = findPeople(gen, toQ, false);
+    function renderCommonAncestors(gen, fromQ, toQ, maxGenerations, searchOpts) {
+      const aRes = safeFindPeople(gen, fromQ, false, searchOpts);
+      if (aRes.error) return `<p class="cl-empty cl-status cl-error">Invalid regex in From: ${escHtml(aRes.error)}</p>`;
+      const bRes = safeFindPeople(gen, toQ, false, searchOpts);
+      if (bRes.error) return `<p class="cl-empty cl-status cl-error">Invalid regex in To: ${escHtml(bRes.error)}</p>`;
+      const aHits = aRes.hits;
+      const bHits = bRes.hits;
       if (!aHits.length) return `<p class="cl-empty">Could not find "${escHtml(fromQ)}".</p>`;
       if (!bHits.length) return `<p class="cl-empty">Could not find "${escHtml(toQ)}".</p>`;
       const pA = aHits[0];
@@ -935,8 +1225,10 @@
         </div>`;
     }
 
-    function renderTree(gen, startQ, dir, depth) {
-      const hits = findPeople(gen, startQ, false);
+    function renderTree(gen, startQ, dir, depth, searchOpts) {
+      const tRes = safeFindPeople(gen, startQ, false, searchOpts);
+      if (tRes.error) return `<p class="cl-empty cl-status cl-error">Invalid regex: ${escHtml(tRes.error)}</p>`;
+      const hits = tRes.hits;
       if (!hits.length) return `<p class="cl-empty">Could not find "${escHtml(startQ)}".</p>`;
       const start = hits[0];
       const isAnc = dir !== "descendants";
@@ -983,13 +1275,15 @@
         return;
       }
 
+      const searchOpts = { fuzzy: paramsObj.fuzzy !== "0", regex: paramsObj.regex === "1" };
+
       if (paramsObj.id) {
-        const p = gen.people[paramsObj.id] || findPeople(gen, paramsObj.id, false)[0];
+        const p = gen.people[paramsObj.id] || safeFindPeople(gen, paramsObj.id, false, { fuzzy: false }).hits[0];
         outEl.innerHTML = p ? renderPersonCard(gen, p) : `<p class="cl-empty">Profile ID ${escHtml(paramsObj.id)} not found.</p>`;
         return;
       }
       if (paramsObj.from && paramsObj.to && paramsObj.common) {
-        outEl.innerHTML = renderCommonAncestors(gen, paramsObj.from, paramsObj.to, parseInt(paramsObj.common, 10) || 8);
+        outEl.innerHTML = renderCommonAncestors(gen, paramsObj.from, paramsObj.to, parseInt(paramsObj.common, 10) || 8, searchOpts);
         return;
       }
       if (paramsObj.from && paramsObj.to) {
@@ -997,12 +1291,18 @@
         return;
       }
       if (paramsObj.tree) {
-        outEl.innerHTML = renderTree(gen, paramsObj.tree, paramsObj.dir || "ancestors", parseInt(paramsObj.depth || "4", 10));
+        outEl.innerHTML = renderTree(gen, paramsObj.tree, paramsObj.dir || "ancestors", parseInt(paramsObj.depth || "4", 10), searchOpts);
         return;
       }
       const q = (paramsObj.q || "").trim() || gen.root_id;
       const brahOnly = paramsObj.brah === "1";
-      const hits = findPeople(gen, q, brahOnly);
+      const sRes = safeFindPeople(gen, q, brahOnly, searchOpts);
+      if (sRes.error) {
+        setStatus(sRes.error, true);
+        outEl.innerHTML = `<p class="cl-empty cl-status cl-error">${escHtml(sRes.error)}</p>`;
+        return;
+      }
+      const hits = sRes.hits;
       if (hits.length === 1) {
         outEl.innerHTML = renderPersonCard(gen, hits[0]);
       } else {
@@ -1020,13 +1320,26 @@
       const dir = (document.getElementById("gl-dir") || {}).value || "ancestors";
       const depth = (document.getElementById("gl-depth") || {}).value || "4";
       const brah = (document.getElementById("gl-brah") || {}).checked ? "1" : "0";
+      const fuzzyEl = document.getElementById("gl-fuzzy");
+      const fuzzy = !fuzzyEl || fuzzyEl.checked ? "1" : "0";
+      const regex = (document.getElementById("gl-regex") || {}).checked ? "1" : "0";
       if (from.trim() && to.trim()) {
         const res = { from: from.trim(), to: to.trim(), n: String(Math.max(1, parseInt(n, 10) || DEFAULT_PATH_COUNT)) };
         if (detours === "1") res.detours = "1";
+        if (fuzzy === "0") res.fuzzy = "0";
+        if (regex === "1") res.regex = "1";
         return res;
       }
-      if (tree.trim()) return { tree: tree.trim(), dir, depth, brah };
-      return { q: q.trim(), brah };
+      if (tree.trim()) {
+        const res = { tree: tree.trim(), dir, depth, brah };
+        if (fuzzy === "0") res.fuzzy = "0";
+        if (regex === "1") res.regex = "1";
+        return res;
+      }
+      const res = { q: q.trim(), brah };
+      if (fuzzy === "0") res.fuzzy = "0";
+      if (regex === "1") res.regex = "1";
+      return res;
     }
 
     function applyParamsToInputs(params) {
@@ -1042,6 +1355,10 @@
       setVal("gl-depth", params.depth || "4");
       const cb = document.getElementById("gl-brah");
       if (cb) cb.checked = params.brah === "1";
+      const fzCb = document.getElementById("gl-fuzzy");
+      if (fzCb) fzCb.checked = params.fuzzy !== "0";
+      const rxCb = document.getElementById("gl-regex");
+      if (rxCb) rxCb.checked = params.regex === "1";
     }
 
     function wireDelegatedEvents() {
@@ -1080,7 +1397,13 @@
         if (ev.target && ev.target.id === "gl-btn-search") {
           const q = ((document.getElementById("gl-q") || {}).value || "").trim();
           const brah = (document.getElementById("gl-brah") || {}).checked ? "1" : "0";
-          runView({ q, brah }, true);
+          const fuzzyEl = document.getElementById("gl-fuzzy");
+          const fuzzy = !fuzzyEl || fuzzyEl.checked ? "1" : "0";
+          const regex = (document.getElementById("gl-regex") || {}).checked ? "1" : "0";
+          const params = { q, brah };
+          if (fuzzy === "0") params.fuzzy = "0";
+          if (regex === "1") params.regex = "1";
+          runView(params, true);
           return;
         }
         if (ev.target && ev.target.id === "gl-btn-path") {
@@ -1166,7 +1489,7 @@
         const presetBtn = ev.target.closest(".gl-preset-btn");
         if (presetBtn) {
           const params = {};
-          for (const k of ["id", "q", "from", "to", "n", "detours", "common", "tree", "dir", "depth", "brah"]) {
+          for (const k of ["id", "q", "from", "to", "n", "detours", "common", "tree", "dir", "depth", "brah", "fuzzy", "regex"]) {
             const val = presetBtn.getAttribute(`data-${k}`);
             if (val !== null) params[k] = val;
           }
@@ -1206,6 +1529,7 @@
   if (typeof module !== "undefined" && module.exports) {
     module.exports = {
       parseGenealogyToml,
+      normalizeIndicToken,
       findPeople,
       shortestKinshipPath,
       shortestKinshipPaths,

@@ -5,7 +5,7 @@ lastmod = "2026-12-28"
 scribe = "google/antigravity-gemini-4-hydrogen-xhigh"
 +++
 
-Interactive browser explorer for the Geni.com family tree (all available brāhmaṇa branches; non-brāhmaṇa in-law branches capped at 2 hops), loaded from [`/interests/private/genealogy/geni_tree.toml.gz`](/interests/private/genealogy/geni_tree.toml.gz). Shareable links use GET query parameters (`?id=...`, `?q=...`, `?from=...&to=...&n=3`, `?from=...&to=...&common=8`, `?tree=...&dir=ancestors|descendants&depth=4`).
+Interactive browser explorer for the Geni.com family tree (all available brāhmaṇa branches; non-brāhmaṇa in-law branches capped at 2 hops), loaded from [`/interests/private/genealogy/geni_tree.toml.gz`](/interests/private/genealogy/geni_tree.toml.gz). Shareable links use GET query parameters (`?id=...`, `?q=...`, `?from=...&to=...&n=3`, `?from=...&to=...&common=8`, `?tree=...&dir=ancestors|descendants&depth=4`). Search supports Indic phonetic/fuzzy matching (e.g. `prakRti` → `Prakruthi`, `harIsha` → `Hareesh`) and `/regex/` patterns.
 
 <style>
 #genealogy-lookup-app {
@@ -174,9 +174,13 @@ Interactive browser explorer for the Geni.com family tree (all available brāhma
 <form id="gl-form" class="cl-form-card">
 <div class="cl-grid">
 <div class="cl-field cl-wide">
-<label for="gl-q">Search People (name, Geni ID, relation, birth year, location)</label>
-<input id="gl-q" type="text" placeholder="e.g. Kadaba, Dindagur, Seergazhi, 1924, third cousin">
+<label for="gl-q">Search People (name, Geni ID, relation, birth year, location, or /regex/)</label>
+<input id="gl-q" type="text" placeholder="e.g. prakRti harIsha, Kadaba, 1924, /^prakru.*har/i">
+<div style="display:flex;flex-wrap:wrap;gap:0.25rem 1.25rem;">
+<label class="cl-check"><input id="gl-fuzzy" type="checkbox" checked> Fuzzy / phonetic Indic name match (e.g. prakRti &rarr; Prakruthi, harIsha &rarr; Hareesh)</label>
+<label class="cl-check"><input id="gl-regex" type="checkbox"> Regex search</label>
 <label class="cl-check"><input id="gl-brah" type="checkbox"> Brāhmaṇa branches only (exclude 2-hop capped non-brāhmaṇa branches)</label>
+</div>
 </div>
 <div class="cl-field">
 <label for="gl-from">Kinship Path — From (name or ID)</label>
