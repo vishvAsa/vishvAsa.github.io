@@ -513,6 +513,18 @@
         </div>`;
     }
 
+    let activeViewSeq = 0;
+
+    function readUrlParams() {
+      const sp = new URLSearchParams(window.location.search);
+      const params = {};
+      for (const [k, v] of sp.entries()) params[k] = v;
+      if (!params.id && !params.q && !params.from && !params.tree) {
+        params.id = "6000000001408151471";
+      }
+      return params;
+    }
+
     function updateUrl(paramsObj) {
       const url = new URL(window.location.href);
       url.search = "";
@@ -521,12 +533,16 @@
           url.searchParams.set(k, String(v));
         }
       }
-      window.history.replaceState({}, "", url.toString());
+      const nextUrl = url.toString();
+      if (nextUrl !== window.location.href) {
+        window.history.pushState(paramsObj, "", nextUrl);
+      }
     }
 
     async function runView(paramsObj, pushUrl) {
       const outEl = document.getElementById("gl-results");
       if (!outEl) return;
+      const seq = ++activeViewSeq;
       if (pushUrl) updateUrl(paramsObj);
       let loaded;
       try {
@@ -534,6 +550,7 @@
       } catch (_) {
         return;
       }
+      if (seq !== activeViewSeq) return;
       const { wasm, summary } = loaded;
       const searchOpts = { fuzzy: paramsObj.fuzzy !== "0", regex: paramsObj.regex === "1" };
 
@@ -765,18 +782,20 @@
           runView({ id: "6000000001408151471" }, true);
         }
       });
+      window.addEventListener("popstate", () => {
+        const app = getApp();
+        if (!app) return;
+        const params = readUrlParams();
+        applyParamsToInputs(params);
+        runView(params, false);
+      });
     }
 
     function hydrate() {
       const app = getApp();
       if (!app) return;
       wireDelegatedEvents();
-      const sp = new URLSearchParams(window.location.search);
-      const params = {};
-      for (const [k, v] of sp.entries()) params[k] = v;
-      if (!params.id && !params.q && !params.from && !params.tree) {
-        params.id = "6000000001408151471";
-      }
+      const params = readUrlParams();
       applyParamsToInputs(params);
       runView(params, false);
     }
