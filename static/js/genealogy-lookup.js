@@ -244,9 +244,8 @@
 
     function chipHtml(c, prefixLabel) {
       if (!c) return "";
-      const yr = c.birth_year ? ` (b.${escHtml(c.birth_year)})` : "";
       const prefix = prefixLabel ? `<span class="cl-sub-note">${escHtml(prefixLabel)}:</span> ` : "";
-      return `${prefix}<a href="?id=${encodeURIComponent(c.id)}" class="gl-person-link" data-person-id="${escHtml(c.id)}">${escHtml(c.name || c.id)}${yr}</a>`;
+      return `${prefix}<a href="?id=${encodeURIComponent(c.id)}" class="gl-person-link" data-person-id="${escHtml(c.id)}">${escHtml(c.name || c.id)}</a>`;
     }
 
     function renderPersonCard(p) {
@@ -273,7 +272,6 @@
           <div class="cl-grid" style="margin-bottom:0.8rem;">
             <div><strong>Gender:</strong> ${escHtml(p.gender || "—")}</div>
             <div><strong>Location:</strong> ${escHtml(p.location || "—")}</div>
-            <div><strong>Birth:</strong> ${escHtml(p.birth || p.birth_year || "—")}</div>
             <div><strong>Death:</strong> ${escHtml(p.death || p.death_year || "—")}</div>
           </div>
           <div style="display:flex;flex-direction:column;gap:0.45rem;">
@@ -299,14 +297,13 @@
       }
       const rowsHtml = res.hits
         .map((p) => {
-          const birth = p.birth_year || (p.birth ? p.birth.slice(0, 28) : "—");
           const death = p.death_year || (p.deceased ? "dec." : "—");
           const badge = p.capped_branch_hop != null ? `<span class="cl-badge">cap:${p.capped_branch_hop}</span>` : "";
           return `
             <tr>
               <td><a href="?id=${encodeURIComponent(p.id)}" class="gl-person-link" data-person-id="${escHtml(p.id)}">${escHtml(p.name)}</a> ${badge}</td>
               <td>${escHtml(p.rel_to_root || p.rel_to_spouse || "—")}</td>
-              <td class="cl-nowrap">${escHtml(birth)} / ${escHtml(death)}</td>
+              <td class="cl-nowrap">${escHtml(death)}</td>
               <td>${escHtml(p.location || "—")}</td>
               <td class="cl-nowrap">${p.parents_count}P · ${p.spouses_count}S · ${p.children_count}C</td>
             </tr>`;
@@ -321,7 +318,7 @@
         <div class="cl-table-wrap">
           <table class="cl-table">
             <thead>
-              <tr><th>Name</th><th>Relationship</th><th>Birth / Death</th><th>Location</th><th>Links</th></tr>
+              <tr><th>Name</th><th>Relationship</th><th>Death</th><th>Location</th><th>Links</th></tr>
             </thead>
             <tbody>${rowsHtml}</tbody>
           </table>
@@ -446,19 +443,14 @@
 
       const rowsHtml = res.common
         .map((c) => {
-          const yr =
-            c.birth_year || c.death_year
-              ? `${c.birth_year || "?"}–${c.death_year || ""}`
-              : c.deceased
-                ? "dec."
-                : "—";
+          const death = c.death_year || (c.deceased ? "dec." : "—");
           const mrcaBadge = c.is_lowest ? ` <span class="cl-badge">Nearest (MRCA)</span>` : "";
           return `
             <tr>
               <td>${chipHtml(c)}${mrcaBadge}</td>
               <td class="cl-nowrap">Gen ${generationLabel(c.gen_a)}</td>
               <td class="cl-nowrap">Gen ${generationLabel(c.gen_b)}</td>
-              <td class="cl-nowrap">${escHtml(yr)}</td>
+              <td class="cl-nowrap">${escHtml(death)}</td>
               <td>
                 <div><strong>${escHtml(pA.name)}:</strong> ${formatChain(c.lineage_a)}</div>
                 <div style="margin-top:0.25rem;"><strong>${escHtml(pB.name)}:</strong> ${formatChain(c.lineage_b)}</div>
@@ -476,7 +468,7 @@
                 <th>Common Ancestor</th>
                 <th>From ${escHtml(pA.name)}</th>
                 <th>From ${escHtml(pB.name)}</th>
-                <th>Years</th>
+                <th>Death</th>
                 <th>Descent Lineages</th>
               </tr>
             </thead>
@@ -500,7 +492,7 @@
       const rows = items
         .map((w) => {
           const indent = (w.depth - 1) * 1.1;
-          const yr = w.birth_year || w.death_year ? ` (${escHtml(w.birth_year || "?")}–${escHtml(w.death_year || "")})` : "";
+          const yr = w.death_year ? ` (d.${escHtml(w.death_year)})` : "";
           return `<div style="padding-left:${indent}rem;margin:0.25rem 0;">
             <span class="cl-badge">Gen ${w.depth}</span> ${chipHtml(w)} <span class="cl-sub-note">${yr}</span>
           </div>`;
