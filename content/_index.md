@@ -53,3 +53,6 @@ Vishvāsa, son of Vāsuki, is a practicing Hindu, a lover of both hard rationali
 
 श्रीवैष्णवग्रन्थानाम् उट्टङ्क्यान्तर्जाले मादृश-भागवत-प्रयोजनाय रक्षणेनानुज्ञाकैङ्कर्ये दासस्याभिनिवेशः।  
 </details>
+
+---
+[Privacy Policy](/privacy/) · [Terms of Service](/terms/)
