@@ -1,8 +1,8 @@
 +++
-title = "2026-12-30 Bellamkonda Ramaraya: Chakkilam venkaTesh's Hype vs Dr. K. S. Maheswaran facts."
+title = "2026-12-30 Bellamkonda Ramaraya: Chakkilam venkaTesh's Hype vs Dr. K. S. Maheswaran's facts."
 +++
 
-Bellamkonda Ramaraya: Chakkilam venkaTesh's Hype vs Dr. K. S. Maheswaran facts.: [TW](https://youtu.be/6L-64Vfbzzo)
+Bellamkonda Ramaraya: Chakkilam venkaTesh's Hype vs Dr. K. S. Maheswaran's facts.: [TW](https://youtu.be/6L-64Vfbzzo)
 
 <div class="videoEmbed" caption="Video" src="https://www.youtube.com/watch?v=6L-64Vfbzzo"></div>
 
