@@ -38,7 +38,9 @@ Sources & References:
 - Sri Ramanuja's Vedarthasangraha (Bhaskara-aupadhika-dvaita-nirasa: "ksane ksane bandha-moksau syatam iti santah parihasanti"; "sraddadhananam evayam paksah")
 - Bellamkonda Ramaraya Biographies (Kancherla Panduranga Sarma 2010, pp. 25–26; C.S.H.N. Murthy 2020, pp. 160–161) & Initiation Context: https://youtu.be/782Kgtp3yA4?t=570
 - Venkatesh Chakkilam's Glorification Video (Dec 7, 2026): https://youtu.be/7qlmsYNsTus
-- Venkatesh Chakkilam's Recent X Post ("is" vs "has"): https://x.com/dyugangaa/status/2137775040523567613 & https://x.com/chakkilamvenky1/status/2137513421377855578
+- Venkatesh Chakkilam's Recent X Post & Clarification Note ("Vishnu is Divya-mangala-vigraha"):
+  * Original blunder & correction: https://x.com/dyugangaa/status/2137775040523567613 & https://x.com/chakkilamvenky1/status/2137513421377855578
+  * Clarification note (Dec 30, 2026): Nowhere does Ramanuja use "दिव्यमङ्गलविग्रहः" (divya-mangala-vigrahah) as a bahuvrihi to justify claiming "According to Ramanuja, Vishnu is Divya-mangala-vigraha" — again hiding behind a "paraphrasing" excuse (while the video's slide/narration also could have framed the compound point more clearly): https://x.com/dyugangaa/status/2138195422565073300 (replying to https://x.com/chakkilamvenky1/status/2138153811118301396)
 - Documented Quote-Fabrications & Bungling Exposés:
   * Brahma-sutra & Visnu-purana misquotations: https://youtu.be/RPMtkEPuV2E (original: https://youtu.be/UwavQTKrOTs?t=302)
   * Vyasa Brahma-sutra & Mahabharata misquotations: https://youtu.be/98pSDGX3Bm8
