@@ -1,8 +1,8 @@
 +++
-title = "2026-12-30 Bellamkonda Ramaraya: Chakkilam venkaTesh's Hype vs Dr. K. S. Maheswaran's facts."
+title = "2026-12-30 Bellamkonda Ramaraya: Chakkilam venkaTesh's Hype vs K.S. Maheswaran's facts (9:44 clarified in desc)"
 +++
 
-Bellamkonda Ramaraya: Chakkilam venkaTesh's Hype vs Dr. K. S. Maheswaran's facts.: [TW](https://youtu.be/6L-64Vfbzzo)
+Bellamkonda Ramaraya: Chakkilam venkaTesh's Hype vs K.S. Maheswaran's facts (9:44 clarified in desc): [TW](https://youtu.be/6L-64Vfbzzo)
 
 <div class="videoEmbed" caption="Video" src="https://www.youtube.com/watch?v=6L-64Vfbzzo"></div>
 
@@ -27,7 +27,7 @@ Chapters:
 06:32 Test 2 — Going Against Sankarabhasya & Brahmasutra (6:30 / 7:32 & 19:50)
 06:55 Clip — Dr. K. S. Maheswaran on Antaryami Brahmana & BS 1.2.20 (07:23–09:16)
 08:47 Clip — Dr. K. S. Maheswaran: "Idantu Cintyam — Bhashya-Virodhat!" (19:41–20:38)
-09:44 Epilogue — Like Master, Like Follower: Chakkilam's Comical Misunderstandings
+09:44 Epilogue — Like Master, Like Follower: Chakkilam's Comical Misunderstandings (See Clarification note below)
 10:13 Trust More Competent Scholars, Not Bungling Quote-Fabricators
 10:28 Ego vs. Reality: Pride Does Not Change Facts or Shastras
 10:50 Truth Over Pride: Genuine Vaidika Hayagrivopasakas Welcome You
