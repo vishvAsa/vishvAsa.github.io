@@ -16407,6 +16407,8 @@ vv-pdfs:itihAsaH/mahAbhAratam/villiputtUrAr_kRShNan-tUdu-charukkam_urai_ta.pdf	h
 vv-pdfs:itihAsaH/mahAbhAratam/villiputtUrAr_kRShNasvAmi-tUdu_kumArasvAmi_ta.pdf	https://archive.org/details/skstu-ao	https://vishvasa.github.io/mahAbhAratam/kAvyam/bhAShAntaram/ta/villiputtUrAr_kRShNasvAmi-tUdu_kumArasvAmi_ta/	LLM-gemini-4-hydrogen	add
 vv-pdfs:itihAsaH/oppenheim_letters-from-mesopotamia.pdf	https://archive.org/details/in.ernet.dli.2015.119126		LLM-claude	
 vv-pdfs:itihAsaH/rAmAyaNam/aNNangarAchArya_apUrva-rAmAyaNam_ta.pdf	https://archive.org/details/ar-pba-ao	https://vishvasa.github.io/rAmAyaNam/meta/aNNangarAchArya_apUrva-rAmAyaNam_ta/	LLM-gemini-4-hydrogen	add
+vv-pdfs:itihAsaH/rAmAyaNam/kArappangADu_rAmAyaNa-sAram_ta.pdf	http://acharya.org/bk/pb/KV/SriRamayanaSaram-KV.pdf	https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/ta_kArappangADu_rAmAyaNa-sAram/	LLM-gemini-4-hydrogen	add
+vv-pdfs:itihAsaH/rAmAyaNam/kArappangADu_sItA-charitam_ta.pdf	http://acharya.org/bk/pb/KV/sc.pdf	https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/ta_kArappangADu_sItA-charitam/	LLM-gemini-4-hydrogen	add
 vv-pdfs:itihAsaH/rAmAyaNam/kamban_sAram_kishkindhA_ta.pdf	https://archive.org/details/krs-kk-ao	https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/ta/kamban/vp-subramaNiya_kishkindhA-sAram_ta/	LLM-gemini-4-hydrogen	add
 vv-pdfs:itihAsaH/rAmAyaNam/krs3-ak.pdf	http://acharya.org/bk/pb/vpsm/krs3-ak.pdf	https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/ta/kamban/vp-subramaNiya_araNya-sAram_ta/	LLM-gemini-4-hydrogen	add
 vv-pdfs:itihAsaH/rAmAyaNam/krs5-sk.pdf	http://acharya.org/bk/pb/vpsm/krs5-sk.pdf	https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/ta/kamban/vp-subramaNiya_sundara-sAram_ta/	LLM-gemini-4-hydrogen	add
@@ -16417,6 +16419,7 @@ vv-pdfs:itihAsaH/rAmAyaNam/makhan-lal-sen_tr-4-kk.pdf	http://acharya.org/bk/pb/m
 vv-pdfs:itihAsaH/rAmAyaNam/makhan-lal-sen_tr-5-sk.pdf	http://acharya.org/bk/pb/mls/tr-5-sk.pdf	https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/en/makhan-lal-sen/05_sundara-kANDam/	LLM-gemini-4-hydrogen	add
 vv-pdfs:itihAsaH/rAmAyaNam/makhan-lal-sen_tr-6-yk.pdf	http://acharya.org/bk/pb/mls/tr-6-yk.pdf	https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/en/makhan-lal-sen/06_yuddha-kANDam/	LLM-gemini-4-hydrogen	add
 vv-pdfs:itihAsaH/rAmAyaNam/makhan-lal-sen_tr-7-uk.pdf	http://acharya.org/bk/pb/mls/tr-7-uk.pdf	https://vishvasa.github.io/rAmAyaNam/kAvyam/bhAShAntaram/en/makhan-lal-sen/07_uttara-kANDam/	LLM-gemini-4-hydrogen	add
+vv-pdfs:itihAsaH/rAmAyaNam/saranAtha-gopAlan_sanxepa-rAmAyaNAdi_ta.pdf	http://acharya.org/bk/pb/tsg/srgrahm.pdf	https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/ta_saranAtha_sanxepa-rAmAyaNAdi/	LLM-gemini-4-hydrogen	add
 vv-pdfs:itihAsaH/rAmAyaNam/saurabham_aNNangarAchArya_ta.pdf	https://archive.org/details/srs-pba-ao	https://vishvasa.github.io/rAmAyaNam/meta/aNNangarAchArya_rAmAyaNa-saurabham_ta/	LLM-gemini-4-hydrogen	add
 vv-pdfs:itihAsaH/rAmAyaNam/srinivasa-sastri_lectures_savitri-ammal_1977_ta.pdf	https://archive.org/details/rpu-mss-ao	https://vishvasa.github.io/rAmAyaNam/meta/srinivasa-sastri_lectures_ta/	drive-20261227	add
 vv-pdfs:itihAsaH/rAmAyaNam/vAlmIki-rAmAyaNa-mAhAtmyam_skAnda_sa_ta.pdf	https://archive.org/details/svrmu-ao	https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/mAhAtmyam/skAndopapurANam_sa_ta/	LLM-gemini-4-hydrogen	add
