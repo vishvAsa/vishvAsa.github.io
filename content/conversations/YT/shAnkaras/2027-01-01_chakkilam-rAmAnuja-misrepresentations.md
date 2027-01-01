@@ -1,8 +1,8 @@
 +++
-title = "2027-01-01 Chakkilam Venkatesh misrepresents rAmAnuja and shAnkara vedAnta like bellamkoNDa rAmarAya"
+title = "2027-01-01 Chakkilam Venkatesh misrepresents rAmAnuja and shAnkara vedAnta like bellaMkoNDa rAmarAya"
 +++
 
-Chakkilam Venkatesh misrepresents rAmAnuja and shAnkara vedAnta like bellamkoNDa rAmarAya: [TW](https://youtu.be/hlEre4wdQX0)
+Chakkilam Venkatesh misrepresents rAmAnuja and shAnkara vedAnta like bellaMkoNDa rAmarAya: [TW](https://youtu.be/hlEre4wdQX0)
 
 <div class="videoEmbed" caption="Video" src="https://www.youtube.com/watch?v=hlEre4wdQX0"></div>
 
