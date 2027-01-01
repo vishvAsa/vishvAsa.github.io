@@ -36,7 +36,7 @@ Sources & References:
 - Venkatesh Chakkilam's Glorification Video (Dec 7, 2026): https://youtu.be/7qlmsYNsTus
 - Venkatesh Chakkilam's Recent X Post & Clarification Note ("According to Ramanuja - Vishnu is Divya-mangala-vigraha"):
   * Original blunder & correction: https://x.com/dyugangaa/status/2137775040523567613 & https://x.com/chakkilamvenky1/status/2137513421377855578
-  * **Clarification note** (Dec 30, 2026): Nowhere does Ramanuja use "दिव्यमङ्गलविग्रहः" (divya-mangala-vigrahah) as a bahuvrihi to justify claiming "According to Ramanuja, Vishnu is Divya-mangala-vigraha". (Our video's slide/narration should've made this clear, and should also have read "confusingly inserting a bahuvrIhi".) We should also have presented a clearer case of rAmAnuja/ shankara/ vaikhAnasa misreprentation by chakkilam venkatesh, like .
+  * **Clarification note** (Dec 30, 2026): Nowhere does Ramanuja use "दिव्यमङ्गलविग्रहः" (divya-mangala-vigrahah) as a bahuvrihi to justify claiming "According to Ramanuja, Vishnu is Divya-mangala-vigraha". (Our video's slide/narration should've made this clear, and should also have read "confusingly inserting a bahuvrIhi".) We should also have presented a clearer case of rAmAnuja/ shankara/ vaikhAnasa misreprentation by chakkilam venkatesh, like the "Vaikhanasa, Pancaratra & Visistadvaita errors" video below.
 - Documented Quote-Fabrications & Bungling Exposés:
   * Brahma-sutra & Visnu-purana misquotations: https://youtu.be/RPMtkEPuV2E (original: https://youtu.be/UwavQTKrOTs?t=302)
   * Vyasa Brahma-sutra & Mahabharata misquotations: https://youtu.be/98pSDGX3Bm8
