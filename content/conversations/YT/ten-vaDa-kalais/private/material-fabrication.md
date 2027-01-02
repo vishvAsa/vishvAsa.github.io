@@ -2,7 +2,7 @@
 title = "Famous Tenkalai Material Evidence Fabrication (Slide Outline)"
 +++
 
-Source notes: [Material Fabrication](/rAmAnujIyam/tattvam/lokAchArya-shAkhA/vishvAsaH/material-fabrication/)
+Source notes: [Material Fabrication](/lokAchAryAdi/tattvam/vishvAsaH/material-fabrication/)
 
 <details open><summary>Slide Deck Outline (1 leaf item per slide)</summary>
 
