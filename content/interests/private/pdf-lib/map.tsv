@@ -17534,14 +17534,14 @@ vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/AhnikAmRtamu_te.pdf	https://archive.org/de
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/AhnikAmRtamu_te_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/EDu-sUtaka-nirNayam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/EDu-sUtaka-nirNayam_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-tattva-granthAH		LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/UrdhvapuNDra-vivaraNamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/UrdhvapuNDra-vivaraNamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/UrdhvapuNDra-vivaraNamu_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/UrdhvapuNDra-vivaraNamu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/UrdhvapuNDra-vivaramu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/UrdhvapuNDra-vivaramu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/amAvAsyA-pitR-tarpaNam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/gRhyam/paddhatiH/pitR-karma/AmAvAsyA-pitR-tarpaNam/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/annaprAshana-vivaraNamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/annaprAshana-vivaraNamu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/archaka-vara-pravara-parIkShA.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/archaka-vara-pravara-parIkShA.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/articles/archaka-vara-pravara-parIxA_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/archaka-vara-pravara-parIkShA_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/archanA-navanItam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/archana-navanItam/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/archanA-tilakam.pdf	https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/misc/archaka-tilakam/	LLM-claude	
@@ -17550,7 +17550,7 @@ vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/archanA-tilakam_tiny.pdf	https://archive.o
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/bhagavad-archA-prakaraNam-anukramaNikA.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/nRsiMhaH_bhagavad-archA-prakaraNam/anukramaNikA/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/bhagavad-archA-prakaraNam-anukramaNikA_alt.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/nRsiMhaH_bhagavad-archA-prakaraNam/anukramaNikA/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/bhagavad-archA-prakaraNam_2018.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/nRsiMhaH_bhagavad-archA-prakaraNam/	LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/bhagavad-utsavAnukramaNikA.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/bhagavad-utsavAnukramaNikA.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/bhagavad-utsavAnukramaNikA_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/bhagavad-utsavAnukramaNikA_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/brahmotsavAnukramaNikA.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-Agama-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/brahmotsavAnukramaNikA/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/brahmotsavAnukramaNikA_alt.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-Agama-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/brahmotsavAnukramaNikA/	LLM-dedup-twin	add
@@ -17568,7 +17568,7 @@ vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/gRhya-sUtra-dharma-nirNayamu.pdf	https://a
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/gRhya-sUtra-dharma-nirNayamu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/gRhya-sUtram/1.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-kalpaH https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/gRhyam/shrInivAsaH_tAtparyachintAmaNiH/1/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/gRhya-sUtram/2.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/gRhyam/shrInivAsaH_tAtparyachintAmaNiH/2/	LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/hanumad-archanotsava-vidhiH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/hanumad-archanotsava-vidhiH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/hanumad-archanotsava-vidhiH_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/hanumad-archanotsava-vidhiH_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/kanyakA-jananAshaucha-brahmachAri-Ashaucha-nirNayam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/kanyakA-jananAshaucha-brahmachAri-Ashaucha-nirNayam_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
@@ -17591,11 +17591,11 @@ vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/nityArchana-vidhAnamu.pdf	https://archive.
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/nityArchana-vidhAnamu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/nityArchana-vidhiH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/nityArchana-vidhiH/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/nityArchana-vidhiH_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/nityArchana-vidhiH/	LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/nitya-pUjA-vidhiH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/nitya-pUjA-vidhiH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/nitya-pUjA-vidhiH_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/nitya-pUjA-vidhiH_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/paitRmedhika-prayogaH.pdf		https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/gRhyam/paddhatiH/pitR-karma/paitR-medhika-prayogaH/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/paitRmedhika-prayogaH_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/gRhyam/paddhatiH/pitR-karma/paitR-medhika-prayogaH/	LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/panchAnga-parijNAna-sahitamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/panchAnga-parijNAna-sahitamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/articles/panchAnga-parijnAna-sahitamu_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/panchAnga-parijNAna-sahitamu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/paramArtha-rAmabANaH.pdf		https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/pArtha-sArathiH/paramArtha-rAma-bANaH/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/paramArtha-rAmabANaH_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/pArtha-sArathiH/paramArtha-rAma-bANaH/	LLM-claude	
@@ -17617,13 +17617,13 @@ vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/sUtrAnukramaNikA/3_tiny.pdf	https://archiv
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/sUtrAnukramaNikA_2_18-saMskArAH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/gRhyam/paddhatiH/sUtrAnukramaNikA/2/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/sUtrAnukramaNikA_general.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/gRhyam/paddhatiH/sUtrAnukramaNikA/1/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/samUrtArchanAdhikAraH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/atri-saMhitA/samUrtArchanAdhikaraNam/	LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/sandhyAvandana-vivaraNam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/sandhyAvandana-vivaraNam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/sandhyAvandana-vivaraNamu_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/sandhyAvandana-vivaraNam_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/sandhyAvandanam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/stream/apastamba/ApastambaDharmaSutram#page/n175/mode/2up https://archive.org/stream/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series/ASS_039_Samskara_Ratnamala_of_Bhatta_Gopinatha_Dikshita_Part_1_-_KS_Agase_1899#page/n249/mode/2up		LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/sandhyAvandanam_alt.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-kalpaH		LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/shrAvaNa-pUrNimA-vishiShTyamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/sandhyAvandanam_alt.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH https://archive.org/details/vaikhAnasa-kalpaH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/vaikhAnasa-sUtrokta-sandhyAvandanam_ttd_1997_te/	LLM-claude	
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/shrAvaNa-pUrNimA-vishiShTyamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/shrAvaNa-pUrNimA-vaishiShTyamu_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/shrAvaNa-pUrNimA-vishiShTyamu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/shrIvAri-brahmotsavamu.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T		LLM-claude	
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/shrIvAri-brahmotsavamu.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/shrIvAri-brahmotsavamu_te/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/shrIvAri-brahmotsavamu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/shri-sudarshana-homa-vidhiH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/ta/sudarshana-homa-vidhiH_ta/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/shri-sudarshana-homa-vidhiH_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
@@ -17645,12 +17645,12 @@ vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/temple/semi-mythology/shri-venkaTAchala-it
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/temple/semi-mythology/shri-venkaTAchala-mAhAtmya-sAraH.pdf		https://vishvasa.github.io/purANam_vaiShNavam/sthala-purANam/tirupati-mandiram/venkaTAchala-mAhAtmyam/hi_sAraH/	LLM-Qwen3-14B-AWQ	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/temple/semi-mythology/venkaTAchala-itihAsa-mAlA.pdf	https://archive.org/details/srivenkatachalai015452mbp	https://vishvasa.github.io/purANam_vaiShNavam/kAvyam/gadyam/sthala-mahimA/venkaTAchalaH/itihAsa-mAlA/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/temple/vengadam_pt1.pdf	https://archive.org/details/AmuktamalyadaKoteswaraRao/Amuktamalyada%20Vo.1%2C%20Koteswara%20Rao.T	https://vishvasa.github.io/purANam_vaiShNavam/history/tirupati-mandiram/rAmachandraH/v1/	LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/trikAla-sandhyAvandanamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/trikAla-sandhyAvandanamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/trikAla-sandhyAvandanamu_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/trikAla-sandhyAvandanamu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/upanayana-vivaraNam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/gRhyam/paddhatiH/misc/upanayana-vivaraNam/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/upanayana-vivaraNamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/gRhyam/paddhatiH/misc/upanayana-vivaraNam/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/upanayana-vivaraNamu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasAhnika-sandhyAvandana-vidyArchana-prashna-sUktam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasAhnika-sandhyAvandana-vidyArchana-prashna-sUktam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/vaikhAnasAhnika-prashnAnukramaNikA_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasAhnika-sandhyAvandana-vidyArchana-prashna-sUktam_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-dharma-sUtram.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/dharma-sUtram/mUlam/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-dharma-sUtram_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/dharma-sUtram/mUlam/	LLM-claude	
@@ -17673,11 +17673,11 @@ vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-shrauta-sUtram_alt_tiny.pdf	htt
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-shrauta-sUtram_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/shrautam/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-viShNvAlaya-archana-vidhiH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/nityArchana-vidhiH/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-viShNvAlaya-archana-vidhiH_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/nityArchana-vidhiH/	LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-yAga-kuNDAdi-rUpa-pramANa-nirNayamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-yAga-kuNDAdi-rUpa-pramANa-nirNayamu.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/yAga-kuNDAdi-rUpa-pramANa-nirNayamu_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-yAga-kuNDAdi-rUpa-pramANa-nirNayamu_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/viShNvarchana-navanItam_2.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/ta/viShNvarchana-navanItam_2_ta/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/viShNvarchana-navanItam_2_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
-vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/viShNvarchana-sAra-sangrahaH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
+vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/viShNvarchana-sAra-sangrahaH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/viShNvarchana-sAra-sangrahaH_te/	LLM-dedup-twin	add
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/viShNvarchana-sAra-sangrahaH_tiny.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/viShNvarchana-vidhAna-sangrahaH.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH	https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/AgamaH/sangrahAH/nityArchana-vidhAnam/	LLM-claude	
 vv-pdfs:kalpaH/vaiShNavaH/vaikhAnasaH/vivAha-prayogam.pdf	https://archive.org/details/vaikhAnasa-kalpa-granthAH		LLM-dedup-twin	add
